@@ -1,6 +1,145 @@
 {
-  "updated_at": "2026-11-29T03:47:37.182547+00:00",
+  "updated_at": "2026-11-30T04:18:03.602665+00:00",
   "events": [
+    {
+      "id": "3264a4b9e1a98a59",
+      "source_id": "agoda-jobs",
+      "source_name": "Agoda 全球职位",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "[Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months)",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8416604",
+      "summary": "",
+      "detected_at": "2026-11-30T04:16:57.286132Z",
+      "published_at": "2026-11-30T02:56:36Z",
+      "source_updated_at": "2026-11-30T02:56:36Z",
+      "matched_keywords": [
+        "实习"
+      ],
+      "alert_keywords": [
+        "实习",
+        "intern"
+      ],
+      "deadline": null,
+      "score": 88,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 0,
+          "reason": "信息源优先级 3/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：实习"
+        },
+        {
+          "factor": "alert",
+          "points": 20,
+          "reason": "命中提醒关键词：实习、intern"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "location": "Singapore"
+      },
+      "facets": {
+        "company": "Agoda",
+        "industry": "在线旅游 / 互联网",
+        "location": "Singapore",
+        "city": "Singapore",
+        "job_type": "实习",
+        "job_type_rule": "标题文字"
+      }
+    },
+    {
+      "id": "9877db7ba0e9ad6c",
+      "source_id": "agoda-jobs",
+      "source_name": "Agoda 全球职位",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "[Summer Internship 2027] Data Internship BKK",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8358247",
+      "summary": "",
+      "detected_at": "2026-11-30T04:16:57.286132Z",
+      "published_at": "2026-11-06T07:51:30Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "实习"
+      ],
+      "alert_keywords": [
+        "实习"
+      ],
+      "deadline": null,
+      "score": 58,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 0,
+          "reason": "信息源优先级 3/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：实习"
+        },
+        {
+          "factor": "alert",
+          "points": 20,
+          "reason": "命中提醒关键词：实习"
+        },
+        {
+          "factor": "freshness",
+          "points": 0,
+          "reason": "30 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "Agoda",
+        "industry": "在线旅游 / 互联网",
+        "job_type": "暑期实习",
+        "job_type_rule": "标题文字"
+      }
+    },
     {
       "id": "6c4160743a673112",
       "source_id": "claude-status",
@@ -55535,118 +55674,6 @@
       "title": "DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds",
       "url": "https://arxiv.org/abs/2611.20844",
       "summary": "arXiv:2611.20844v1 Announce Type: new\nAbstract: Benchmarks judge language-model agents mainly by whether they reach the correct final state, not by how they got there. Endpoint scoring cannot separate an agent that retrieved exactly the evidence a decision required from one that read most of the environment, nor an agent that never located the evidence from one that stopped a single action short. Settling this needs a reference cost, and authored solutions establish only that a task is solvable, not that no shorter route exists.\nWe present DetourBench, which constrains the environment until t…",
-      "detected_at": "2026-11-18T04:27:39.185591Z",
-      "published_at": "2026-11-17T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agent",
-        "agents"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 66,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：agent、agents"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "9b8480814fae51bd",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "Accelerate Bench: Evaluating Agents for Application-Level Program Optimization",
-      "url": "https://arxiv.org/abs/2611.20882",
-      "summary": "arXiv:2611.20882v1 Announce Type: new\nAbstract: Application optimization requires coding agents to discover useful changes and coordinate them across a complete program while preserving the required computation. We introduce Accelerate Bench, a benchmark of 32 CPU optimization tasks adapted from scientific applications and supercomputing competitions. Each task provides a working program and specifies the workload, correctness requirements, timing boundaries, and permitted edits, leaving agents to choose where and how to optimize. Public testing supports iterative development, and a separate…",
-      "detected_at": "2026-11-18T04:27:39.185591Z",
-      "published_at": "2026-11-17T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agents",
-        "benchmark"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 66,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：agents、benchmark"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "8173b3f11464b082",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "From Recursion to Convolution: Parallel Self-Improvement for Multi-Agent Systems",
-      "url": "https://arxiv.org/abs/2611.20891",
-      "summary": "arXiv:2611.20891v1 Announce Type: new\nAbstract: Multi-agent self-improvement enables agents to improve through interaction and feedback. However, sequential dependencies across agents and refinement rounds can propagate errors, increase computational costs, and limit parallelism. Moreover, refining individual features or agents in isolation can overlook their dependencies and restrict collective coordination. To address these challenges, we propose ConvRSI, a framework for parallelizing multi-agent self-improvement through convolution. ConvRSI couples intra-agent convolution, which jointly re…",
       "detected_at": "2026-11-18T04:27:39.185591Z",
       "published_at": "2026-11-17T05:00:00Z",
       "source_updated_at": null,

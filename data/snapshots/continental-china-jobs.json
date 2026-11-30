@@ -1,9 +1,17 @@
 {
   "source_id": "continental-china-jobs",
-  "taken_at": "2026-11-28T04:45:08.648261Z",
+  "taken_at": "2026-11-30T04:16:48.742792Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "744000164220999": {
+      "title": "Senior Pricing Analyst",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000164220999",
+      "hash": "f31a56414c7b828a",
+      "summary": "",
+      "published_at": "2026-11-30T03:57:51.757000Z",
+      "text": ""
+    },
     "744000163977979": {
       "title": "CN_Sales Representative_Beijing",
       "url": "https://jobs.smartrecruiters.com/Continental/744000163977979",
@@ -219,7 +227,8 @@
     "744000157718959",
     "744000162213599",
     "744000163135202",
-    "744000163977979"
+    "744000163977979",
+    "744000164220999"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/Continental/postings?limit=100&country=cn|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

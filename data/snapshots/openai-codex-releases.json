@@ -1,47 +1,47 @@
 {
   "source_id": "openai-codex-releases",
-  "taken_at": "2026-11-30T04:17:53.356615Z",
-  "etag": "W/\"76a36d1f8b39acc57d1e033609300b6e8fbab3ce6ffad54b476810168d40e0c5\"",
+  "taken_at": "2026-12-01T11:55:09.890075Z",
+  "etag": "W/\"0d65e6e50cd60f39a5657d0184450ed6322edcd32c3f4f1c30b68bd7303178f3\"",
   "last_modified": null,
   "items": {
-    "460863367": {
-      "title": "0.174.0-alpha.9 (rust-v0.174.0-alpha.9)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
-      "hash": "b9e0ee932b60facb",
-      "summary": "Release 0.174.0-alpha.9",
-      "published_at": "2026-11-27T16:56:00Z",
+    "464452338": {
+      "title": "0.174.0-alpha.14 (rust-v0.174.0-alpha.14)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.14",
+      "hash": "79a4c2719ead494a",
+      "summary": "Release 0.174.0-alpha.14",
+      "published_at": "2026-12-01T08:10:00Z",
       "text": ""
     },
-    "459939360": {
-      "title": "0.174.0-alpha.8 (rust-v0.174.0-alpha.8)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.8",
-      "hash": "0b92960e4c19f6b5",
-      "summary": "Release 0.174.0-alpha.8",
-      "published_at": "2026-11-26T21:56:07Z",
+    "464331784": {
+      "title": "0.174.0-alpha.13 (rust-v0.174.0-alpha.13)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.13",
+      "hash": "071d90e23dbdc081",
+      "summary": "Release 0.174.0-alpha.13",
+      "published_at": "2026-12-01T05:42:11Z",
       "text": ""
     },
-    "458959521": {
-      "title": "0.174.0-alpha.7 (rust-v0.174.0-alpha.7)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.7",
-      "hash": "8e4ed4228c5ed500",
-      "summary": "Release 0.174.0-alpha.7",
-      "published_at": "2026-11-26T04:36:47Z",
+    "464243848": {
+      "title": "0.174.0-alpha.12 (rust-v0.174.0-alpha.12)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.12",
+      "hash": "4c3423cc384a55e7",
+      "summary": "Release 0.174.0-alpha.12",
+      "published_at": "2026-12-01T03:32:04Z",
       "text": ""
     },
-    "458562362": {
-      "title": "0.174.0-alpha.6 (rust-v0.174.0-alpha.6)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.6",
-      "hash": "cbea28250ccb68b9",
-      "summary": "Release 0.174.0-alpha.6",
-      "published_at": "2026-11-25T19:35:37Z",
+    "464151633": {
+      "title": "0.174.0-alpha.11 (rust-v0.174.0-alpha.11)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.11",
+      "hash": "5dd138342ec79337",
+      "summary": "Release 0.174.0-alpha.11",
+      "published_at": "2026-12-01T01:20:41Z",
       "text": ""
     },
-    "457526170": {
-      "title": "0.174.0-alpha.5 (rust-v0.174.0-alpha.5)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.5",
-      "hash": "0129389d19642d21",
-      "summary": "Release 0.174.0-alpha.5",
-      "published_at": "2026-11-25T01:11:35Z",
+    "464053127": {
+      "title": "0.174.0-alpha.10 (rust-v0.174.0-alpha.10)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.10",
+      "hash": "3954013d6e0aab8b",
+      "summary": "Release 0.174.0-alpha.10",
+      "published_at": "2026-11-30T23:02:56Z",
       "text": ""
     }
   },
@@ -151,7 +151,12 @@
     "458959521",
     "458562362",
     "459939360",
-    "460863367"
+    "460863367",
+    "464452338",
+    "464331784",
+    "464243848",
+    "464151633",
+    "464053127"
   ],
   "scope": "https://github.com/openai/codex|5|None"
 }

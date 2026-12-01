@@ -1,9 +1,17 @@
 {
   "source_id": "claude-code-releases",
-  "taken_at": "2026-11-30T04:17:09.114827Z",
-  "etag": "W/\"bfa442ee329358763ca7c1f2b8734bfe183cb13ae2d053955e4508c692d07ec8\"",
+  "taken_at": "2026-12-01T11:54:24.214600Z",
+  "etag": "W/\"e6c73135b7f2c585e87403bc640db7505293382f30334d0e4320cee66a8c3c3a\"",
   "last_modified": null,
   "items": {
+    "463814025": {
+      "title": "v2.1.333",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "hash": "054c21d81ca1589a",
+      "summary": "## What's changed\n- Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch\n- Added the ability for Claude to stop one running agent of a workflow while the others continue\n- Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit\n- Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` to stop a slow PowerShell parser before its retry starts, so the two don't run together\n- Added a notice when a held message from another session expires unanswered\n- Self-hosted runner: Added…",
+      "published_at": "2026-11-30T22:30:49Z",
+      "text": ""
+    },
     "457391405": {
       "title": "v2.1.332",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
@@ -235,14 +243,6 @@
       "summary": "## What's changed\n- Added `virtualText` to a mod's prompt decorations: text drawn in the prompt box that never enters the draft or the submitted prompt\n- Added `cache_creation_5m_tokens` and `cache_creation_1h_tokens` to the OpenTelemetry `api_request` event, splitting cache writes by lifetime\n- Added `$.ui.view({ agentId })` for mods: shows an agent's transcript in the main view when you ask, and `$.ui.view({})` goes back\n- Added a `dir` prop on a mod's `Text` for right-to-left text: on Windows and in VS Code's terminal its rows read in that direction and sit flush right\n- Added `/advisor` o…",
       "published_at": "2026-10-14T18:24:25Z",
       "text": ""
-    },
-    "412217284": {
-      "title": "v2.1.299",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.299",
-      "hash": "e0100cf871e74550",
-      "summary": "## What's changed\n- Added `CLAUDE_CODE_DISABLE_FILE_MENTIONS` environment variable: Claude gets the paths of `@` file mentions to read with its file tools, not the files' contents\n- Added idle compaction in the terminal: a 200K+ token conversation left idle for about 54 minutes is compacted before its one-hour prompt cache expires, so your next message doesn't reprocess it all\n- Added `CLAUDE_CODE_IDLE_COMPACT_MIN_TOKENS` to change idle compaction's 200K-token minimum; `\"idleCompaction\": false` in settings.json turns it off. Both need v2.1.290 or later\n- Added `$.prompt.media` so a `prompt.su…",
-      "published_at": "2026-10-14T02:49:42Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -305,7 +305,8 @@
     "451777787",
     "453086311",
     "455828330",
-    "457391405"
+    "457391405",
+    "463814025"
   ],
   "scope": "https://github.com/anthropics/claude-code|50|None"
 }

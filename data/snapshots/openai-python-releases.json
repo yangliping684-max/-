@@ -1,9 +1,17 @@
 {
   "source_id": "openai-python-releases",
-  "taken_at": "2026-11-30T04:17:09.834456Z",
-  "etag": "W/\"0e7a3527cfd5c1e7f1a5288854c8e053fd90a04b3601647a26f6b6241fae173a\"",
+  "taken_at": "2026-12-01T11:54:25.127345Z",
+  "etag": "W/\"908771546318188f0dbe9039b55bb25f9e5dcf76998cff906520e4e7f5f3ebab\"",
   "last_modified": null,
   "items": {
+    "463960801": {
+      "title": "v3.61.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+      "hash": "4310139e288a5687",
+      "summary": "## [3.61.0](https://github.com/openai/openai-python/compare/v3.60.0...v3.61.0) (2026-11-30)\n### Features\n* **api:** deprecate Evals and saved prompt references ([#4351](https://github.com/openai/openai-python/issues/4351)) ([d46cf5b](https://github.com/openai/openai-python/commit/d46cf5be1ca1e71d5bfb1c4828dec9ff93c45dd5))\n### Bug Fixes\n* honor module base URL changes for WebSocket connections ([#4319](https://github.com/openai/openai-python/issues/4319)) ([3146a6d](https://github.com/openai/openai-python/commit/3146a6d3e1b9fbc5c18cf3b4f0244b3b86ae45fa))\n* recheck browser cancellation after ap…",
+      "published_at": "2026-11-30T21:21:41Z",
+      "text": ""
+    },
     "459067011": {
       "title": "v3.60.0",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
@@ -235,14 +243,6 @@
       "summary": "## [3.35.1](https://github.com/openai/openai-python/compare/v3.35.0...v3.35.1) (2026-10-18)\n### Bug Fixes\n* preserve beta Realtime byte reads on websockets 13 ([#4102](https://github.com/openai/openai-python/issues/4102)) ([5766349](https://github.com/openai/openai-python/commit/5766349b2eda3ef63389fe8a30b6a9a1082b33e9))",
       "published_at": "2026-10-18T01:05:46Z",
       "text": ""
-    },
-    "416123843": {
-      "title": "v3.35.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.35.0",
-      "hash": "73a5846755710f5a",
-      "summary": "## [3.35.0](https://github.com/openai/openai-python/compare/v3.34.0...v3.35.0) (2026-10-17)\n### Features\n* **api:** add typed Live sideband events ([#4099](https://github.com/openai/openai-python/issues/4099)) ([8d5cbf0](https://github.com/openai/openai-python/commit/8d5cbf07916b8f2409d940156135ce3c11ac1552))\n* **api:** add ultrafast service tier for Agents ([#4101](https://github.com/openai/openai-python/issues/4101)) ([100bf8f](https://github.com/openai/openai-python/commit/100bf8f7ab8409594258572fbf64bbde140c1c5f))\n### Bug Fixes\n* **realtime:** preserve byte receives with websockets 13 ([#…",
-      "published_at": "2026-10-17T23:13:52Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -311,7 +311,8 @@
     "451919602",
     "455857182",
     "457224576",
-    "459067011"
+    "459067011",
+    "463960801"
   ],
   "scope": "https://github.com/openai/openai-python|50|None"
 }

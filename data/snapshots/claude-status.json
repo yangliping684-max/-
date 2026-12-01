@@ -1,9 +1,17 @@
 {
   "source_id": "claude-status",
-  "taken_at": "2026-11-30T04:17:54.336900Z",
-  "etag": "W/\"94cb96fecdc3ec4bbc40d56227e24e50\"",
+  "taken_at": "2026-12-01T11:55:10.733461Z",
+  "etag": "W/\"41a65215d254767edd0ea34549217e8d\"",
   "last_modified": null,
   "items": {
+    "https://status.claude.com/incidents/3vbyqgnswwxq": {
+      "title": "Claude for Microsoft 365 add-in missing for some users",
+      "url": "https://status.claude.com/incidents/3vbyqgnswwxq",
+      "hash": "da7f2f36d10a7b93",
+      "summary": "Nov 30 , 20:45 UTC Resolved - The issue that caused the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account has been resolved. Our upstream provider deployed a fix. The add-in began disappearing at 3:00am PT / 11:00 UTC on November 19, and this stopped at 11:00pm PT on November 25 / 07:00 UTC on November 26. If Claude is still missing, close all Word, Excel, and PowerPoint windows, reopen the app, and check the ribbon and My Add-ins. If it has not returned, add it again from My Add-ins or the Office Add-i…",
+      "published_at": "2026-11-30T20:45:25Z",
+      "text": ""
+    },
     "https://status.claude.com/incidents/0x1yvzkfmmxj": {
       "title": "Degraded performance for Claude Fable 5.2",
       "url": "https://status.claude.com/incidents/0x1yvzkfmmxj",
@@ -26,14 +34,6 @@
       "hash": "4f1b7600486bcdcd",
       "summary": "Nov 24 , 17:50 UTC Resolved - The issue affecting Claude services has been resolved. Impact occurred from 09:09 PT / 17:09 UTC to 09:27 PT / 17:27 UTC. Nov 24 , 17:27 UTC Monitoring - A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery. Nov 24 , 17:19 UTC Investigating - We are investigating elevated errors on requests to Claude Haiku 5.5. We will provide an update as soon as possible.",
       "published_at": "2026-11-24T17:50:42Z",
-      "text": ""
-    },
-    "https://status.claude.com/incidents/3vbyqgnswwxq": {
-      "title": "Claude for Microsoft 365 add-in missing for some users",
-      "url": "https://status.claude.com/incidents/3vbyqgnswwxq",
-      "hash": "b8a57e5eee1a9386",
-      "summary": "Nov 27 , 19:48 UTC Monitoring - Our upstream provider has applied a mitigation for the issue that caused the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account, and we are monitoring for recovery. If Claude is still missing, try adding it again from Microsoft Marketplace, or use the web versions of Excel, Word, and PowerPoint at office.com, where Claude remains available for many users. We will provide another update as soon as possible. Nov 25 , 20:21 UTC Identified - We have identified an issue with an…",
-      "published_at": "2026-11-27T19:48:22Z",
       "text": ""
     },
     "https://status.claude.com/incidents/yzs0s90d8fm8": {

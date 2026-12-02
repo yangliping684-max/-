@@ -1,15 +1,15 @@
 {
   "source_id": "fed-press-releases",
-  "taken_at": "2026-11-26T05:08:07.143982Z",
-  "etag": "W/\"b960da96177ddd1:0\"",
-  "last_modified": "Wed, 25 Nov 2026 20:00:15 GMT",
+  "taken_at": "2026-12-02T18:16:08.034704Z",
+  "etag": "W/\"523c43f8d681dd1:0\"",
+  "last_modified": "Tue, 01 Dec 2026 21:00:17 GMT",
   "items": {
-    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm": {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "hash": "7a49560c1720ddbc",
-      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "published_at": "2026-11-25T20:00:00Z",
+    "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm": {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "hash": "bcfb1d5f144818de",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
+      "published_at": "2026-12-01T21:00:00Z",
       "text": ""
     },
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm": {
@@ -17,6 +17,14 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "hash": "818c287b6110051a",
       "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "published_at": "2026-11-25T20:00:00Z",
+      "text": ""
+    },
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm": {
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "hash": "7a49560c1720ddbc",
+      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "published_at": "2026-11-25T20:00:00Z",
       "text": ""
     },
@@ -155,14 +163,6 @@
       "summary": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
       "published_at": "2026-10-08T20:30:00Z",
       "text": ""
-    },
-    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm": {
-      "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-      "hash": "c5cfb5fb2cda82ee",
-      "summary": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-      "published_at": "2026-10-07T18:00:00Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -202,7 +202,8 @@
     "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
   ],
   "scope": "https://www.federalreserve.gov/feeds/press_all.xml|50|None"
 }

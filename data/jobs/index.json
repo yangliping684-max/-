@@ -7,11 +7,11 @@
       "industry": "人工智能",
       "careers_url": "https://www.anthropic.com/careers",
       "channel": "Greenhouse 官方公开 Job Board API",
-      "count": 630,
+      "count": 635,
       "complete": true,
-      "total_reported": 630,
+      "total_reported": 635,
       "has_catalog": true,
-      "updated_at": "2026-12-01T11:54:33.855670+00:00"
+      "updated_at": "2026-12-02T18:16:15.066909+00:00"
     },
     {
       "source_id": "bosch-china-jobs",
@@ -20,11 +20,11 @@
       "industry": "汽车零部件 / 制造业",
       "careers_url": "https://www.bosch.com.cn/careers/",
       "channel": "SmartRecruiters 官方公开 Posting API",
-      "count": 1370,
+      "count": 1375,
       "complete": true,
-      "total_reported": 1370,
+      "total_reported": 1375,
       "has_catalog": true,
-      "updated_at": "2026-12-01T11:54:34.117684+00:00"
+      "updated_at": "2026-12-02T18:16:15.465149+00:00"
     },
     {
       "source_id": "continental-china-jobs",
@@ -85,11 +85,11 @@
       "industry": "国际物流 / 供应链科技",
       "careers_url": "https://www.flexport.com/careers/",
       "channel": "Greenhouse 官方公开 Job Board API",
-      "count": 209,
+      "count": 216,
       "complete": true,
-      "total_reported": 209,
+      "total_reported": 216,
       "has_catalog": true,
-      "updated_at": "2026-12-01T11:54:21.017823+00:00"
+      "updated_at": "2026-12-02T18:16:01.883861+00:00"
     },
     {
       "source_id": "lalamove-jobs",
@@ -98,11 +98,11 @@
       "industry": "同城物流",
       "careers_url": "https://www.lalamove.com/careers",
       "channel": "Lever 官方公开 Postings API",
-      "count": 146,
+      "count": 140,
       "complete": true,
       "total_reported": null,
       "has_catalog": true,
-      "updated_at": "2026-12-01T11:54:21.212149+00:00"
+      "updated_at": "2026-12-02T18:16:02.142897+00:00"
     },
     {
       "source_id": "weride-jobs",
@@ -111,11 +111,11 @@
       "industry": "自动驾驶",
       "careers_url": "https://www.weride.ai/careers",
       "channel": "Lever 官方公开 Postings API",
-      "count": 8,
+      "count": 4,
       "complete": true,
       "total_reported": null,
       "has_catalog": true,
-      "updated_at": "2026-11-25T05:27:47.296517+00:00"
+      "updated_at": "2026-12-02T18:16:02.695513+00:00"
     },
     {
       "source_id": "agoda-jobs",
@@ -124,11 +124,11 @@
       "industry": "在线旅游 / 互联网",
       "careers_url": "https://careersatagoda.com/",
       "channel": "Greenhouse 官方公开 Job Board API",
-      "count": 323,
+      "count": 320,
       "complete": true,
-      "total_reported": 323,
+      "total_reported": 320,
       "has_catalog": true,
-      "updated_at": "2026-12-01T11:54:23.447571+00:00"
+      "updated_at": "2026-12-02T18:16:04.638865+00:00"
     },
     {
       "source_id": "china-logistics-group-recruit",
@@ -144,6 +144,6 @@
       "updated_at": "2026-10-11T06:26:34.269419+00:00"
     }
   ],
-  "total": 2730,
-  "generated_at": "2026-12-01T11:55:20.360072+00:00"
+  "total": 2734,
+  "generated_at": "2026-12-02T18:17:03.103174+00:00"
 }

@@ -1,9 +1,33 @@
 {
   "source_id": "openai-status",
-  "taken_at": "2026-12-01T11:55:12.827494Z",
+  "taken_at": "2026-12-02T18:16:55.421218Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://status.openai.com//incidents/01M8T24AK7PJH9Z9TBXH58SY6X": {
+      "title": "Elevated errors with ChatGPT conversations",
+      "url": "https://status.openai.com//incidents/01M8T24AK7PJH9Z9TBXH58SY6X",
+      "hash": "1b29250baf11f64f",
+      "summary": "Status: Resolved All affected services are operating normally again. Affected components Conversations (Operational)",
+      "published_at": "2026-12-02T01:38:43Z",
+      "text": ""
+    },
+    "https://status.openai.com//incidents/01M8SCPQM8AA90GBT7FDYV7M0Q": {
+      "title": "Degraded performance with Dots and Chat",
+      "url": "https://status.openai.com//incidents/01M8SCPQM8AA90GBT7FDYV7M0Q",
+      "hash": "22daff80d850899e",
+      "summary": "Status: Resolved A fix has been deployed and all affected services are operating normally again. Affected components Conversations (Operational) Codex in ChatGPT Desktop (Operational) dots (Operational)",
+      "published_at": "2026-12-01T19:03:57Z",
+      "text": ""
+    },
+    "https://status.openai.com//incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z": {
+      "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+      "url": "https://status.openai.com//incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+      "hash": "46ca10df8985689d",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Conversations (Operational)",
+      "published_at": "2026-12-01T15:18:04Z",
+      "text": ""
+    },
     "https://status.openai.com//incidents/01M8R1HB3Z8JBC95KCZCD4DBJA": {
       "title": "Errors viewing API usage",
       "url": "https://status.openai.com//incidents/01M8R1HB3Z8JBC95KCZCD4DBJA",
@@ -379,30 +403,6 @@
       "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Conversations (Operational)",
       "published_at": "2026-10-10T00:26:44Z",
       "text": ""
-    },
-    "https://status.openai.com//incidents/01M4HA7BCCXVHTR5DCYMSBQF2H": {
-      "title": "Workspace admins may be unable to manage plugins",
-      "url": "https://status.openai.com//incidents/01M4HA7BCCXVHTR5DCYMSBQF2H",
-      "hash": "9a2f1a4392d4d034",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Connectors/Apps (Operational)",
-      "published_at": "2026-10-09T23:26:59Z",
-      "text": ""
-    },
-    "https://status.openai.com//incidents/01M4CR8GCAFC1RYQXZDXAZP2VT": {
-      "title": "Some APAC users are seeing errors in ChatGPT Work, conversations, and GPTs.",
-      "url": "https://status.openai.com//incidents/01M4CR8GCAFC1RYQXZDXAZP2VT",
-      "hash": "0db3ec804d2ec83e",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Conversations (Operational) GPTs (Operational) ChatGPT Work (Operational)",
-      "published_at": "2026-10-08T04:51:39Z",
-      "text": ""
-    },
-    "https://status.openai.com//incidents/01M4CBXZ62A9SVH8D74KVYQC8M": {
-      "title": "Elevated errors with GPT-5.6 Instant in FedRAMP workspaces",
-      "url": "https://status.openai.com//incidents/01M4CBXZ62A9SVH8D74KVYQC8M",
-      "hash": "7c96f43ce6198953",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components FedRAMP (Operational)",
-      "published_at": "2026-10-08T00:03:18Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -500,7 +500,10 @@
     "https://status.openai.com//incidents/01M898HVZGXFV2XC4775CG9GF8",
     "https://status.openai.com//incidents/01M8R1HB3Z8JBC95KCZCD4DBJA",
     "https://status.openai.com//incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ",
-    "https://status.openai.com//incidents/01M8PEZ6ST0071XMVZ4067FTR0"
+    "https://status.openai.com//incidents/01M8PEZ6ST0071XMVZ4067FTR0",
+    "https://status.openai.com//incidents/01M8T24AK7PJH9Z9TBXH58SY6X",
+    "https://status.openai.com//incidents/01M8SCPQM8AA90GBT7FDYV7M0Q",
+    "https://status.openai.com//incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z"
   ],
   "scope": "https://status.openai.com/feed.rss|50|None"
 }

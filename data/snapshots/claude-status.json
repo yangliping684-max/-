@@ -1,9 +1,17 @@
 {
   "source_id": "claude-status",
-  "taken_at": "2026-12-01T11:55:10.733461Z",
-  "etag": "W/\"41a65215d254767edd0ea34549217e8d\"",
+  "taken_at": "2026-12-02T18:16:53.218449Z",
+  "etag": "W/\"bdfc0fd6820815e5418af916dd5450ad\"",
   "last_modified": null,
   "items": {
+    "https://status.claude.com/incidents/fm226sc92blq": {
+      "title": "Delays in the arrival of purchased Claude credits",
+      "url": "https://status.claude.com/incidents/fm226sc92blq",
+      "hash": "ca9c383632973ab6",
+      "summary": "Dec 2 , 05:10 UTC Resolved - The issue affecting purchased credits on claude.ai and platform.claude.com has been resolved. Impact occurred from 17:00 PT on December 1 / 01:00 UTC on December 2 to 20:30 PT on December 1 / 04:30 UTC on December 2. Dec 2 , 03:56 UTC Investigating - We are investigating reports of delays in applying purchased credits affecting claude.ai and platform.claude.com. Some customers may remain blocked from usage after purchasing credits. We will provide an update as soon as possible.",
+      "published_at": "2026-12-02T05:10:19Z",
+      "text": ""
+    },
     "https://status.claude.com/incidents/3vbyqgnswwxq": {
       "title": "Claude for Microsoft 365 add-in missing for some users",
       "url": "https://status.claude.com/incidents/3vbyqgnswwxq",
@@ -195,14 +203,6 @@
       "summary": "Oct 24 , 05:53 UTC Resolved - The issue affecting Claude services has been resolved. Impact occurred from 22:00 PT on October 23 / 05:00 UTC on October 24 to 22:35 PT on October 23 / 05:35 UTC on October 24. Oct 24 , 05:41 UTC Monitoring - A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery. Oct 24 , 05:40 UTC Update - We have identified the cause of elevated errors on requests to other Claude models and are working on a fix. We will provide an update as soon as possible. Oct 24 , 05:24 UTC Identified - We have identified the cause of elevated er…",
       "published_at": "2026-10-24T05:53:30Z",
       "text": ""
-    },
-    "https://status.claude.com/incidents/3cqf3pmlnr96": {
-      "title": "Elevated errors for Claude Opus 5.5",
-      "url": "https://status.claude.com/incidents/3cqf3pmlnr96",
-      "hash": "887e579188e5bd82",
-      "summary": "Oct 24 , 00:37 UTC Resolved - The issue affecting Claude Opus 5.5 has been resolved. Impact occurred from 17:23 PT on October 23 / 00:23 UTC on October 24 to 17:34 PT on October 23 / 00:34 UTC on October 24. Oct 24 , 00:31 UTC Investigating - We are investigating elevated errors on requests to Claude Opus 5.5. We will provide an update as soon as possible.",
-      "published_at": "2026-10-24T00:37:17Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -258,7 +258,8 @@
     "https://status.claude.com/incidents/yzs0s90d8fm8",
     "https://status.claude.com/incidents/fbvlx4wx4zx5",
     "https://status.claude.com/incidents/yl30wkjblcm6",
-    "https://status.claude.com/incidents/0x1yvzkfmmxj"
+    "https://status.claude.com/incidents/0x1yvzkfmmxj",
+    "https://status.claude.com/incidents/fm226sc92blq"
   ],
   "scope": "https://status.claude.com/history.rss|50|None"
 }

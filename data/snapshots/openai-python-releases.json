@@ -1,9 +1,33 @@
 {
   "source_id": "openai-python-releases",
-  "taken_at": "2026-12-01T11:54:25.127345Z",
-  "etag": "W/\"908771546318188f0dbe9039b55bb25f9e5dcf76998cff906520e4e7f5f3ebab\"",
+  "taken_at": "2026-12-02T18:16:07.357435Z",
+  "etag": "W/\"2415731502648ad510d3f1c43ca9ca522eb32f54cca5579ab189c834783c7fda\"",
   "last_modified": null,
   "items": {
+    "465736876": {
+      "title": "v3.62.2",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
+      "hash": "60aee9e31499104b",
+      "summary": "## [3.62.2](https://github.com/openai/openai-python/compare/v3.62.1...v3.62.2) (2026-12-02)\n### Bug Fixes\n* **api:** support websockets 17 in the realtime extra ([#4359](https://github.com/openai/openai-python/issues/4359)) ([358c61e](https://github.com/openai/openai-python/commit/358c61e59107a7ce7c304c12c8e7ec28a84c65e0))",
+      "published_at": "2026-12-02T02:35:18Z",
+      "text": ""
+    },
+    "465684019": {
+      "title": "v3.62.1",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.1",
+      "hash": "169c05dda36b5027",
+      "summary": "## [3.62.1](https://github.com/openai/openai-python/compare/v3.62.0...v3.62.1) (2026-12-02)\n### Chores\n* upgrade ty to 1.0.0 ([#4356](https://github.com/openai/openai-python/issues/4356)) ([7e007e7](https://github.com/openai/openai-python/commit/7e007e76464183632788b6a9af840646a66249ea))",
+      "published_at": "2026-12-02T01:22:18Z",
+      "text": ""
+    },
+    "465566586": {
+      "title": "v3.62.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
+      "hash": "1b94e388cfd1ab29",
+      "summary": "## [3.62.0](https://github.com/openai/openai-python/compare/v3.61.0...v3.62.0) (2026-12-01)\n### Features\n* **api:** add health alert rules and notification retrieval ([#4355](https://github.com/openai/openai-python/issues/4355)) ([e5718c0](https://github.com/openai/openai-python/commit/e5718c0b5c68ec078d72e644eeec99dc9a3710d1))\n* **examples:** improve standalone examples and add live checks ([#4354](https://github.com/openai/openai-python/issues/4354)) ([8af22db](https://github.com/openai/openai-python/commit/8af22db479754ef6ce383dc2252d399a767f7c01))\n### Documentation\n* use GPT-6.2 Sol in SD…",
+      "published_at": "2026-12-01T22:57:00Z",
+      "text": ""
+    },
     "463960801": {
       "title": "v3.61.0",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
@@ -219,30 +243,6 @@
       "summary": "## [3.37.0](https://github.com/openai/openai-python/compare/v3.36.1...v3.37.0) (2026-10-22)\n### ⚠ BREAKING CHANGES\n* **api:** This minor release includes a breaking change to Decisions types. In Live response models, question `instructions` can now be a string or a list of structured text, image, or JSON parts; check `isinstance(question.instructions, str)` before using string operations and handle the structured form. Decisions request input types also include additional message roles and tool-history items, so update exhaustive type checks accordingly. Existing string instructions and `Deci…",
       "published_at": "2026-10-22T20:03:54Z",
       "text": ""
-    },
-    "420278928": {
-      "title": "v3.36.1",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.36.1",
-      "hash": "576b1555b5cdfdc2",
-      "summary": "## [3.36.1](https://github.com/openai/openai-python/compare/v3.36.0...v3.36.1) (2026-10-22)\n### Bug Fixes\n* **api:** honor per-call WebSocket query settings ([#4138](https://github.com/openai/openai-python/issues/4138)) ([d40a5e1](https://github.com/openai/openai-python/commit/d40a5e1283e6d91ed4bebac6e569b27d5fe02c52))\n* **examples:** stop microphone capture between recordings ([#4143](https://github.com/openai/openai-python/issues/4143)) ([26e5d92](https://github.com/openai/openai-python/commit/26e5d926966fc5c7e688790b21d66dc08d35eceb))\n* validate browser calls before reading driver state ([…",
-      "published_at": "2026-10-22T03:32:31Z",
-      "text": ""
-    },
-    "419755937": {
-      "title": "v3.36.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.36.0",
-      "hash": "8104c138b6902769",
-      "summary": "## [3.36.0](https://github.com/openai/openai-python/compare/v3.35.1...v3.36.0) (2026-10-21)\n### Features\n* add Vertex AI support for the Responses API ([#4139](https://github.com/openai/openai-python/issues/4139)) ([3e63d33](https://github.com/openai/openai-python/commit/3e63d33f6258f47285007aaee30df251d5127820))\n* **api:** add 30-minute cache-write usage counts ([#4111](https://github.com/openai/openai-python/issues/4111)) ([5589146](https://github.com/openai/openai-python/commit/5589146d738e0c38758e117b8383a02c2e4e2ee7))\n* **api:** add compaction trigger IDs ([#4122](https://github.com/open…",
-      "published_at": "2026-10-21T15:53:22Z",
-      "text": ""
-    },
-    "416162808": {
-      "title": "v3.35.1",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.35.1",
-      "hash": "5bb312cb4b033908",
-      "summary": "## [3.35.1](https://github.com/openai/openai-python/compare/v3.35.0...v3.35.1) (2026-10-18)\n### Bug Fixes\n* preserve beta Realtime byte reads on websockets 13 ([#4102](https://github.com/openai/openai-python/issues/4102)) ([5766349](https://github.com/openai/openai-python/commit/5766349b2eda3ef63389fe8a30b6a9a1082b33e9))",
-      "published_at": "2026-10-18T01:05:46Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -312,7 +312,10 @@
     "455857182",
     "457224576",
     "459067011",
-    "463960801"
+    "463960801",
+    "465736876",
+    "465684019",
+    "465566586"
   ],
   "scope": "https://github.com/openai/openai-python|50|None"
 }

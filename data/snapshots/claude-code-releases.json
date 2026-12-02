@@ -1,9 +1,17 @@
 {
   "source_id": "claude-code-releases",
-  "taken_at": "2026-12-01T11:54:24.214600Z",
-  "etag": "W/\"e6c73135b7f2c585e87403bc640db7505293382f30334d0e4320cee66a8c3c3a\"",
+  "taken_at": "2026-12-02T18:16:05.500368Z",
+  "etag": "W/\"d1af887aa585388d629c4dee6c303b93f2b8b7b8dbbc14bc2a9d2ed6ff192d00\"",
   "last_modified": null,
   "items": {
+    "465256201": {
+      "title": "v2.1.334",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "hash": "9cdab1f766c1b787",
+      "summary": "## What's changed\n- Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)\n- Windows: Added `/desktop` and `claude --desktop` on Arm computers\n- Added an Auto-compact window row to `/config` to see and change the size that `/autocompact` sets\n- Self-hosted runner: Added `--health-host 127.0.0.1` to the orchestrator, for its health and metrics pages\n- Added `placement: \"full\"` and `Client` `autoFocus` so a mod's pane can fill the terminal in fullscreen mod…",
+      "published_at": "2026-12-01T22:12:28Z",
+      "text": ""
+    },
     "463814025": {
       "title": "v2.1.333",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
@@ -235,14 +243,6 @@
       "summary": "## What's changed\n- Added `CLAUDE_CODE_RETRY_WATCHDOG_MAX_USAGE_LIMIT_WAIT_MS` so unattended retry mode (`CLAUDE_CODE_RETRY_WATCHDOG`) ends a request at a usage limit that resets too far away instead of waiting\n- Added OpenTelemetry tracing guidance to the `claude-api` skill, including setting up trace destinations with the `ant` CLI\n- Added the `%` motion to vim mode: jump to the matching bracket, alone or with d/c/y\n- Added `rows` to a mod's `Input`: a text field of several lines in the terminal, where Enter submits and Shift+Enter or a backslash before Enter starts a new line\n- Added `clas…",
       "published_at": "2026-10-15T19:22:06Z",
       "text": ""
-    },
-    "412815061": {
-      "title": "v2.1.300",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.300",
-      "hash": "99164017ec560b2e",
-      "summary": "## What's changed\n- Added `virtualText` to a mod's prompt decorations: text drawn in the prompt box that never enters the draft or the submitted prompt\n- Added `cache_creation_5m_tokens` and `cache_creation_1h_tokens` to the OpenTelemetry `api_request` event, splitting cache writes by lifetime\n- Added `$.ui.view({ agentId })` for mods: shows an agent's transcript in the main view when you ask, and `$.ui.view({})` goes back\n- Added a `dir` prop on a mod's `Text` for right-to-left text: on Windows and in VS Code's terminal its rows read in that direction and sit flush right\n- Added `/advisor` o…",
-      "published_at": "2026-10-14T18:24:25Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -306,7 +306,8 @@
     "453086311",
     "455828330",
     "457391405",
-    "463814025"
+    "463814025",
+    "465256201"
   ],
   "scope": "https://github.com/anthropics/claude-code|50|None"
 }

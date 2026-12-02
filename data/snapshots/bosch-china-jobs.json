@@ -1,9 +1,73 @@
 {
   "source_id": "bosch-china-jobs",
-  "taken_at": "2026-12-01T11:54:34.117684Z",
+  "taken_at": "2026-12-02T18:16:15.465149Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "744000164811544": {
+      "title": "电机控制算法专家(PMSM/FOC)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164811544",
+      "hash": "45b9a66dde414f6f",
+      "summary": "",
+      "published_at": "2026-12-02T14:47:01.115000Z",
+      "text": ""
+    },
+    "744000164748449": {
+      "title": "Project Purchasing Assistant_ M",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164748449",
+      "hash": "ea7ac98ada751eb8",
+      "summary": "",
+      "published_at": "2026-12-02T09:12:17.749000Z",
+      "text": ""
+    },
+    "744000164727348": {
+      "title": "泊车代驾规划算法专家_XC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164727348",
+      "hash": "42c2b9523d5fc08e",
+      "summary": "",
+      "published_at": "2026-12-02T06:30:00.238000Z",
+      "text": ""
+    },
+    "744000164723409": {
+      "title": "电机软件开发工程师-BCSC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164723409",
+      "hash": "e41f52db9f22e9d6",
+      "summary": "",
+      "published_at": "2026-12-02T05:24:11.469000Z",
+      "text": ""
+    },
+    "744000164719778": {
+      "title": "DevOps 平台架构师_XC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164719778",
+      "hash": "d3eeaa1c6554f645",
+      "summary": "",
+      "published_at": "2026-12-02T03:59:52.892000Z",
+      "text": ""
+    },
+    "744000164718379": {
+      "title": "中央研究院电驱动实验室工程师_SO",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164718379",
+      "hash": "0a9cada47b91527a",
+      "summary": "",
+      "published_at": "2026-12-02T03:30:00.267000Z",
+      "text": ""
+    },
+    "744000164716029": {
+      "title": "Sr.Finance Controller Manager",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164716029",
+      "hash": "52618b1b914f0338",
+      "summary": "",
+      "published_at": "2026-12-02T02:23:09.028000Z",
+      "text": ""
+    },
+    "744000164700779": {
+      "title": "Regional Expertise Owner Supply Chain Planning in AA_PT",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164700779",
+      "hash": "ac485f705564dba7",
+      "summary": "",
+      "published_at": "2026-12-02T01:38:05.438000Z",
+      "text": ""
+    },
     "744000164469199": {
       "title": "Power Electronic System Expert/电力电子系统专家_PS_RBCW",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164469199",
@@ -1442,14 +1506,6 @@
       "hash": "0ea46daa8d39035c",
       "summary": "",
       "published_at": "2026-10-27T09:53:36.079000Z",
-      "text": ""
-    },
-    "744000157995099": {
-      "title": "Sales Controlling for OE",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157995099",
-      "hash": "916aa72363b6392f",
-      "summary": "",
-      "published_at": "2026-10-27T09:21:25.092000Z",
       "text": ""
     },
     "744000157973628": {
@@ -3594,14 +3650,6 @@
       "hash": "6d1b64cca46ec512",
       "summary": "",
       "published_at": "2026-08-26T06:51:30.210000Z",
-      "text": ""
-    },
-    "744000145663658": {
-      "title": "Global Category Manager(Displays)_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000145663658",
-      "hash": "fef78521aa7bfdd7",
-      "summary": "",
-      "published_at": "2026-08-26T06:41:34.492000Z",
       "text": ""
     },
     "744000145653624": {
@@ -6810,14 +6858,6 @@
       "hash": "fe14b674a23a75a3",
       "summary": "",
       "published_at": "2026-05-12T10:47:57.786000Z",
-      "text": ""
-    },
-    "744000126024344": {
-      "title": "2WP_Marketing specialist",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126024344",
-      "hash": "1d948872f1409e9f",
-      "summary": "",
-      "published_at": "2026-05-12T08:41:58.516000Z",
       "text": ""
     },
     "744000126022519": {
@@ -12621,7 +12661,15 @@
     "744000164461742",
     "744000164248704",
     "744000164236579",
-    "744000164231964"
+    "744000164231964",
+    "744000164811544",
+    "744000164748449",
+    "744000164727348",
+    "744000164723409",
+    "744000164719778",
+    "744000164718379",
+    "744000164716029",
+    "744000164700779"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?country=cn&limit=100|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

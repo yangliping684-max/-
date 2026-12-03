@@ -1,7 +1,7 @@
 {
   "source_id": "lalamove-jobs",
-  "taken_at": "2026-12-02T18:16:02.142897Z",
-  "etag": "W/\"127539-pRSn51c0h/XxjNgdJKB43shrdBo\"",
+  "taken_at": "2026-12-03T22:08:34.951156Z",
+  "etag": "W/\"11b472-Pz5mA/8Jey5NpIJjjvQnFhLT2Cc\"",
   "last_modified": null,
   "items": {
     "8b1e674f-4b04-4bbc-9564-dcf235b37f60": {
@@ -10,14 +10,6 @@
       "hash": "67447e449ddf9074",
       "summary": "",
       "published_at": "2026-10-20T06:36:08.530000Z",
-      "text": ""
-    },
-    "919963ac-3e72-4b5d-91e8-5c509e097aa7": {
-      "title": "Account Executive",
-      "url": "https://jobs.lever.co/lalamove/919963ac-3e72-4b5d-91e8-5c509e097aa7",
-      "hash": "67447e449ddf9074",
-      "summary": "",
-      "published_at": "2026-10-14T10:54:49.867000Z",
       "text": ""
     },
     "a509109c-17b2-451d-a04e-3bba46562794": {
@@ -332,12 +324,12 @@
       "published_at": "2026-11-30T03:40:33.815000Z",
       "text": ""
     },
-    "a6140e33-2ed9-4156-96dc-5bc1226e369c": {
+    "6b15ef2d-6028-4eb6-8766-51a589402f8f": {
       "title": "Driver Operations Associate",
-      "url": "https://jobs.lever.co/lalamove/a6140e33-2ed9-4156-96dc-5bc1226e369c",
+      "url": "https://jobs.lever.co/lalamove/6b15ef2d-6028-4eb6-8766-51a589402f8f",
       "hash": "78f73153d43a6689",
       "summary": "",
-      "published_at": "2026-10-27T08:40:34.823000Z",
+      "published_at": "2026-12-03T02:01:34.537000Z",
       "text": ""
     },
     "f83bb900-c4af-4439-b5d8-ecc559a4b0fc": {
@@ -404,14 +396,6 @@
       "published_at": "2026-09-01T08:46:07.145000Z",
       "text": ""
     },
-    "2ab5004f-ae52-4c72-bb4e-d0d4c6661f27": {
-      "title": "Driver Operations Associate (Fleet Operations)",
-      "url": "https://jobs.lever.co/lalamove/2ab5004f-ae52-4c72-bb4e-d0d4c6661f27",
-      "hash": "87944ac7c75ec4e5",
-      "summary": "",
-      "published_at": "2026-09-15T08:48:38.398000Z",
-      "text": ""
-    },
     "8c51f0a3-92ad-4f0a-bf9a-98409ab8394b": {
       "title": "Driver Operations Associate (Long Haul)",
       "url": "https://jobs.lever.co/lalamove/8c51f0a3-92ad-4f0a-bf9a-98409ab8394b",
@@ -458,14 +442,6 @@
       "hash": "4bc4c43e28c58d62",
       "summary": "",
       "published_at": "2026-08-05T07:49:06.019000Z",
-      "text": ""
-    },
-    "95a0b972-186f-4bfe-838d-cb456b357997": {
-      "title": "Driver Operations Associate (Partnership Management | 6-month contract)",
-      "url": "https://jobs.lever.co/lalamove/95a0b972-186f-4bfe-838d-cb456b357997",
-      "hash": "4bc4c43e28c58d62",
-      "summary": "",
-      "published_at": "2026-09-25T06:38:39.642000Z",
       "text": ""
     },
     "9b310ea4-eb43-43a3-aa29-728212b384bc": {
@@ -842,6 +818,14 @@
       "hash": "1cd56d53f4a618ab",
       "summary": "",
       "published_at": "2026-02-17T12:26:47.549000Z",
+      "text": ""
+    },
+    "0c0f5c6a-4fe5-41c7-b482-6621fc2b1a28": {
+      "title": "Sales Associate",
+      "url": "https://jobs.lever.co/lalamove/0c0f5c6a-4fe5-41c7-b482-6621fc2b1a28",
+      "hash": "29b60b94728a1cc5",
+      "summary": "",
+      "published_at": "2026-12-03T02:01:02.267000Z",
       "text": ""
     },
     "5a779361-1f83-4ab1-b4c5-e8ef98708506": {
@@ -1393,7 +1377,9 @@
     "3e7e0588-2112-400d-99e1-eedf2d689cf6",
     "8c51f0a3-92ad-4f0a-bf9a-98409ab8394b",
     "f8e038f4-caf8-4ca2-bd95-34d78cd4a1c9",
-    "56db7149-64c0-4831-a420-f2ebcfed053e"
+    "56db7149-64c0-4831-a420-f2ebcfed053e",
+    "6b15ef2d-6028-4eb6-8766-51a589402f8f",
+    "0c0f5c6a-4fe5-41c7-b482-6621fc2b1a28"
   ],
   "scope": "https://api.lever.co/v0/postings/lalamove?mode=json|2000|None"
 }

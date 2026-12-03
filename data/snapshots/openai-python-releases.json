@@ -1,9 +1,17 @@
 {
   "source_id": "openai-python-releases",
-  "taken_at": "2026-12-02T18:16:07.357435Z",
-  "etag": "W/\"2415731502648ad510d3f1c43ca9ca522eb32f54cca5579ab189c834783c7fda\"",
+  "taken_at": "2026-12-03T22:08:44.885629Z",
+  "etag": "W/\"bc4f3b8806316f7194ef297db64b5fb9cbcd80c0a3837e67eef712ca3fe4af9b\"",
   "last_modified": null,
   "items": {
+    "467304117": {
+      "title": "v3.63.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+      "hash": "a582e9a872172913",
+      "summary": "## [3.63.0](https://github.com/openai/openai-python/compare/v3.62.2...v3.63.0) (2026-12-03)\n### Features\n* **api:** support monthly spend limits on project API keys ([#4366](https://github.com/openai/openai-python/issues/4366)) ([83f5849](https://github.com/openai/openai-python/commit/83f5849fc7948c9fd72a16de1f55b810780554d3))\n### Chores\n* **api:** clarify blocking agent context compaction ([#4361](https://github.com/openai/openai-python/issues/4361)) ([f0ec4f9](https://github.com/openai/openai-python/commit/f0ec4f94f93a110a72b8c991fd1f3155322bf957))\n* **api:** clarify environment file upload…",
+      "published_at": "2026-12-03T05:40:40Z",
+      "text": ""
+    },
     "465736876": {
       "title": "v3.62.2",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
@@ -235,14 +243,6 @@
       "summary": "## [3.38.0](https://github.com/openai/openai-python/compare/v3.37.0...v3.38.0) (2026-10-25)\n### Features\n* **api:** add delegation controls and prompt cache lifetimes ([#4169](https://github.com/openai/openai-python/issues/4169)) ([43045fc](https://github.com/openai/openai-python/commit/43045fcaf91aec08571e54c57706597cefd32d45))\n* **api:** expand Live Decision item and question types ([#4175](https://github.com/openai/openai-python/issues/4175)) ([5d72315](https://github.com/openai/openai-python/commit/5d72315876ffd8b72b958623ef4db26da3fb1e61))\n### Bug Fixes\n* **agents:** clarify result schem…",
       "published_at": "2026-10-26T16:35:03Z",
       "text": ""
-    },
-    "421147654": {
-      "title": "v3.37.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.37.0",
-      "hash": "167c7f47afdf175c",
-      "summary": "## [3.37.0](https://github.com/openai/openai-python/compare/v3.36.1...v3.37.0) (2026-10-22)\n### ⚠ BREAKING CHANGES\n* **api:** This minor release includes a breaking change to Decisions types. In Live response models, question `instructions` can now be a string or a list of structured text, image, or JSON parts; check `isinstance(question.instructions, str)` before using string operations and handle the structured form. Decisions request input types also include additional message roles and tool-history items, so update exhaustive type checks accordingly. Existing string instructions and `Deci…",
-      "published_at": "2026-10-22T20:03:54Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -315,7 +315,8 @@
     "463960801",
     "465736876",
     "465684019",
-    "465566586"
+    "465566586",
+    "467304117"
   ],
   "scope": "https://github.com/openai/openai-python|50|None"
 }

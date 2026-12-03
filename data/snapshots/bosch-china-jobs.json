@@ -1,9 +1,41 @@
 {
   "source_id": "bosch-china-jobs",
-  "taken_at": "2026-12-02T18:16:15.465149Z",
+  "taken_at": "2026-12-03T22:08:53.357875Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "744000164975604": {
+      "title": "行走机械系统与软件开发工程师_DCCB",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164975604",
+      "hash": "44bdfce2080c5786",
+      "summary": "",
+      "published_at": "2026-12-03T08:35:23.158000Z",
+      "text": ""
+    },
+    "744000164956694": {
+      "title": "Systems Engineer(Powertrain)_ EM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164956694",
+      "hash": "89876cc10500b5af",
+      "summary": "",
+      "published_at": "2026-12-03T06:16:40.606000Z",
+      "text": ""
+    },
+    "744000164946539": {
+      "title": "Purchasing Project Engineer/项目采购工程师_PS_RBCW",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164946539",
+      "hash": "0e850efef1220337",
+      "summary": "",
+      "published_at": "2026-12-03T03:09:33.828000Z",
+      "text": ""
+    },
+    "744000164946320": {
+      "title": "Customer Quality Engineer/客户质量工程师_PS_RBCW",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164946320",
+      "hash": "7800ab27686b8a3e",
+      "summary": "",
+      "published_at": "2026-12-03T03:07:34.198000Z",
+      "text": ""
+    },
     "744000164811544": {
       "title": "电机控制算法专家(PMSM/FOC)_VM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164811544",
@@ -4580,14 +4612,6 @@
       "published_at": "2026-07-29T02:46:55.616000Z",
       "text": ""
     },
-    "744000140186870": {
-      "title": "企业传播专员_CDP",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140186870",
-      "hash": "f8052cd5df2e4427",
-      "summary": "",
-      "published_at": "2026-07-28T09:13:50.395000Z",
-      "text": ""
-    },
     "744000140179766": {
       "title": "电液工程师",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140179766",
@@ -7300,14 +7324,6 @@
       "published_at": "2026-04-29T14:12:26.601000Z",
       "text": ""
     },
-    "744000123703599": {
-      "title": "Systems Engineer(Powertrain)_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123703599",
-      "hash": "89876cc10500b5af",
-      "summary": "",
-      "published_at": "2026-04-29T14:08:49.459000Z",
-      "text": ""
-    },
     "744000123632599": {
       "title": "Data Expert_C",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123632599",
@@ -7378,14 +7394,6 @@
       "hash": "aebb94234e7aec1e",
       "summary": "",
       "published_at": "2026-04-28T07:47:58.490000Z",
-      "text": ""
-    },
-    "744000123361769": {
-      "title": "Customer Quality Engineer/客户质量工程师_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123361769",
-      "hash": "7800ab27686b8a3e",
-      "summary": "",
-      "published_at": "2026-04-28T06:47:47.950000Z",
       "text": ""
     },
     "744000123357539": {
@@ -12669,7 +12677,11 @@
     "744000164719778",
     "744000164718379",
     "744000164716029",
-    "744000164700779"
+    "744000164700779",
+    "744000164975604",
+    "744000164956694",
+    "744000164946539",
+    "744000164946320"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?country=cn&limit=100|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

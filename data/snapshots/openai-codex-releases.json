@@ -1,47 +1,47 @@
 {
   "source_id": "openai-codex-releases",
-  "taken_at": "2026-12-02T18:16:51.537093Z",
-  "etag": "W/\"7036d07f771e9a4471d8d57fe78b53aecd08e41a57cd3ceb2bb4ef3a9b249d48\"",
+  "taken_at": "2026-12-03T22:09:28.989599Z",
+  "etag": "W/\"7d83ca8dcb4019872bc12dac923d33a962c40e2ae07dfb32c20ad6500abc2198\"",
   "last_modified": null,
   "items": {
-    "465721177": {
-      "title": "0.173.0 (rust-v0.173.0)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
-      "hash": "6ff853c51afdf38a",
-      "summary": "## New Features\n- Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637)\n- Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and `\\widetilde` over a single character. (#62550, #62554, #62577)\n- Codex shares MCP connections by default and supports older local servers that require `initialize` as their first request. (#62552)\n- Supported synchronous command and MCP tool hooks can set `onFailure` to `block`. A failed `PreToolUse` check then prevents the tool from ru…",
-      "published_at": "2026-12-02T02:16:28Z",
+    "468344452": {
+      "title": "0.175.0-alpha.26 (rust-v0.175.0-alpha.26)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.26",
+      "hash": "1cf77674df856e6e",
+      "summary": "Release 0.175.0-alpha.26",
+      "published_at": "2026-12-03T21:02:12Z",
       "text": ""
     },
-    "466614916": {
-      "title": "0.175.0-alpha.9 (rust-v0.175.0-alpha.9)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.9",
-      "hash": "4a3d61dfe018a935",
-      "summary": "Release 0.175.0-alpha.9",
-      "published_at": "2026-12-02T16:46:45Z",
+    "468223771": {
+      "title": "0.175.0-alpha.25 (rust-v0.175.0-alpha.25)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.25",
+      "hash": "65ec08921fd518f5",
+      "summary": "Release 0.175.0-alpha.25",
+      "published_at": "2026-12-03T19:14:33Z",
       "text": ""
     },
-    "466494570": {
-      "title": "0.175.0-alpha.8 (rust-v0.175.0-alpha.8)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.8",
-      "hash": "be7441e99d4808ae",
-      "summary": "Release 0.175.0-alpha.8",
-      "published_at": "2026-12-02T15:15:20Z",
+    "468120048": {
+      "title": "0.175.0-alpha.24 (rust-v0.175.0-alpha.24)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.24",
+      "hash": "40e5443a945f3855",
+      "summary": "Release 0.175.0-alpha.24",
+      "published_at": "2026-12-03T17:43:56Z",
       "text": ""
     },
-    "466370485": {
-      "title": "0.175.0-alpha.7 (rust-v0.175.0-alpha.7)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.7",
-      "hash": "78ee78b7c80a9da7",
-      "summary": "Release 0.175.0-alpha.7",
-      "published_at": "2026-12-02T13:45:49Z",
+    "467980404": {
+      "title": "0.175.0-alpha.23 (rust-v0.175.0-alpha.23)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23",
+      "hash": "f5ebfc0935caa8f0",
+      "summary": "Release 0.175.0-alpha.23",
+      "published_at": "2026-12-03T15:52:42Z",
       "text": ""
     },
-    "466273718": {
-      "title": "0.175.0-alpha.6 (rust-v0.175.0-alpha.6)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.6",
-      "hash": "e0f9f169dee55e5b",
-      "summary": "Release 0.175.0-alpha.6",
-      "published_at": "2026-12-02T12:28:27Z",
+    "467840016": {
+      "title": "0.175.0-alpha.22 (rust-v0.175.0-alpha.22)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.22",
+      "hash": "66bd475f96baa956",
+      "summary": "Release 0.175.0-alpha.22",
+      "published_at": "2026-12-03T14:10:16Z",
       "text": ""
     }
   },
@@ -161,7 +161,12 @@
     "466614916",
     "466494570",
     "466370485",
-    "466273718"
+    "466273718",
+    "468344452",
+    "468223771",
+    "468120048",
+    "467980404",
+    "467840016"
   ],
   "scope": "https://github.com/openai/codex|5|None"
 }

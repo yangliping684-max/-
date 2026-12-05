@@ -1,7 +1,7 @@
 {
   "source_id": "anthropic-jobs",
-  "taken_at": "2026-12-04T11:33:48.286437Z",
-  "etag": "W/\"b198a6d332ab0ace2ff464ee7f01768d\"",
+  "taken_at": "2026-12-05T04:25:25.684443Z",
+  "etag": "W/\"a456bbaa0cb9510b62e809ad5bf871a6\"",
   "last_modified": null,
   "items": {
     "5456619008": {
@@ -44,14 +44,6 @@
       "published_at": "2026-08-20T20:55:45Z",
       "text": ""
     },
-    "5391313008": {
-      "title": "Account Executive, Startups",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
-      "hash": "ea0b74e52d814a51",
-      "summary": "",
-      "published_at": "2026-09-07T16:12:06Z",
-      "text": ""
-    },
     "5400138008": {
       "title": "Account Executive, Startups",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400138008",
@@ -60,12 +52,28 @@
       "published_at": "2026-08-24T20:19:13Z",
       "text": ""
     },
+    "5391313008": {
+      "title": "Account Executive, Startups",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
+      "hash": "ea0b74e52d814a51",
+      "summary": "",
+      "published_at": "2026-09-07T16:12:06Z",
+      "text": ""
+    },
     "5471539008": {
       "title": "Accounting Analytics & BI Engineer",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471539008",
       "hash": "4a56f5cfd0af3f3b",
       "summary": "",
       "published_at": "2026-11-04T16:39:44Z",
+      "text": ""
+    },
+    "5503243008": {
+      "title": "Administrative Business Partner, Reinforcement Learning",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503243008",
+      "hash": "7a0792dd3cedacb3",
+      "summary": "",
+      "published_at": "2026-12-05T01:11:14Z",
       "text": ""
     },
     "5382750008": {
@@ -188,12 +196,28 @@
       "published_at": "2026-08-11T15:02:55Z",
       "text": ""
     },
+    "5450798008": {
+      "title": "Applied AI Architect",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
+      "hash": "da7a515247eb1926",
+      "summary": "",
+      "published_at": "2026-11-02T09:33:31Z",
+      "text": ""
+    },
     "5443882008": {
       "title": "Applied AI Architect",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008",
       "hash": "da7a515247eb1926",
       "summary": "",
       "published_at": "2026-10-08T05:01:57Z",
+      "text": ""
+    },
+    "5076109008": {
+      "title": "Applied AI Architect",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008",
+      "hash": "da7a515247eb1926",
+      "summary": "",
+      "published_at": "2026-01-23T00:50:45Z",
       "text": ""
     },
     "5476577008": {
@@ -212,20 +236,12 @@
       "published_at": "2026-09-21T07:22:45Z",
       "text": ""
     },
-    "5450798008": {
-      "title": "Applied AI Architect",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
-      "hash": "da7a515247eb1926",
+    "5486776008": {
+      "title": "Applied AI Architect, Beneficial Deployment",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+      "hash": "a777883cf016ced3",
       "summary": "",
-      "published_at": "2026-11-02T09:33:31Z",
-      "text": ""
-    },
-    "5076109008": {
-      "title": "Applied AI Architect",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008",
-      "hash": "da7a515247eb1926",
-      "summary": "",
-      "published_at": "2026-01-23T00:50:45Z",
+      "published_at": "2026-11-20T02:32:30Z",
       "text": ""
     },
     "5486780008": {
@@ -234,14 +250,6 @@
       "hash": "a777883cf016ced3",
       "summary": "",
       "published_at": "2026-11-20T02:35:45Z",
-      "text": ""
-    },
-    "5486776008": {
-      "title": "Applied AI Architect, Beneficial Deployment",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
-      "hash": "a777883cf016ced3",
-      "summary": "",
-      "published_at": "2026-11-20T02:32:30Z",
       "text": ""
     },
     "5471361008": {
@@ -308,22 +316,6 @@
       "published_at": "2026-11-03T13:49:17Z",
       "text": ""
     },
-    "5466640008": {
-      "title": "Applied AI Architect, Industries",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
-      "hash": "6615300c4b11879c",
-      "summary": "",
-      "published_at": "2026-11-24T13:12:53Z",
-      "text": ""
-    },
-    "5502013008": {
-      "title": "Applied AI Architect, Industries",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
-      "hash": "6615300c4b11879c",
-      "summary": "",
-      "published_at": "2026-12-04T11:18:41Z",
-      "text": ""
-    },
     "4461444008": {
       "title": "Applied AI Architect, Industries",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/4461444008",
@@ -338,6 +330,22 @@
       "hash": "6615300c4b11879c",
       "summary": "",
       "published_at": "2026-11-18T10:25:06Z",
+      "text": ""
+    },
+    "5466640008": {
+      "title": "Applied AI Architect, Industries",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
+      "hash": "6615300c4b11879c",
+      "summary": "",
+      "published_at": "2026-11-24T13:12:53Z",
+      "text": ""
+    },
+    "5502013008": {
+      "title": "Applied AI Architect, Industries",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
+      "hash": "6615300c4b11879c",
+      "summary": "",
+      "published_at": "2026-12-04T11:18:41Z",
       "text": ""
     },
     "5390770008": {
@@ -364,14 +372,6 @@
       "published_at": "2026-11-06T17:43:11Z",
       "text": ""
     },
-    "5447368008": {
-      "title": "Applied AI Architect, Partnerships",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447368008",
-      "hash": "d1868928a8c114a8",
-      "summary": "",
-      "published_at": "2026-10-08T18:10:17Z",
-      "text": ""
-    },
     "5472677008": {
       "title": "Applied AI Architect, Partnerships",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
@@ -386,6 +386,14 @@
       "hash": "d1868928a8c114a8",
       "summary": "",
       "published_at": "2026-09-28T07:22:51Z",
+      "text": ""
+    },
+    "5447368008": {
+      "title": "Applied AI Architect, Partnerships",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447368008",
+      "hash": "d1868928a8c114a8",
+      "summary": "",
+      "published_at": "2026-10-08T18:10:17Z",
       "text": ""
     },
     "5426933008": {
@@ -660,20 +668,20 @@
       "published_at": "2026-09-03T00:01:45Z",
       "text": ""
     },
-    "5496157008": {
-      "title": "Business Development Representative",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496157008",
-      "hash": "cf306e192790cc1a",
-      "summary": "",
-      "published_at": "2026-12-01T01:16:25Z",
-      "text": ""
-    },
     "5396186008": {
       "title": "Business Development Representative",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5396186008",
       "hash": "cf306e192790cc1a",
       "summary": "",
       "published_at": "2026-08-19T20:57:33Z",
+      "text": ""
+    },
+    "5496157008": {
+      "title": "Business Development Representative",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496157008",
+      "hash": "cf306e192790cc1a",
+      "summary": "",
+      "published_at": "2026-12-01T01:16:25Z",
       "text": ""
     },
     "5471118008": {
@@ -762,6 +770,14 @@
       "hash": "627b5f6bec17f224",
       "summary": "",
       "published_at": "2026-11-20T19:48:38Z",
+      "text": ""
+    },
+    "5499848008": {
+      "title": "Commercial Counsel, Procurement",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499848008",
+      "hash": "2d50caa5a1936d14",
+      "summary": "",
+      "published_at": "2026-12-04T23:19:56Z",
       "text": ""
     },
     "5494132008": {
@@ -972,20 +988,20 @@
       "published_at": "2026-12-01T16:22:29Z",
       "text": ""
     },
-    "5463187008": {
-      "title": "Customer Program Manager, Executive Briefings",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5463187008",
-      "hash": "6946fd8ba55e0e78",
-      "summary": "",
-      "published_at": "2026-11-03T18:35:36Z",
-      "text": ""
-    },
     "5449415008": {
       "title": "Customer Program Manager, Executive Briefings",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5449415008",
       "hash": "6946fd8ba55e0e78",
       "summary": "",
       "published_at": "2026-10-16T20:21:34Z",
+      "text": ""
+    },
+    "5463187008": {
+      "title": "Customer Program Manager, Executive Briefings",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5463187008",
+      "hash": "6946fd8ba55e0e78",
+      "summary": "",
+      "published_at": "2026-11-03T18:35:36Z",
       "text": ""
     },
     "5451376008": {
@@ -996,20 +1012,20 @@
       "published_at": "2026-10-21T14:57:15Z",
       "text": ""
     },
-    "5391102008": {
-      "title": "Customer Success Manager",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391102008",
-      "hash": "ae3b8277f4ab5a11",
-      "summary": "",
-      "published_at": "2026-08-19T10:29:09Z",
-      "text": ""
-    },
     "5456491008": {
       "title": "Customer Success Manager",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456491008",
       "hash": "ae3b8277f4ab5a11",
       "summary": "",
       "published_at": "2026-10-19T09:37:49Z",
+      "text": ""
+    },
+    "5391102008": {
+      "title": "Customer Success Manager",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391102008",
+      "hash": "ae3b8277f4ab5a11",
+      "summary": "",
+      "published_at": "2026-08-19T10:29:09Z",
       "text": ""
     },
     "5391112008": {
@@ -1292,6 +1308,14 @@
       "published_at": "2026-10-06T17:27:29Z",
       "text": ""
     },
+    "5501861008": {
+      "title": "Director, Tax Policy and Special Projects",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501861008",
+      "hash": "f798dccbadbd82bb",
+      "summary": "",
+      "published_at": "2026-12-04T17:10:46Z",
+      "text": ""
+    },
     "5205541008": {
       "title": "Director, Technical Revenue Accounting",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5205541008",
@@ -1564,14 +1588,6 @@
       "published_at": "2026-04-21T22:40:37Z",
       "text": ""
     },
-    "5160180008": {
-      "title": "Enterprise Account Executive, Federal Partners Sales",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5160180008",
-      "hash": "0426b99c7ef823a2",
-      "summary": "",
-      "published_at": "2026-03-20T15:13:46Z",
-      "text": ""
-    },
     "5497776008": {
       "title": "Enterprise Account Executive, Financial Services, CEE",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497776008",
@@ -1628,14 +1644,6 @@
       "published_at": "2026-12-01T17:04:45Z",
       "text": ""
     },
-    "5458064008": {
-      "title": "Enterprise Account Executive, Public Sector",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458064008",
-      "hash": "cec8d541e081d6a9",
-      "summary": "",
-      "published_at": "2026-10-29T13:41:13Z",
-      "text": ""
-    },
     "5458689008": {
       "title": "Enterprise Account Executive, Public Sector",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458689008",
@@ -1644,12 +1652,28 @@
       "published_at": "2026-10-29T13:49:57Z",
       "text": ""
     },
+    "5458064008": {
+      "title": "Enterprise Account Executive, Public Sector",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458064008",
+      "hash": "cec8d541e081d6a9",
+      "summary": "",
+      "published_at": "2026-10-29T13:41:13Z",
+      "text": ""
+    },
     "5426621008": {
       "title": "Enterprise Account Executive, Public Sector, DACH",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426621008",
       "hash": "c952296a1e965071",
       "summary": "",
       "published_at": "2026-09-17T14:40:34Z",
+      "text": ""
+    },
+    "5160180008": {
+      "title": "Enterprise Account Executive, Public Sector Partners Sales",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5160180008",
+      "hash": "397e2039ec39bfb9",
+      "summary": "",
+      "published_at": "2026-03-20T15:13:46Z",
       "text": ""
     },
     "5385626008": {
@@ -1724,12 +1748,12 @@
       "published_at": "2026-10-20T20:13:44Z",
       "text": ""
     },
-    "5437933008": {
+    "5358090008": {
       "title": "Finance & Strategy, Deal Strategy",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437933008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
       "hash": "41632ad4c9d3b9f7",
       "summary": "",
-      "published_at": "2026-09-29T16:23:31Z",
+      "published_at": "2026-08-10T15:04:14Z",
       "text": ""
     },
     "5433843008": {
@@ -1740,12 +1764,12 @@
       "published_at": "2026-09-25T13:01:07Z",
       "text": ""
     },
-    "5358090008": {
+    "5437933008": {
       "title": "Finance & Strategy, Deal Strategy",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437933008",
       "hash": "41632ad4c9d3b9f7",
       "summary": "",
-      "published_at": "2026-08-10T15:04:14Z",
+      "published_at": "2026-09-29T16:23:31Z",
       "text": ""
     },
     "5448886008": {
@@ -1788,14 +1812,6 @@
       "published_at": "2026-09-14T09:07:58Z",
       "text": ""
     },
-    "5391021008": {
-      "title": "Forward Deployed Engineer",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391021008",
-      "hash": "eab60bd51f9d2dc9",
-      "summary": "",
-      "published_at": "2026-08-17T11:59:59Z",
-      "text": ""
-    },
     "5391016008": {
       "title": "Forward Deployed Engineer",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
@@ -1804,12 +1820,28 @@
       "published_at": "2026-08-17T12:05:11Z",
       "text": ""
     },
+    "5391021008": {
+      "title": "Forward Deployed Engineer",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391021008",
+      "hash": "eab60bd51f9d2dc9",
+      "summary": "",
+      "published_at": "2026-08-17T11:59:59Z",
+      "text": ""
+    },
     "5497409008": {
       "title": "Forward Deployed Engineer",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497409008",
       "hash": "eab60bd51f9d2dc9",
       "summary": "",
       "published_at": "2026-12-04T07:33:24Z",
+      "text": ""
+    },
+    "5500970008": {
+      "title": "Frontend Chip Design Engineer",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5500970008",
+      "hash": "79602347101a5600",
+      "summary": "",
+      "published_at": "2026-12-04T21:34:11Z",
       "text": ""
     },
     "5386971008": {
@@ -1836,6 +1868,14 @@
       "published_at": "2026-06-02T19:59:22Z",
       "text": ""
     },
+    "5500928008": {
+      "title": "Global Partner Community & Engagement Lead",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5500928008",
+      "hash": "8ce9b0a4b3222eec",
+      "summary": "",
+      "published_at": "2026-12-05T03:18:38Z",
+      "text": ""
+    },
     "4423394008": {
       "title": "Growth Account Executive, AI Native",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/4423394008",
@@ -1844,20 +1884,20 @@
       "published_at": "2024-12-05T22:14:32Z",
       "text": ""
     },
-    "5440799008": {
-      "title": "Growth Account Executive, Startups",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440799008",
-      "hash": "fe7acf8fb629feba",
-      "summary": "",
-      "published_at": "2026-10-01T10:48:58Z",
-      "text": ""
-    },
     "5079916008": {
       "title": "Growth Account Executive, Startups",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5079916008",
       "hash": "fe7acf8fb629feba",
       "summary": "",
       "published_at": "2026-01-21T21:21:10Z",
+      "text": ""
+    },
+    "5440799008": {
+      "title": "Growth Account Executive, Startups",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440799008",
+      "hash": "fe7acf8fb629feba",
+      "summary": "",
+      "published_at": "2026-10-01T10:48:58Z",
       "text": ""
     },
     "5485591008": {
@@ -2252,12 +2292,12 @@
       "published_at": "2026-10-18T01:02:10Z",
       "text": ""
     },
-    "5443331008": {
-      "title": "Manager, Applied AI Architect",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443331008",
-      "hash": "f66919daafd82faa",
+    "5492007008": {
+      "title": "Manager, Account Executive - Strategic AI Native Businesses",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5492007008",
+      "hash": "5a87f8448d6a83d9",
       "summary": "",
-      "published_at": "2026-10-13T03:07:58Z",
+      "published_at": "2026-12-04T15:42:16Z",
       "text": ""
     },
     "5480986008": {
@@ -2266,6 +2306,14 @@
       "hash": "f66919daafd82faa",
       "summary": "",
       "published_at": "2026-11-21T12:24:21Z",
+      "text": ""
+    },
+    "5443331008": {
+      "title": "Manager, Applied AI Architect",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443331008",
+      "hash": "f66919daafd82faa",
+      "summary": "",
+      "published_at": "2026-10-13T03:07:58Z",
       "text": ""
     },
     "5390890008": {
@@ -2340,6 +2388,14 @@
       "published_at": "2026-10-27T17:25:14Z",
       "text": ""
     },
+    "5496219008": {
+      "title": "Manager, Enterprise Sales, Automotive",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496219008",
+      "hash": "f83906dcf20d39e0",
+      "summary": "",
+      "published_at": "2026-12-04T11:43:48Z",
+      "text": ""
+    },
     "5282833008": {
       "title": "Manager, Enterprise Sales - Hedge Funds",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5282833008",
@@ -2372,14 +2428,6 @@
       "published_at": "2026-10-27T17:49:20Z",
       "text": ""
     },
-    "5099753008": {
-      "title": "Manager, Forward Deployed Engineering",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5099753008",
-      "hash": "fa979207eb21de3e",
-      "summary": "",
-      "published_at": "2026-02-05T18:02:26Z",
-      "text": ""
-    },
     "5385634008": {
       "title": "Manager, Forward Deployed Engineering",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385634008",
@@ -2388,20 +2436,28 @@
       "published_at": "2026-08-13T15:33:27Z",
       "text": ""
     },
-    "5471721008": {
-      "title": "Manager, Forward Deployed Engineering",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
-      "hash": "fa979207eb21de3e",
-      "summary": "",
-      "published_at": "2026-11-04T10:14:43Z",
-      "text": ""
-    },
     "5442048008": {
       "title": "Manager, Forward Deployed Engineering",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008",
       "hash": "fa979207eb21de3e",
       "summary": "",
       "published_at": "2026-11-03T21:54:03Z",
+      "text": ""
+    },
+    "5099753008": {
+      "title": "Manager, Forward Deployed Engineering",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5099753008",
+      "hash": "fa979207eb21de3e",
+      "summary": "",
+      "published_at": "2026-02-05T18:02:26Z",
+      "text": ""
+    },
+    "5471721008": {
+      "title": "Manager, Forward Deployed Engineering",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
+      "hash": "fa979207eb21de3e",
+      "summary": "",
+      "published_at": "2026-11-04T10:14:43Z",
       "text": ""
     },
     "4976328008": {
@@ -2442,6 +2498,38 @@
       "hash": "c066e4ef34f0158f",
       "summary": "",
       "published_at": "2026-10-20T23:11:04Z",
+      "text": ""
+    },
+    "5501829008": {
+      "title": "Manager, Strategic Account Executive, Energy & Resources",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501829008",
+      "hash": "4c10a43c6cba2d6a",
+      "summary": "",
+      "published_at": "2026-12-04T22:22:55Z",
+      "text": ""
+    },
+    "5501804008": {
+      "title": "Manager, Strategic Account Executive, Industrials",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501804008",
+      "hash": "6efe76cb8384aa95",
+      "summary": "",
+      "published_at": "2026-12-04T22:22:38Z",
+      "text": ""
+    },
+    "5501828008": {
+      "title": "Manager, Strategic Account Executive, Manufacturing",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501828008",
+      "hash": "71747752b2eefa44",
+      "summary": "",
+      "published_at": "2026-12-04T22:23:01Z",
+      "text": ""
+    },
+    "5501827008": {
+      "title": "Manager, Strategic Account Executive, Semiconductors & High Tech",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501827008",
+      "hash": "ccbab74dc9ea5902",
+      "summary": "",
+      "published_at": "2026-12-04T22:23:07Z",
       "text": ""
     },
     "5426631008": {
@@ -2524,20 +2612,12 @@
       "published_at": "2026-02-02T22:15:17Z",
       "text": ""
     },
-    "5443897008": {
-      "title": "New Hire Onboarding Operations Coordinator",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008",
-      "hash": "2e4aa65ed2840cae",
-      "summary": "",
-      "published_at": "2026-12-01T00:44:02Z",
-      "text": ""
-    },
-    "5316565008": {
+    "5501536008": {
       "title": "Offensive Hardware Security Engineer, Platform Security",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5316565008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008",
       "hash": "c388f314bcf99681",
       "summary": "",
-      "published_at": "2026-07-10T20:04:07Z",
+      "published_at": "2026-12-04T23:59:25Z",
       "text": ""
     },
     "5358138008": {
@@ -2668,14 +2748,6 @@
       "published_at": "2026-12-01T16:49:41Z",
       "text": ""
     },
-    "5464485008": {
-      "title": "Partner Specializations Lead",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5464485008",
-      "hash": "9f920d94fe29e154",
-      "summary": "",
-      "published_at": "2026-11-04T01:00:17Z",
-      "text": ""
-    },
     "5391215008": {
       "title": "Partner Success Lead",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391215008",
@@ -2746,6 +2818,14 @@
       "hash": "b89eb277073c9855",
       "summary": "",
       "published_at": "2026-09-29T16:53:09Z",
+      "text": ""
+    },
+    "5499471008": {
+      "title": "Policy Communications Manager, DC",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499471008",
+      "hash": "65e0f417343f8d29",
+      "summary": "",
+      "published_at": "2026-12-04T15:38:14Z",
       "text": ""
     },
     "5445316008": {
@@ -2868,14 +2948,6 @@
       "published_at": "2026-08-31T14:50:59Z",
       "text": ""
     },
-    "5434369008": {
-      "title": "Product Manager, Enterprise Privacy",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434369008",
-      "hash": "db1211d78f0ba807",
-      "summary": "",
-      "published_at": "2026-10-07T17:23:27Z",
-      "text": ""
-    },
     "5497327008": {
       "title": "Product Manager, GTM Agents",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008",
@@ -2946,6 +3018,14 @@
       "hash": "f0ac9995e2d3e444",
       "summary": "",
       "published_at": "2026-12-01T23:12:39Z",
+      "text": ""
+    },
+    "5499871008": {
+      "title": "Product Policy Manager, Technical Policy",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008",
+      "hash": "29b4196e6c226e11",
+      "summary": "",
+      "published_at": "2026-12-05T00:06:20Z",
       "text": ""
     },
     "5409551008": {
@@ -3052,20 +3132,12 @@
       "published_at": "2026-09-15T01:14:53Z",
       "text": ""
     },
-    "5460515008": {
-      "title": "Regional Research Economist, Economic Research",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460515008",
-      "hash": "c15760f1e36723c7",
+    "5501564008": {
+      "title": "Red Team Engineer, Safeguards",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501564008",
+      "hash": "255d2e2800963935",
       "summary": "",
-      "published_at": "2026-10-22T18:23:17Z",
-      "text": ""
-    },
-    "5231200008": {
-      "title": "Regional Research Economist, Economic Research",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231200008",
-      "hash": "c15760f1e36723c7",
-      "summary": "",
-      "published_at": "2026-06-01T16:28:02Z",
+      "published_at": "2026-12-04T21:25:28Z",
       "text": ""
     },
     "5231205008": {
@@ -3076,12 +3148,20 @@
       "published_at": "2026-06-01T16:29:46Z",
       "text": ""
     },
-    "5460519008": {
+    "5231200008": {
       "title": "Regional Research Economist, Economic Research",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460519008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231200008",
       "hash": "c15760f1e36723c7",
       "summary": "",
-      "published_at": "2026-10-22T18:23:39Z",
+      "published_at": "2026-06-01T16:28:02Z",
+      "text": ""
+    },
+    "5460524008": {
+      "title": "Regional Research Economist, Economic Research",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460524008",
+      "hash": "c15760f1e36723c7",
+      "summary": "",
+      "published_at": "2026-10-22T18:24:10Z",
       "text": ""
     },
     "5460521008": {
@@ -3092,12 +3172,20 @@
       "published_at": "2026-10-22T18:23:58Z",
       "text": ""
     },
-    "5460524008": {
+    "5460519008": {
       "title": "Regional Research Economist, Economic Research",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460524008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460519008",
       "hash": "c15760f1e36723c7",
       "summary": "",
-      "published_at": "2026-10-22T18:24:10Z",
+      "published_at": "2026-10-22T18:23:39Z",
+      "text": ""
+    },
+    "5460515008": {
+      "title": "Regional Research Economist, Economic Research",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460515008",
+      "hash": "c15760f1e36723c7",
+      "summary": "",
+      "published_at": "2026-10-22T18:23:17Z",
       "text": ""
     },
     "5468548008": {
@@ -3156,14 +3244,6 @@
       "published_at": "2026-06-11T21:47:04Z",
       "text": ""
     },
-    "5285246008": {
-      "title": "Research Engineer, Computer Use",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5285246008",
-      "hash": "3b4bf17b6a0619e2",
-      "summary": "",
-      "published_at": "2026-06-30T17:39:33Z",
-      "text": ""
-    },
     "5459191008": {
       "title": "Research Engineer, Cybersecurity RL",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5459191008",
@@ -3172,20 +3252,20 @@
       "published_at": "2026-11-08T19:12:32Z",
       "text": ""
     },
-    "5463598008": {
-      "title": "Research Engineer, Cybersecurity RL (Reinforcement Learning)",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5463598008",
-      "hash": "f9e6c463b7401998",
-      "summary": "",
-      "published_at": "2026-11-06T08:10:22Z",
-      "text": ""
-    },
     "5412334008": {
       "title": "Research Engineer, Cybersecurity RL (Reinforcement Learning)",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412334008",
       "hash": "f9e6c463b7401998",
       "summary": "",
       "published_at": "2026-09-07T08:25:53Z",
+      "text": ""
+    },
+    "5463598008": {
+      "title": "Research Engineer, Cybersecurity RL (Reinforcement Learning)",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5463598008",
+      "hash": "f9e6c463b7401998",
+      "summary": "",
+      "published_at": "2026-11-06T08:10:22Z",
       "text": ""
     },
     "4669581008": {
@@ -3236,20 +3316,20 @@
       "published_at": "2025-04-01T20:39:21Z",
       "text": ""
     },
-    "5198108008": {
-      "title": "Research Engineer, Machine Learning (RL Velocity)",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008",
-      "hash": "82b6a206d9b07d46",
-      "summary": "",
-      "published_at": "2026-04-23T14:35:36Z",
-      "text": ""
-    },
     "5198074008": {
       "title": "Research Engineer, Machine Learning (RL Velocity)",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
       "hash": "82b6a206d9b07d46",
       "summary": "",
       "published_at": "2026-04-23T14:43:13Z",
+      "text": ""
+    },
+    "5198108008": {
+      "title": "Research Engineer, Machine Learning (RL Velocity)",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008",
+      "hash": "82b6a206d9b07d46",
+      "summary": "",
+      "published_at": "2026-04-23T14:35:36Z",
       "text": ""
     },
     "5438030008": {
@@ -3306,6 +3386,14 @@
       "hash": "4ca95ecc5b3a194e",
       "summary": "",
       "published_at": "2026-02-12T08:43:42Z",
+      "text": ""
+    },
+    "5285246008": {
+      "title": "Research Engineer/Research Scientist, Computer Use",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5285246008",
+      "hash": "0bd5c7830117dad7",
+      "summary": "",
+      "published_at": "2026-06-30T17:39:33Z",
       "text": ""
     },
     "5489567008": {
@@ -3508,12 +3596,28 @@
       "published_at": "2026-12-04T01:50:46Z",
       "text": ""
     },
+    "5498587008": {
+      "title": "Safeguards Enforcement Analyst, Child Safety Evaluations",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008",
+      "hash": "e677d5f1196ca126",
+      "summary": "",
+      "published_at": "2026-12-05T01:12:56Z",
+      "text": ""
+    },
     "5311159008": {
       "title": "Safeguards Enforcement Analyst, Cyber Harm",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5311159008",
       "hash": "e98c34f9b8e7fa95",
       "summary": "",
       "published_at": "2026-07-10T23:43:23Z",
+      "text": ""
+    },
+    "5503213008": {
+      "title": "Safeguards Enforcement Analyst, Elections",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503213008",
+      "hash": "99d1d0bd84093680",
+      "summary": "",
+      "published_at": "2026-12-05T01:03:24Z",
       "text": ""
     },
     "5498585008": {
@@ -3530,6 +3634,14 @@
       "hash": "cfe2ba9cbcee7a9b",
       "summary": "",
       "published_at": "2026-11-25T01:42:41Z",
+      "text": ""
+    },
+    "5503211008": {
+      "title": "Safeguards Enforcement Lead, Integrity & Authenticity",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503211008",
+      "hash": "d7f9aaa18c23c14c",
+      "summary": "",
+      "published_at": "2026-12-05T01:01:07Z",
       "text": ""
     },
     "5474013008": {
@@ -3557,9 +3669,9 @@
       "text": ""
     },
     "5390960008": {
-      "title": "Sales Leader Enablement",
+      "title": "Sales Manager Enablement Lead",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390960008",
-      "hash": "aca5cba54e014e52",
+      "hash": "10fa534252547e2f",
       "summary": "",
       "published_at": "2026-08-20T21:09:21Z",
       "text": ""
@@ -3658,6 +3770,14 @@
       "hash": "f8f5ec4c579913bd",
       "summary": "",
       "published_at": "2026-11-10T01:08:08Z",
+      "text": ""
+    },
+    "5501749008": {
+      "title": "Security Software Engineer, Claude Code",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
+      "hash": "91b0a788ec5588ef",
+      "summary": "",
+      "published_at": "2026-12-04T18:13:31Z",
       "text": ""
     },
     "5422950008": {
@@ -3772,6 +3892,14 @@
       "published_at": "2026-02-26T22:22:21Z",
       "text": ""
     },
+    "5422684008": {
+      "title": "Senior/Staff Software Engineer, Search",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422684008",
+      "hash": "c411bc53d9c46037",
+      "summary": "",
+      "published_at": "2026-09-11T23:13:18Z",
+      "text": ""
+    },
     "5286348008": {
       "title": "Silicon Engineer",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5286348008",
@@ -3788,20 +3916,20 @@
       "published_at": "2025-10-03T20:56:03Z",
       "text": ""
     },
-    "5400160008": {
-      "title": "Software Engineer, Business Technology",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400160008",
-      "hash": "2f62519ec29690eb",
-      "summary": "",
-      "published_at": "2026-08-24T20:50:24Z",
-      "text": ""
-    },
     "5400153008": {
       "title": "Software Engineer, Business Technology",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400153008",
       "hash": "2f62519ec29690eb",
       "summary": "",
       "published_at": "2026-08-24T20:45:36Z",
+      "text": ""
+    },
+    "5400160008": {
+      "title": "Software Engineer, Business Technology",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400160008",
+      "hash": "2f62519ec29690eb",
+      "summary": "",
+      "published_at": "2026-08-24T20:50:24Z",
       "text": ""
     },
     "5484171008": {
@@ -3882,14 +4010,6 @@
       "hash": "fc90ed851bada7fc",
       "summary": "",
       "published_at": "2025-01-22T21:55:47Z",
-      "text": ""
-    },
-    "5309917008": {
-      "title": "Staff Engineer, Datacenter Server Lifecycle",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5309917008",
-      "hash": "276f0760868f03f1",
-      "summary": "",
-      "published_at": "2026-07-09T15:55:50Z",
       "text": ""
     },
     "5449229008": {
@@ -4084,20 +4204,20 @@
       "published_at": "2026-07-07T17:08:44Z",
       "text": ""
     },
-    "5490979008": {
-      "title": "Staff+ Software Engineer, Capacity Engineering",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5490979008",
-      "hash": "7f6806f5604db698",
-      "summary": "",
-      "published_at": "2026-11-20T18:05:27Z",
-      "text": ""
-    },
     "5310731008": {
       "title": "Staff+ Software Engineer, Capacity Engineering",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5310731008",
       "hash": "7f6806f5604db698",
       "summary": "",
       "published_at": "2026-07-14T19:16:22Z",
+      "text": ""
+    },
+    "5490979008": {
+      "title": "Staff+ Software Engineer, Capacity Engineering",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5490979008",
+      "hash": "7f6806f5604db698",
+      "summary": "",
+      "published_at": "2026-11-20T18:05:27Z",
       "text": ""
     },
     "5065894008": {
@@ -4204,20 +4324,20 @@
       "published_at": "2026-02-13T14:44:28Z",
       "text": ""
     },
-    "5484144008": {
-      "title": "Staff+ Software Engineer, Deployment",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5484144008",
-      "hash": "d357a513457df16d",
-      "summary": "",
-      "published_at": "2026-11-17T00:33:44Z",
-      "text": ""
-    },
     "5466480008": {
       "title": "Staff+ Software Engineer, Deployment",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466480008",
       "hash": "d357a513457df16d",
       "summary": "",
       "published_at": "2026-10-28T20:52:27Z",
+      "text": ""
+    },
+    "5484144008": {
+      "title": "Staff+ Software Engineer, Deployment",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5484144008",
+      "hash": "d357a513457df16d",
+      "summary": "",
+      "published_at": "2026-11-17T00:33:44Z",
       "text": ""
     },
     "5290360008": {
@@ -4572,14 +4692,6 @@
       "published_at": "2026-01-21T17:42:00Z",
       "text": ""
     },
-    "5422684008": {
-      "title": "Staff Software Engineer, Search",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422684008",
-      "hash": "0e245bc7b3b31ea5",
-      "summary": "",
-      "published_at": "2026-09-11T23:13:18Z",
-      "text": ""
-    },
     "5468901008": {
       "title": "Staff+ Software Engineer, STEM",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468901008",
@@ -4708,6 +4820,14 @@
       "published_at": "2026-11-20T14:48:35Z",
       "text": ""
     },
+    "5498570008": {
+      "title": "Strategic Account Executive, Gaming",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498570008",
+      "hash": "e5e0d715b6be322b",
+      "summary": "",
+      "published_at": "2026-12-02T18:34:21Z",
+      "text": ""
+    },
     "5176036008": {
       "title": "Strategic Account Executive, GSI",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5176036008",
@@ -4788,20 +4908,20 @@
       "published_at": "2026-12-03T18:53:09Z",
       "text": ""
     },
-    "5126008008": {
-      "title": "Strategic Account Executive, Tech",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5126008008",
-      "hash": "3544b076bb6e99c2",
-      "summary": "",
-      "published_at": "2026-08-28T23:27:05Z",
-      "text": ""
-    },
     "5138549008": {
       "title": "Strategic Account Executive, Tech",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5138549008",
       "hash": "3544b076bb6e99c2",
       "summary": "",
       "published_at": "2026-11-19T17:22:29Z",
+      "text": ""
+    },
+    "5126008008": {
+      "title": "Strategic Account Executive, Tech",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5126008008",
+      "hash": "3544b076bb6e99c2",
+      "summary": "",
+      "published_at": "2026-08-28T23:27:05Z",
       "text": ""
     },
     "5498549008": {
@@ -4844,6 +4964,14 @@
       "published_at": "2026-11-06T22:38:20Z",
       "text": ""
     },
+    "5499034008": {
+      "title": "Strategic Pursuits Lead - APAC",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499034008",
+      "hash": "69645cd7377e3301",
+      "summary": "",
+      "published_at": "2026-12-04T13:39:54Z",
+      "text": ""
+    },
     "5497273008": {
       "title": "Strategy & Operations Lead, Marketplace and Tech Partnerships",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497273008",
@@ -4858,6 +4986,14 @@
       "hash": "72a5e58affbf740d",
       "summary": "",
       "published_at": "2026-09-24T00:21:19Z",
+      "text": ""
+    },
+    "5501692008": {
+      "title": "Strategy & Operations, Public Benefit",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501692008",
+      "hash": "4d7b09f09c3572de",
+      "summary": "",
+      "published_at": "2026-12-04T21:00:12Z",
       "text": ""
     },
     "5446607008": {
@@ -6225,7 +6361,29 @@
     "5498882008",
     "5494235008",
     "5498583008",
-    "5498585008"
+    "5498585008",
+    "5503243008",
+    "5499848008",
+    "5501861008",
+    "5500970008",
+    "5500928008",
+    "5492007008",
+    "5496219008",
+    "5501829008",
+    "5501804008",
+    "5501828008",
+    "5501827008",
+    "5501536008",
+    "5499471008",
+    "5499871008",
+    "5501564008",
+    "5498587008",
+    "5503213008",
+    "5503211008",
+    "5501749008",
+    "5498570008",
+    "5499034008",
+    "5501692008"
   ],
   "scope": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs|2000|None"
 }

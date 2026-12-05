@@ -1,9 +1,17 @@
 {
   "source_id": "fed-press-releases",
-  "taken_at": "2026-12-02T18:16:08.034704Z",
-  "etag": "W/\"523c43f8d681dd1:0\"",
-  "last_modified": "Tue, 01 Dec 2026 21:00:17 GMT",
+  "taken_at": "2026-12-05T04:25:19.202206Z",
+  "etag": "W/\"f51cba63684dd1:0\"",
+  "last_modified": "Fri, 04 Dec 2026 21:30:15 GMT",
   "items": {
+    "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm": {
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "hash": "c4bbeaca5d35749a",
+      "summary": "Federal Reserve Board announces approval of application by First Bancorp",
+      "published_at": "2026-12-04T21:30:00Z",
+      "text": ""
+    },
     "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm": {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
@@ -12,19 +20,19 @@
       "published_at": "2026-12-01T21:00:00Z",
       "text": ""
     },
-    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm": {
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "hash": "818c287b6110051a",
-      "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "published_at": "2026-11-25T20:00:00Z",
-      "text": ""
-    },
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm": {
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "hash": "7a49560c1720ddbc",
       "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "published_at": "2026-11-25T20:00:00Z",
+      "text": ""
+    },
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm": {
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "hash": "818c287b6110051a",
+      "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "published_at": "2026-11-25T20:00:00Z",
       "text": ""
     },
@@ -155,14 +163,6 @@
       "summary": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
       "published_at": "2026-10-09T14:00:00Z",
       "text": ""
-    },
-    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm": {
-      "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
-      "hash": "bebe17c1658271be",
-      "summary": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-      "published_at": "2026-10-08T20:30:00Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -203,7 +203,8 @@
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+    "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
   ],
   "scope": "https://www.federalreserve.gov/feeds/press_all.xml|50|None"
 }

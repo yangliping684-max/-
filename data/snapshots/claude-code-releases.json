@@ -1,9 +1,17 @@
 {
   "source_id": "claude-code-releases",
-  "taken_at": "2026-12-04T11:33:39.186133Z",
-  "etag": "W/\"cbd15dc7807c7817b320aef1a358ea26404135214d29b89ddb9860ec45a6e5a2\"",
+  "taken_at": "2026-12-05T04:25:16.923008Z",
+  "etag": "W/\"ecc8c541c0b2259134d11b3a8a6ddc5c1b907801d39b9e3bb4b7361c60bdc063\"",
   "last_modified": null,
   "items": {
+    "469465747": {
+      "title": "v2.1.337",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "hash": "c0f22766c820e6e0",
+      "summary": "## What's changed\n- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install ` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control\n- Added `built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer\n- Added \"R…",
+      "published_at": "2026-12-04T19:25:32Z",
+      "text": ""
+    },
     "468155424": {
       "title": "v2.1.336",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
@@ -235,14 +243,6 @@
       "summary": "## What's changed\n- Added a transcript line when a plugin that runs first skips one of your mod's hooks, naming the event and the plugin\n- Added `decider: \"person\"` to a mod's `tool.check` answer: only the permission dialog or a host's callback can approve the ask, and it is refused with the mod's reason where nobody can be asked\n- Added `e.isReadOnly` to a mod's `tool.check` event, set when the tool call is read-only\n- Added `/auto-mode-setup`: a guided setup that reads your project and recent sessions to teach auto mode about your environment, now also available on Bedrock, Vertex, Foundry,…",
       "published_at": "2026-10-19T21:34:39Z",
       "text": ""
-    },
-    "416715237": {
-      "title": "v2.1.303",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.303",
-      "hash": "74371a6c4cb04a13",
-      "summary": "## What's changed\n- Bug fixes and reliability improvements",
-      "published_at": "2026-10-18T22:26:54Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -309,7 +309,8 @@
     "463814025",
     "465256201",
     "468155424",
-    "466942621"
+    "466942621",
+    "469465747"
   ],
   "scope": "https://github.com/anthropics/claude-code|50|None"
 }

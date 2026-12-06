@@ -1,9 +1,17 @@
 {
   "source_id": "openai-news",
-  "taken_at": "2026-12-05T04:25:52.659972Z",
+  "taken_at": "2026-12-06T03:59:58.052330Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "hash": "c1206c8fbd17ba08",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "published_at": "2026-12-05T09:00:00Z",
+      "text": ""
+    },
     "https://openai.com/index/expanding-ai-access-california-government": {
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -71,8 +79,8 @@
     "https://openai.com/index/joint-statement-post-quantum-cryptography": {
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "hash": "8db655d247328436",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "hash": "85825d3e3b1bc0e8",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "published_at": "2026-12-02T08:00:00Z",
       "text": ""
     },
@@ -148,11 +156,11 @@
       "published_at": "2026-11-24T11:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/intentful-dots": {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "hash": "6fe55643f9bde274",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "https://openai.com/business/customer-stories/ifood": {
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "hash": "9e9ee9335fc7b859",
+      "summary": "",
       "published_at": "2026-11-24T00:00:00Z",
       "text": ""
     },
@@ -164,11 +172,11 @@
       "published_at": "2026-11-24T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/ifood": {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "hash": "9e9ee9335fc7b859",
-      "summary": "",
+    "https://openai.com/business/customer-stories/intentful-dots": {
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "hash": "6fe55643f9bde274",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "published_at": "2026-11-24T00:00:00Z",
       "text": ""
     },
@@ -244,19 +252,19 @@
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/learn/pr-scans-demo": {
-      "title": "See PR scans in action",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "hash": "477982d60b16fe6f",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "published_at": "2026-11-19T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
       "title": "Get started with Daybreak Blue",
       "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
       "hash": "dba8a93b486b93d1",
       "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "published_at": "2026-11-19T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/learn/pr-scans-demo": {
+      "title": "See PR scans in action",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
+      "hash": "477982d60b16fe6f",
+      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -348,19 +356,19 @@
       "published_at": "2026-11-17T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/introducing-openai-for-chile": {
-      "title": "Introducing OpenAI for Chile",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "hash": "c88f9ef5a878730b",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "published_at": "2026-11-17T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/astra-law-6-2": {
       "title": "Astra for Law leads in legal intelligence",
       "url": "https://openai.com/index/astra-law-6-2",
       "hash": "53e7b3c6cdc05627",
       "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+      "published_at": "2026-11-17T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/introducing-openai-for-chile": {
+      "title": "Introducing OpenAI for Chile",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "hash": "c88f9ef5a878730b",
+      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
       "published_at": "2026-11-17T00:00:00Z",
       "text": ""
     },
@@ -412,19 +420,19 @@
       "published_at": "2026-11-16T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "hash": "a04ed517ae530484",
-      "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-      "published_at": "2026-11-16T06:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/advancing-computer-use-for-healthcare-teams": {
       "title": "Advancing computer-use agents for healthcare teams",
       "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
       "hash": "9ef84f7bc10afa4e",
       "summary": "",
+      "published_at": "2026-11-16T06:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
+      "title": "More ways to move care forward with ChatGPT for Healthcare",
+      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+      "hash": "a04ed517ae530484",
+      "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
       "published_at": "2026-11-16T06:00:00Z",
       "text": ""
     },
@@ -788,14 +796,6 @@
       "published_at": "2026-11-02T15:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties": {
-      "title": "Rewarding defenders with bigger bug bounties",
-      "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-      "hash": "3cb3f12648a991ce",
-      "summary": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
-      "published_at": "2026-11-02T18:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai": {
       "title": "Preparing our next security sprint to harden OpenAI",
       "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
@@ -1063,7 +1063,8 @@
     "https://openai.com/business/customer-stories/godaddy",
     "https://openai.com/business/customer-stories/momentic",
     "https://openai.com/index/expanding-ai-access-california-government",
-    "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography"
   ],
   "scope": "https://openai.com/news/rss.xml|100|None"
 }

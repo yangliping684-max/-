@@ -1,6 +1,28 @@
 {
   "notifications": [
     {
+      "id": "digest-2026-12-06",
+      "kind": "digest",
+      "created_at": "2026-12-06T04:00:18.648291Z",
+      "title": "每日摘要 2026-12-06：12 条变化",
+      "body": "# 知更日报 2026-12-06\n\n共发现 **12** 条变化（按规则评分排序，评分仅用于辅助筛选）：\n\n- **[关注 68]** [Product Marketing Manager, Integrations and Partners for Claude Apps](https://job-boards.greenhouse.io/anthropic/jobs/5502425008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) — OpenAI News · 新增\n- **[关注 55]** [0.176.0-alpha.23 (rust-v0.176.0-alpha.23)](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23) — OpenAI Codex CLI Releases · 新增\n- **[关注 55]** [0.176.0-alpha.22 (rust-v0.176.0-alpha.22)](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22) — OpenAI Codex CLI Releases · 新增\n- **[关注 55]** [0.176.0-alpha.21 (rust-v0.176.0-alpha.21)](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21) — OpenAI Codex CLI Releases · 新增\n- **[关注 55]** [0.176.0-alpha.20 (rust-v0.176.0-alpha.20)](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20) — OpenAI Codex CLI Releases · 新增\n- **[关注 55]** [0.176.0-alpha.19 (rust-v0.176.0-alpha.19)](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19) — OpenAI Codex CLI Releases · 新增\n- **[关注 55]** [Delayed sign-in verification in ChatGPT](https://status.openai.com//incidents/01M94FTRJS73YW2AP7XEB4WSES) — OpenAI 服务状态 · 新增\n- **[关注 55]** [Elevated errors in ChatGPT conversations](https://status.openai.com//incidents/01M944191D1M1Z7RX5S060K8Y5) — OpenAI 服务状态 · 新增\n- **[关注 51]** [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography) — OpenAI News · 修改\n- **[关注 48]** [Elevated error rates in the Agents API](https://status.openai.com//incidents/01M91KSA0G2CSC3N9HSRBXSWJC) — OpenAI 服务状态 · 修改\n- **[一般 28]** [Manager, Infrastructure Capex Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5357961008) — Anthropic 公开职位（Greenhouse） · 移除\n",
+      "event_ids": [
+        "1e128a703281760c",
+        "4379cf69637927ed",
+        "a5669be57ce28895",
+        "2bb3c3ac82a6cdda",
+        "30fe4df716dda5e2",
+        "a9b10400cadbbeb8",
+        "5154fadcfdfef8cd",
+        "eaac6696d1f94fdc",
+        "c5cb3685211e0e3b",
+        "89cb147a501fa05f",
+        "e98a2c3e6e1dfb1e",
+        "77b7234ce20ba0d2"
+      ],
+      "level": "medium"
+    },
+    {
       "id": "alert-358acd3854c4c896",
       "kind": "alert",
       "created_at": "2026-12-05T04:26:12.842430Z",

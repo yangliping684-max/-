@@ -1,15 +1,31 @@
 {
   "source_id": "openai-status",
-  "taken_at": "2026-12-05T04:26:05.101010Z",
+  "taken_at": "2026-12-06T04:00:11.247361Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://status.openai.com//incidents/01M94FTRJS73YW2AP7XEB4WSES": {
+      "title": "Delayed sign-in verification in ChatGPT",
+      "url": "https://status.openai.com//incidents/01M94FTRJS73YW2AP7XEB4WSES",
+      "hash": "303c983c4f7f6f9c",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Login (Operational)",
+      "published_at": "2026-12-06T03:50:40Z",
+      "text": ""
+    },
+    "https://status.openai.com//incidents/01M944191D1M1Z7RX5S060K8Y5": {
+      "title": "Elevated errors in ChatGPT conversations",
+      "url": "https://status.openai.com//incidents/01M944191D1M1Z7RX5S060K8Y5",
+      "hash": "fce50c55a4caf401",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Conversations (Operational) ChatGPT Work (Operational)",
+      "published_at": "2026-12-06T01:29:11Z",
+      "text": ""
+    },
     "https://status.openai.com//incidents/01M91KSA0G2CSC3N9HSRBXSWJC": {
       "title": "Elevated error rates in the Agents API",
       "url": "https://status.openai.com//incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
-      "hash": "91140db67844adf3",
-      "summary": "Status: Monitoring We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds. Affected components Agents (Degraded performance)",
-      "published_at": "2026-12-05T00:29:23Z",
+      "hash": "908c2846ffe5367e",
+      "summary": "Status: Resolved All affected services are operating normally again as of 4:30 PM PST 12/4. We’re sorry for the disruption, and we appreciate your patience. Affected components Agents (Operational)",
+      "published_at": "2026-12-05T19:20:24Z",
       "text": ""
     },
     "https://status.openai.com//incidents/01M917EE0Y1DMFPWYC5PNV4KP1": {
@@ -387,22 +403,6 @@
       "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Images (Operational)",
       "published_at": "2026-10-14T10:58:07Z",
       "text": ""
-    },
-    "https://status.openai.com//incidents/01M4WKPE1EY48ZB4RZJ80YH7ES": {
-      "title": "Degraded performance in Codex and ChatGPT Work",
-      "url": "https://status.openai.com//incidents/01M4WKPE1EY48ZB4RZJ80YH7ES",
-      "hash": "e346a62c3b717ce2",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Codex in ChatGPT Desktop (Operational) ChatGPT Work (Operational)",
-      "published_at": "2026-10-14T09:53:11Z",
-      "text": ""
-    },
-    "https://status.openai.com//incidents/01M4T4ZCM54D3ZPTQXRSWFG0XS": {
-      "title": "Degraded performance in GPT-6.1 Sol Codex and Work mode",
-      "url": "https://status.openai.com//incidents/01M4T4ZCM54D3ZPTQXRSWFG0XS",
-      "hash": "fd161ddf962249f0",
-      "summary": "Status: Resolved We have resolved the issue causing degraded performance with GPT-6.1 Sol in Codex and ChatGPT Work. Affected components Codex Web (Operational) CLI (Operational) VS Code extension (Operational) Codex API (Operational) ChatGPT Work (Operational)",
-      "published_at": "2026-10-13T16:36:42Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -505,7 +505,9 @@
     "https://status.openai.com//incidents/01M8SCPQM8AA90GBT7FDYV7M0Q",
     "https://status.openai.com//incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z",
     "https://status.openai.com//incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
-    "https://status.openai.com//incidents/01M917EE0Y1DMFPWYC5PNV4KP1"
+    "https://status.openai.com//incidents/01M917EE0Y1DMFPWYC5PNV4KP1",
+    "https://status.openai.com//incidents/01M94FTRJS73YW2AP7XEB4WSES",
+    "https://status.openai.com//incidents/01M944191D1M1Z7RX5S060K8Y5"
   ],
   "scope": "https://status.openai.com/feed.rss|50|None"
 }

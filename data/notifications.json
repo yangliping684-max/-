@@ -1,6 +1,26 @@
 {
   "notifications": [
     {
+      "id": "digest-2026-12-07",
+      "kind": "digest",
+      "created_at": "2026-12-07T04:19:54.423656Z",
+      "title": "每日摘要 2026-12-07：10 条变化",
+      "body": "# 知更日报 2026-12-07\n\n共发现 **10** 条变化（按规则评分排序，评分仅用于辅助筛选）：\n\n- **[关注 60]** [Multiplayer Agents Everywhere you Work](https://cursor.com/changelog/multiplayer-slack) — Cursor Changelog · 新增\n- **[关注 55]** [0.176.0-alpha.29 (rust-v0.176.0-alpha.29)](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29) — OpenAI Codex CLI Releases · 新增\n- **[关注 55]** [0.176.0-alpha.28 (rust-v0.176.0-alpha.28)](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28) — OpenAI Codex CLI Releases · 新增\n- **[关注 55]** [0.176.0-alpha.27 (rust-v0.176.0-alpha.27)](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27) — OpenAI Codex CLI Releases · 新增\n- **[关注 55]** [0.176.0-alpha.26 (rust-v0.176.0-alpha.26)](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26) — OpenAI Codex CLI Releases · 新增\n- **[关注 55]** [0.176.0-alpha.25 (rust-v0.176.0-alpha.25)](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25) — OpenAI Codex CLI Releases · 新增\n- **[关注 55]** [Elevated errors with ChatGPT conversations](https://status.openai.com//incidents/01M9771AXPCZWVY3RR7NRE11N6) — OpenAI 服务状态 · 新增\n- **[一般 38]** [Senior Logistics Coordinator](https://jobs.smartrecruiters.com/Expeditors/744000163139859) — Expeditors 中国区职位 · 移除 · 关键词：物流与供应链\n- **[一般 38]** [Logistics Coordinator](https://jobs.smartrecruiters.com/Expeditors/744000163138619) — Expeditors 中国区职位 · 移除 · 关键词：物流与供应链\n- **[一般 28]** [Research Manager, Biological Safety](https://job-boards.greenhouse.io/anthropic/jobs/5412944008) — Anthropic 公开职位（Greenhouse） · 移除\n",
+      "event_ids": [
+        "01af14fb241239fe",
+        "1150ec2549791a41",
+        "e5f8de6d71c3a1f1",
+        "2092f4c24a35f92e",
+        "222a15b85832b28a",
+        "33f45740b092764e",
+        "f2d56bd9b3a36fca",
+        "1cd8c2c7fb27d667",
+        "1723a32214520e0b",
+        "4dc2d4d3abe3edcc"
+      ],
+      "level": "medium"
+    },
+    {
       "id": "digest-2026-12-06",
       "kind": "digest",
       "created_at": "2026-12-06T04:00:18.648291Z",

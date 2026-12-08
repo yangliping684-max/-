@@ -1,9 +1,17 @@
 {
   "source_id": "openai-python-releases",
-  "taken_at": "2026-12-07T04:19:00.226702Z",
-  "etag": "W/\"2417d465ec93af907967647b81ef3fd92c43227928eb6f8ccb71aa0458f86935\"",
+  "taken_at": "2026-12-08T08:15:54.538090Z",
+  "etag": "W/\"ba8d80ca3888aea064584ea997d74f269fc5afefbb682d61f194f60d7f320ff6\"",
   "last_modified": null,
   "items": {
+    "472826931": {
+      "title": "v3.66.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+      "hash": "60d384c2b7bcc39a",
+      "summary": "## [3.66.0](https://github.com/openai/openai-python/compare/v3.65.0...v3.66.0) (2026-12-07)\n### Features\n* **api:** add moderation options to image edits ([#4380](https://github.com/openai/openai-python/issues/4380)) ([22bb481](https://github.com/openai/openai-python/commit/22bb48120f0835d23f049e198f95dcb29d982c2f))\n* **api:** add subagent token usage ([#4373](https://github.com/openai/openai-python/issues/4373)) ([1dc6f02](https://github.com/openai/openai-python/commit/1dc6f02f737e442ba0351fe71f1bb3a5c5c1b82a))\n* **api:** support cyber access programs on agent sessions ([#4378](https://githu…",
+      "published_at": "2026-12-07T20:09:43Z",
+      "text": ""
+    },
     "470013891": {
       "title": "v3.65.0",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
@@ -235,14 +243,6 @@
       "summary": "## [3.41.0](https://github.com/openai/openai-python/compare/v3.40.0...v3.41.0) (2026-10-28)\n### Features\n* **api:** accept typed references in Realtime response inputs ([#4189](https://github.com/openai/openai-python/issues/4189)) ([8ecb487](https://github.com/openai/openai-python/commit/8ecb487ceb746f3af492c2d94083eb4e5d82a14f))\n* **api:** add response tool usage models ([#4201](https://github.com/openai/openai-python/issues/4201)) ([55fc500](https://github.com/openai/openai-python/commit/55fc5008533deef3ad99ab6ffe48021e95aa22c2))\n* **api:** filter agent sessions by metadata ([#4200](https:/…",
       "published_at": "2026-10-28T22:26:54Z",
       "text": ""
-    },
-    "425651473": {
-      "title": "v3.40.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.40.0",
-      "hash": "f50d7ac1079efc40",
-      "summary": "## [3.40.0](https://github.com/openai/openai-python/compare/v3.39.0...v3.40.0) (2026-10-27)\n### Features\n* **api:** add prompt cache breakpoint TTL options ([#4188](https://github.com/openai/openai-python/issues/4188)) ([3596d18](https://github.com/openai/openai-python/commit/3596d18f05b63081fd64c6da82b515293afb98c6))\n### Bug Fixes\n* **ci:** use an explicit browser demo dependency ([#4185](https://github.com/openai/openai-python/issues/4185)) ([a3f4302](https://github.com/openai/openai-python/commit/a3f430241c4a2e3e25bf79cc7d0148e51795a292))\n### Chores\n* **api:** record completed generated-co…",
-      "published_at": "2026-10-27T15:37:52Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -318,7 +318,8 @@
     "465566586",
     "467304117",
     "470013891",
-    "469970286"
+    "469970286",
+    "472826931"
   ],
   "scope": "https://github.com/openai/openai-python|50|None"
 }

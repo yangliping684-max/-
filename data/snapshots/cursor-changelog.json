@@ -1,14 +1,14 @@
 {
   "source_id": "cursor-changelog",
-  "taken_at": "2026-12-07T04:19:40.024572Z",
+  "taken_at": "2026-12-08T08:16:34.982497Z",
   "etag": null,
   "last_modified": null,
   "items": {
     "https://cursor.com/changelog/multiplayer-slack": {
       "title": "Multiplayer Agents Everywhere you Work",
       "url": "https://cursor.com/changelog/multiplayer-slack",
-      "hash": "19fc9f9206ec22bb",
-      "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention @Build in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works.",
+      "hash": "67e28eb6e8d72dcc",
+      "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention @Build in any Slack or Microsoft Teams channel or thread, or @cursor on GitHub PRs, and teammates can jump in, add context, or steer the agent as it works.",
       "published_at": "2026-12-07T00:00:00Z",
       "text": ""
     },

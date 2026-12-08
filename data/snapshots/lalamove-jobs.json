@@ -1,7 +1,7 @@
 {
   "source_id": "lalamove-jobs",
-  "taken_at": "2026-12-07T04:18:49.623845Z",
-  "etag": "W/\"11927c-RX3PjANZR4Hs4NwyFxCTpoYOWCs\"",
+  "taken_at": "2026-12-08T08:15:43.548297Z",
+  "etag": "W/\"11e1cb-H2JcwpriBPztM7MXYo5F6GOM3/0\"",
   "last_modified": null,
   "items": {
     "8b1e674f-4b04-4bbc-9564-dcf235b37f60": {
@@ -76,20 +76,20 @@
       "published_at": "2026-10-08T18:37:02.999000Z",
       "text": ""
     },
-    "fae6a6e3-14a8-4dd2-9978-6f04b1b591ab": {
-      "title": "Analista Sênior de Estratégia",
-      "url": "https://jobs.lever.co/lalamove/fae6a6e3-14a8-4dd2-9978-6f04b1b591ab",
-      "hash": "2123f316fe2aa5b9",
-      "summary": "",
-      "published_at": "2026-11-05T20:29:13.256000Z",
-      "text": ""
-    },
-    "3e7e0588-2112-400d-99e1-eedf2d689cf6": {
+    "360e3fc0-ae94-4320-b082-be4a3e0a712a": {
       "title": "Application Support Engineer",
-      "url": "https://jobs.lever.co/lalamove/3e7e0588-2112-400d-99e1-eedf2d689cf6",
+      "url": "https://jobs.lever.co/lalamove/360e3fc0-ae94-4320-b082-be4a3e0a712a",
       "hash": "e2152c5883106eba",
       "summary": "",
-      "published_at": "2026-11-30T14:47:20.715000Z",
+      "published_at": "2026-12-08T00:19:01.118000Z",
+      "text": ""
+    },
+    "8152f542-e705-4f73-8f35-714f18467327": {
+      "title": "Assistant Manager, Driver Operations",
+      "url": "https://jobs.lever.co/lalamove/8152f542-e705-4f73-8f35-714f18467327",
+      "hash": "73379e475a91621a",
+      "summary": "",
+      "published_at": "2026-12-07T12:59:05.958000Z",
       "text": ""
     },
     "4caa47f8-f723-438b-ab33-fd88c6424201": {
@@ -572,6 +572,14 @@
       "published_at": "2026-10-08T03:10:50.451000Z",
       "text": ""
     },
+    "2cf42db2-775b-4f24-9fb8-229245fa0234": {
+      "title": "Head of Compliance & Company Secretary",
+      "url": "https://jobs.lever.co/lalamove/2cf42db2-775b-4f24-9fb8-229245fa0234",
+      "hash": "6d05504891a3583c",
+      "summary": "",
+      "published_at": "2026-12-07T07:37:02.119000Z",
+      "text": ""
+    },
     "a1754318-6b3f-4266-b458-a21ff634bdf2": {
       "title": "Head of Sales",
       "url": "https://jobs.lever.co/lalamove/a1754318-6b3f-4266-b458-a21ff634bdf2",
@@ -818,6 +826,14 @@
       "hash": "29b60b94728a1cc5",
       "summary": "",
       "published_at": "2026-04-01T15:10:29.116000Z",
+      "text": ""
+    },
+    "eae5051f-b055-4b8a-9ab4-3d090752cc9e": {
+      "title": "Sales Associate",
+      "url": "https://jobs.lever.co/lalamove/eae5051f-b055-4b8a-9ab4-3d090752cc9e",
+      "hash": "29b60b94728a1cc5",
+      "summary": "",
+      "published_at": "2026-12-07T23:06:56.310000Z",
       "text": ""
     },
     "130faadf-6e10-4568-ad05-fdce1cdf1f61": {
@@ -1368,7 +1384,11 @@
     "cb1e4644-ad42-4d3d-a99d-522a029998de",
     "1387c30c-6468-47e6-9ea3-ae3478221a84",
     "2cc7379d-f364-47bc-9941-0550887c02e6",
-    "554ea716-72f8-4b52-b4fb-7d7bdf670e7e"
+    "554ea716-72f8-4b52-b4fb-7d7bdf670e7e",
+    "360e3fc0-ae94-4320-b082-be4a3e0a712a",
+    "8152f542-e705-4f73-8f35-714f18467327",
+    "2cf42db2-775b-4f24-9fb8-229245fa0234",
+    "eae5051f-b055-4b8a-9ab4-3d090752cc9e"
   ],
   "scope": "https://api.lever.co/v0/postings/lalamove?mode=json|2000|None"
 }

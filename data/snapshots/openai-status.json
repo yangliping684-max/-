@@ -1,15 +1,31 @@
 {
   "source_id": "openai-status",
-  "taken_at": "2026-12-07T04:19:47.267185Z",
+  "taken_at": "2026-12-08T08:16:42.531944Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F": {
+      "title": "Elevated errors with ChatGPT conversations",
+      "url": "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F",
+      "hash": "196d4b9b7a4511c8",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conversations (Operational) Compliance API (Operational) Image Generation (Operational) GPTs (Operational) Agent (Operational) Deep Research (Operational) Connectors/Apps (Operational) Codex in ChatGPT Desktop (Operational) ChatGPT Work (Operational) Sites (Operational) Space (Operational) dots (Operational)",
+      "published_at": "2026-12-08T07:04:31Z",
+      "text": ""
+    },
+    "https://status.openai.com//incidents/01M917EE0Y1DMFPWYC5PNV4KP1": {
+      "title": "Intermittent errors starting and resuming Codex Cloud tasks",
+      "url": "https://status.openai.com//incidents/01M917EE0Y1DMFPWYC5PNV4KP1",
+      "hash": "5d0d44aa11813f05",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+      "published_at": "2026-12-07T17:38:05Z",
+      "text": ""
+    },
     "https://status.openai.com//incidents/01M9771AXPCZWVY3RR7NRE11N6": {
       "title": "Elevated errors with ChatGPT conversations",
       "url": "https://status.openai.com//incidents/01M9771AXPCZWVY3RR7NRE11N6",
-      "hash": "8e6f94389c4f39cb",
-      "summary": "Status: Monitoring We’ve applied a mitigation and are monitoring the affected services to confirm recovery. Affected components Conversations (Operational)",
-      "published_at": "2026-12-07T03:01:35Z",
+      "hash": "756475cfa1794e08",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Conversations (Operational)",
+      "published_at": "2026-12-07T17:33:52Z",
       "text": ""
     },
     "https://status.openai.com//incidents/01M94FTRJS73YW2AP7XEB4WSES": {
@@ -34,14 +50,6 @@
       "hash": "908c2846ffe5367e",
       "summary": "Status: Resolved All affected services are operating normally again as of 4:30 PM PST 12/4. We’re sorry for the disruption, and we appreciate your patience. Affected components Agents (Operational)",
       "published_at": "2026-12-05T19:20:24Z",
-      "text": ""
-    },
-    "https://status.openai.com//incidents/01M917EE0Y1DMFPWYC5PNV4KP1": {
-      "title": "Intermittent errors starting and resuming Codex Cloud tasks",
-      "url": "https://status.openai.com//incidents/01M917EE0Y1DMFPWYC5PNV4KP1",
-      "hash": "d62d8a1cefdaf30b",
-      "summary": "Status: Monitoring Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence.",
-      "published_at": "2026-12-04T19:40:22Z",
       "text": ""
     },
     "https://status.openai.com//incidents/01M8T24AK7PJH9Z9TBXH58SY6X": {
@@ -395,14 +403,6 @@
       "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Compliance API (Operational)",
       "published_at": "2026-10-16T10:44:58Z",
       "text": ""
-    },
-    "https://status.openai.com//incidents/01M506BA4XRSWH7THR53HQGN3Z": {
-      "title": "Widespread feature degradation",
-      "url": "https://status.openai.com//incidents/01M506BA4XRSWH7THR53HQGN3Z",
-      "hash": "ac32f3b98f370c0f",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Login (Operational)",
-      "published_at": "2026-10-15T18:56:00Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -508,7 +508,8 @@
     "https://status.openai.com//incidents/01M917EE0Y1DMFPWYC5PNV4KP1",
     "https://status.openai.com//incidents/01M94FTRJS73YW2AP7XEB4WSES",
     "https://status.openai.com//incidents/01M944191D1M1Z7RX5S060K8Y5",
-    "https://status.openai.com//incidents/01M9771AXPCZWVY3RR7NRE11N6"
+    "https://status.openai.com//incidents/01M9771AXPCZWVY3RR7NRE11N6",
+    "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F"
   ],
   "scope": "https://status.openai.com/feed.rss|50|None"
 }

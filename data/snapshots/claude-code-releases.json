@@ -1,9 +1,17 @@
 {
   "source_id": "claude-code-releases",
-  "taken_at": "2026-12-07T04:18:59.577157Z",
-  "etag": "W/\"6fa1325267e15431eaabc91b0daf7d3b26a4e938599fbf92348b41e81a5f4a54\"",
+  "taken_at": "2026-12-08T08:15:53.823280Z",
+  "etag": "W/\"b7fd8fd7392f2b042a8102b51c5db190af869530f1b4ae63ca08b9bc24e1e8ed\"",
   "last_modified": null,
   "items": {
+    "472796646": {
+      "title": "v2.1.339",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "hash": "e18db80674a7a70a",
+      "summary": "## What's changed\n- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off (anthropics/claude-code#113656)\n- Added Remote Control, `/background` and `/fork` to Code Mode\n- Added View live output to running commands in Remote Control sessions\n- Added a warn…",
+      "published_at": "2026-12-07T21:23:46Z",
+      "text": ""
+    },
     "469465747": {
       "title": "v2.1.337",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
@@ -235,14 +243,6 @@
       "summary": "## What's changed\n- Added `sandbox.allowNestedUserNamespaces` so sandboxed commands on Linux can create user namespaces (Chromium, rootless podman); this lets them get around the sandbox's file protections\n- Added `CLAUDE_CODE_RETRY_WATCHDOG_USAGE_LIMIT_RECHECK_MS` so unattended retry mode (`CLAUDE_CODE_RETRY_WATCHDOG`) notices a usage limit that was lifted before its reset\n- Fixed every request failing on Vertex, Bedrock and other providers when the endpoint or a gateway rejects tool search, and behind gateways with ToolSearch disallowed or left out of `--tools` (a 2.1.304 regression): Claud…",
       "published_at": "2026-10-20T20:46:50Z",
       "text": ""
-    },
-    "417677344": {
-      "title": "v2.1.304",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.304",
-      "hash": "c79d99198cf19b9f",
-      "summary": "## What's changed\n- Added a transcript line when a plugin that runs first skips one of your mod's hooks, naming the event and the plugin\n- Added `decider: \"person\"` to a mod's `tool.check` answer: only the permission dialog or a host's callback can approve the ask, and it is refused with the mod's reason where nobody can be asked\n- Added `e.isReadOnly` to a mod's `tool.check` event, set when the tool call is read-only\n- Added `/auto-mode-setup`: a guided setup that reads your project and recent sessions to teach auto mode about your environment, now also available on Bedrock, Vertex, Foundry,…",
-      "published_at": "2026-10-19T21:34:39Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -310,7 +310,8 @@
     "465256201",
     "468155424",
     "466942621",
-    "469465747"
+    "469465747",
+    "472796646"
   ],
   "scope": "https://github.com/anthropics/claude-code|50|None"
 }

@@ -1,9 +1,17 @@
 {
   "source_id": "expeditors-china-jobs",
-  "taken_at": "2026-12-07T04:18:43.566734Z",
+  "taken_at": "2026-12-08T08:15:37.601056Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "744000165708906": {
+      "title": "Regional Account Manager - Asia Pacific",
+      "url": "https://jobs.smartrecruiters.com/Expeditors/744000165708906",
+      "hash": "aad0ee24d98af735",
+      "summary": "",
+      "published_at": "2026-12-07T09:47:26.938000Z",
+      "text": ""
+    },
     "744000163966014": {
       "title": "District Sales Executive",
       "url": "https://jobs.smartrecruiters.com/Expeditors/744000163966014",
@@ -65,7 +73,8 @@
     "744000159992399",
     "744000163139859",
     "744000163138619",
-    "744000163966014"
+    "744000163966014",
+    "744000165708906"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/Expeditors/postings?limit=100&country=cn|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

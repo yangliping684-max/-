@@ -1,9 +1,17 @@
 {
   "source_id": "claude-status",
-  "taken_at": "2026-12-07T04:19:45.141405Z",
-  "etag": "W/\"a8682c945facb829fe99823c688ef181\"",
+  "taken_at": "2026-12-08T08:16:40.343720Z",
+  "etag": "W/\"13ea29be16fe487cd57989aae9b9d27a\"",
   "last_modified": null,
   "items": {
+    "https://status.claude.com/incidents/ghh37vs48662": {
+      "title": "Elevated errors for multiple models",
+      "url": "https://status.claude.com/incidents/ghh37vs48662",
+      "hash": "5bd1b779850694b4",
+      "summary": "Dec 7 , 08:21 UTC Resolved - The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 23:16 PT on December 6 / 07:16 UTC on December 7 to 00:09 PT / 08:09 UTC on December 7. Dec 7 , 08:03 UTC Identified - We have identified the cause of elevated errors on requests to multiple Claude models, most models have recovered. We will provide an update as soon as possible. Dec 7 , 07:30 UTC Investigating - We are currently investigating this issue.",
+      "published_at": "2026-12-07T08:21:35Z",
+      "text": ""
+    },
     "https://status.claude.com/incidents/fm226sc92blq": {
       "title": "Delays in the arrival of purchased Claude credits",
       "url": "https://status.claude.com/incidents/fm226sc92blq",
@@ -195,14 +203,6 @@
       "summary": "Oct 25 , 07:53 UTC Resolved - The issue affecting Claude services has been resolved. Impact occurred from 23:05 PT on October 24 / 06:05 UTC on October 25 to 23:35 PT on October 24 / 06:35 UTC on October 25. Oct 25 , 06:35 UTC Monitoring - A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery. Oct 25 , 06:27 UTC Identified - We have identified the cause of elevated errors on requests to Claude Sonnet 5.5 and are working on a fix. We will provide an update as soon as possible. Oct 25 , 06:14 UTC Investigating - We are investigating elevated errors o…",
       "published_at": "2026-10-25T07:53:39Z",
       "text": ""
-    },
-    "https://status.claude.com/incidents/0ns5clsk8p2x": {
-      "title": "Elevated errors for Claude Fable 5 and Claude Fable 5.1",
-      "url": "https://status.claude.com/incidents/0ns5clsk8p2x",
-      "hash": "d484f36ec5a7296e",
-      "summary": "Oct 24 , 05:53 UTC Resolved - The issue affecting Claude services has been resolved. Impact occurred from 22:00 PT on October 23 / 05:00 UTC on October 24 to 22:35 PT on October 23 / 05:35 UTC on October 24. Oct 24 , 05:41 UTC Monitoring - A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery. Oct 24 , 05:40 UTC Update - We have identified the cause of elevated errors on requests to other Claude models and are working on a fix. We will provide an update as soon as possible. Oct 24 , 05:24 UTC Identified - We have identified the cause of elevated er…",
-      "published_at": "2026-10-24T05:53:30Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -259,7 +259,8 @@
     "https://status.claude.com/incidents/fbvlx4wx4zx5",
     "https://status.claude.com/incidents/yl30wkjblcm6",
     "https://status.claude.com/incidents/0x1yvzkfmmxj",
-    "https://status.claude.com/incidents/fm226sc92blq"
+    "https://status.claude.com/incidents/fm226sc92blq",
+    "https://status.claude.com/incidents/ghh37vs48662"
   ],
   "scope": "https://status.claude.com/history.rss|50|None"
 }

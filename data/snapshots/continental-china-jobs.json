@@ -1,9 +1,33 @@
 {
   "source_id": "continental-china-jobs",
-  "taken_at": "2026-12-08T08:15:37.099265Z",
+  "taken_at": "2026-12-09T07:42:50.971881Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "744000165930716": {
+      "title": "eXplore Tires Manufacturing Trainee",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000165930716",
+      "hash": "5138656fb54512ad",
+      "summary": "",
+      "published_at": "2026-12-08T08:53:54.509000Z",
+      "text": ""
+    },
+    "744000165928786": {
+      "title": "eXplore Tires Manufacturing Trainee",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000165928786",
+      "hash": "5138656fb54512ad",
+      "summary": "",
+      "published_at": "2026-12-08T08:53:18.620000Z",
+      "text": ""
+    },
+    "744000165930019": {
+      "title": "eXplore Tires Engineering Trainee",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000165930019",
+      "hash": "6cd840342860de9a",
+      "summary": "",
+      "published_at": "2026-12-08T08:48:42.085000Z",
+      "text": ""
+    },
     "744000164220999": {
       "title": "Senior Pricing Analyst",
       "url": "https://jobs.smartrecruiters.com/Continental/744000164220999",
@@ -220,7 +244,10 @@
     "744000162213599",
     "744000163135202",
     "744000163977979",
-    "744000164220999"
+    "744000164220999",
+    "744000165930716",
+    "744000165928786",
+    "744000165930019"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/Continental/postings?limit=100&country=cn|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

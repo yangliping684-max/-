@@ -1,9 +1,17 @@
 {
   "source_id": "python-releases",
-  "taken_at": "2026-10-26T23:45:24.241017Z",
+  "taken_at": "2026-12-09T07:43:10.784646Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://www.python.org/downloads/release/python-3153/": {
+      "title": "Python 3.15.3",
+      "url": "https://www.python.org/downloads/release/python-3153/",
+      "hash": "84c41279f7d160b1",
+      "summary": "Dec. 8, 2026 Download Release notes",
+      "published_at": "2026-12-08T00:00:00Z",
+      "text": ""
+    },
     "https://www.python.org/downloads/release/python-3152/": {
       "title": "Python 3.15.2",
       "url": "https://www.python.org/downloads/release/python-3152/",
@@ -26,6 +34,14 @@
       "hash": "7e29f75517a3ad44",
       "summary": "Oct. 9, 2026 Download Release notes",
       "published_at": "2026-10-09T00:00:00Z",
+      "text": ""
+    },
+    "https://www.python.org/downloads/release/python-31411/": {
+      "title": "Python 3.14.11",
+      "url": "https://www.python.org/downloads/release/python-31411/",
+      "hash": "8a91c8eb437ae527",
+      "summary": "Dec. 8, 2026 Download Release notes",
+      "published_at": "2026-12-08T00:00:00Z",
       "text": ""
     },
     "https://www.python.org/downloads/release/python-31410/": {
@@ -387,22 +403,6 @@
       "summary": "Feb. 6, 2024 Download Release notes",
       "published_at": "2024-02-06T00:00:00Z",
       "text": ""
-    },
-    "https://www.python.org/downloads/release/python-3121/": {
-      "title": "Python 3.12.1",
-      "url": "https://www.python.org/downloads/release/python-3121/",
-      "hash": "aa0d16bc2c9d49c3",
-      "summary": "Dec. 8, 2023 Download Release notes",
-      "published_at": "2023-12-08T00:00:00Z",
-      "text": ""
-    },
-    "https://www.python.org/downloads/release/python-3120/": {
-      "title": "Python 3.12.0",
-      "url": "https://www.python.org/downloads/release/python-3120/",
-      "hash": "69fdee08f68043f0",
-      "summary": "Oct. 2, 2023 Download Release notes",
-      "published_at": "2023-10-02T00:00:00Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -463,7 +463,9 @@
     "https://www.python.org/downloads/release/python-31216/",
     "https://www.python.org/downloads/release/python-31118/",
     "https://www.python.org/downloads/release/python-3152/",
-    "https://www.python.org/downloads/release/python-31410/"
+    "https://www.python.org/downloads/release/python-31410/",
+    "https://www.python.org/downloads/release/python-3153/",
+    "https://www.python.org/downloads/release/python-31411/"
   ],
   "scope": "https://www.python.org/downloads/|50|None"
 }

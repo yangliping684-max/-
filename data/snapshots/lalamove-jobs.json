@@ -1,7 +1,7 @@
 {
   "source_id": "lalamove-jobs",
-  "taken_at": "2026-12-09T07:42:57.390741Z",
-  "etag": "W/\"121308-PDb5Mw9hRWK59eUbijZ6pEghz9U\"",
+  "taken_at": "2026-12-10T11:18:35.932331Z",
+  "etag": "W/\"125e85-AI7c5+voaneGt45djfteN5r2QLs\"",
   "last_modified": null,
   "items": {
     "8b1e674f-4b04-4bbc-9564-dcf235b37f60": {
@@ -50,6 +50,14 @@
       "hash": "29d8c99ec25b2710",
       "summary": "",
       "published_at": "2026-09-11T04:11:46.513000Z",
+      "text": ""
+    },
+    "0853390d-5c45-4ad2-b1d8-22ee5eae0d1b": {
+      "title": "Administrative Associate",
+      "url": "https://jobs.lever.co/lalamove/0853390d-5c45-4ad2-b1d8-22ee5eae0d1b",
+      "hash": "5020c79edfff67b3",
+      "summary": "",
+      "published_at": "2026-12-09T19:20:45.016000Z",
       "text": ""
     },
     "835d3d06-0e3d-42b1-aed8-85f18a3778ab": {
@@ -284,14 +292,6 @@
       "published_at": "2026-07-27T08:12:58.774000Z",
       "text": ""
     },
-    "d688c300-a608-4043-ac96-9ce1622216d4": {
-      "title": "Customer Support Team Lead",
-      "url": "https://jobs.lever.co/lalamove/d688c300-a608-4043-ac96-9ce1622216d4",
-      "hash": "dd6e5d8cff835de1",
-      "summary": "",
-      "published_at": "2026-11-19T09:49:49.326000Z",
-      "text": ""
-    },
     "a3d25575-3974-44cc-8e91-0a9508e02fc2": {
       "title": "Data Analyst, Marketing",
       "url": "https://jobs.lever.co/lalamove/a3d25575-3974-44cc-8e91-0a9508e02fc2",
@@ -308,12 +308,12 @@
       "published_at": "2026-09-11T03:51:52.109000Z",
       "text": ""
     },
-    "955167f8-e682-4a1d-a93c-2159f1706fdf": {
-      "title": "Director, Marketing",
-      "url": "https://jobs.lever.co/lalamove/955167f8-e682-4a1d-a93c-2159f1706fdf",
-      "hash": "776f2da82e1ff4be",
+    "d688c300-a608-4043-ac96-9ce1622216d4": {
+      "title": "Driver Compensation & Customer Support Team Lead",
+      "url": "https://jobs.lever.co/lalamove/d688c300-a608-4043-ac96-9ce1622216d4",
+      "hash": "519e255afe4de1f8",
       "summary": "",
-      "published_at": "2026-08-19T09:50:05.718000Z",
+      "published_at": "2026-11-19T09:49:49.326000Z",
       "text": ""
     },
     "1387c30c-6468-47e6-9ea3-ae3478221a84": {
@@ -1004,6 +1004,14 @@
       "published_at": "2026-12-02T04:52:18.281000Z",
       "text": ""
     },
+    "8653defc-b548-4baa-abfb-0a48f3737d05": {
+      "title": "Senior Finance Manager (Operations)",
+      "url": "https://jobs.lever.co/lalamove/8653defc-b548-4baa-abfb-0a48f3737d05",
+      "hash": "292408fac6053861",
+      "summary": "",
+      "published_at": "2026-10-28T10:15:28.606000Z",
+      "text": ""
+    },
     "bc483b22-3121-4100-8d22-ccb3e873cdad": {
       "title": "Senior Key Account Manager (Belo Horizonte)",
       "url": "https://jobs.lever.co/lalamove/bc483b22-3121-4100-8d22-ccb3e873cdad",
@@ -1396,7 +1404,9 @@
     "360e3fc0-ae94-4320-b082-be4a3e0a712a",
     "8152f542-e705-4f73-8f35-714f18467327",
     "2cf42db2-775b-4f24-9fb8-229245fa0234",
-    "eae5051f-b055-4b8a-9ab4-3d090752cc9e"
+    "eae5051f-b055-4b8a-9ab4-3d090752cc9e",
+    "0853390d-5c45-4ad2-b1d8-22ee5eae0d1b",
+    "8653defc-b548-4baa-abfb-0a48f3737d05"
   ],
   "scope": "https://api.lever.co/v0/postings/lalamove?mode=json|2000|None"
 }

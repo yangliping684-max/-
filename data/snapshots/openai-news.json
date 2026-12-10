@@ -1,9 +1,33 @@
 {
   "source_id": "openai-news",
-  "taken_at": "2026-12-09T07:43:39.879456Z",
+  "taken_at": "2026-12-10T11:19:14.758269Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://openai.com/index/violence-interventions-in-chatgpt": {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "hash": "ae80058750b9bb8e",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "published_at": "2026-12-09T18:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/mazda-openai-automotive-design-astra": {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "hash": "536105f7fab74c83",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "published_at": "2026-12-09T16:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "hash": "ab79ca1a0d1c983c",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "published_at": "2026-12-09T09:00:00Z",
+      "text": ""
+    },
     "https://openai.com/index/vulnerability-response-with-ai": {
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
@@ -116,19 +140,19 @@
       "published_at": "2026-12-02T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/momentic": {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "hash": "a18b44c2e5091257",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "published_at": "2026-12-02T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
       "title": "Bringing dots to more people in ChatGPT",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "hash": "d2479118ffa4c5a8",
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "published_at": "2026-12-02T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/momentic": {
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "hash": "a18b44c2e5091257",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "published_at": "2026-12-02T00:00:00Z",
       "text": ""
     },
@@ -188,19 +212,19 @@
       "published_at": "2026-11-24T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/intentful-dots": {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "hash": "6fe55643f9bde274",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "published_at": "2026-11-24T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/customer-stories/ifood": {
       "title": "How iFood scales coding agents across 15,000 repositories",
       "url": "https://openai.com/business/customer-stories/ifood",
       "hash": "9e9ee9335fc7b859",
       "summary": "",
+      "published_at": "2026-11-24T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/intentful-dots": {
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "hash": "6fe55643f9bde274",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "published_at": "2026-11-24T00:00:00Z",
       "text": ""
     },
@@ -268,19 +292,11 @@
       "published_at": "2026-11-19T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/learn/pr-scans-demo": {
-      "title": "See PR scans in action",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "hash": "477982d60b16fe6f",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "published_at": "2026-11-19T00:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
-      "title": "Get started with Daybreak Blue",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "hash": "dba8a93b486b93d1",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "https://openai.com/business/learn/deploying-daybreak-red": {
+      "title": "Deploying Daybreak Red",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "hash": "5fc578cd552354e2",
+      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -292,11 +308,19 @@
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/learn/deploying-daybreak-red": {
-      "title": "Deploying Daybreak Red",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "hash": "5fc578cd552354e2",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
+      "title": "Get started with Daybreak Blue",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "hash": "dba8a93b486b93d1",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "published_at": "2026-11-19T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/learn/pr-scans-demo": {
+      "title": "See PR scans in action",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
+      "hash": "477982d60b16fe6f",
+      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -308,19 +332,19 @@
       "published_at": "2026-11-18T10:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/sumitomo-life": {
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "hash": "65671232c2ca4690",
-      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-      "published_at": "2026-11-18T08:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/research-acceleration-jagged-frontier": {
       "title": "Research acceleration: The jagged frontier",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier",
       "hash": "9b44d35114fd82ff",
       "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
+      "published_at": "2026-11-18T08:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/sumitomo-life": {
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "hash": "65671232c2ca4690",
+      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
       "published_at": "2026-11-18T08:00:00Z",
       "text": ""
     },
@@ -340,19 +364,19 @@
       "published_at": "2026-11-18T06:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/advancing-chip-design-with-our-models": {
-      "title": "Advancing chip design with OpenAI models",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "hash": "1420ffbe27960fa4",
-      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‐V core designs, showing progress in AI-assisted chip design with GPT‐6 Astra.",
-      "published_at": "2026-11-18T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
       "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
       "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
       "hash": "8a0d26770b095be6",
       "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+      "published_at": "2026-11-18T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/advancing-chip-design-with-our-models": {
+      "title": "Advancing chip design with OpenAI models",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+      "hash": "1420ffbe27960fa4",
+      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‐V core designs, showing progress in AI-assisted chip design with GPT‐6 Astra.",
       "published_at": "2026-11-18T00:00:00Z",
       "text": ""
     },
@@ -380,19 +404,19 @@
       "published_at": "2026-11-17T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/introducing-openai-for-chile": {
-      "title": "Introducing OpenAI for Chile",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "hash": "c88f9ef5a878730b",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "published_at": "2026-11-17T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/astra-law-6-2": {
       "title": "Astra for Law leads in legal intelligence",
       "url": "https://openai.com/index/astra-law-6-2",
       "hash": "53e7b3c6cdc05627",
       "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+      "published_at": "2026-11-17T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/introducing-openai-for-chile": {
+      "title": "Introducing OpenAI for Chile",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "hash": "c88f9ef5a878730b",
+      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
       "published_at": "2026-11-17T00:00:00Z",
       "text": ""
     },
@@ -444,19 +468,19 @@
       "published_at": "2026-11-16T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "hash": "a04ed517ae530484",
-      "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-      "published_at": "2026-11-16T06:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/advancing-computer-use-for-healthcare-teams": {
       "title": "Advancing computer-use agents for healthcare teams",
       "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
       "hash": "9ef84f7bc10afa4e",
       "summary": "",
+      "published_at": "2026-11-16T06:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
+      "title": "More ways to move care forward with ChatGPT for Healthcare",
+      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+      "hash": "a04ed517ae530484",
+      "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
       "published_at": "2026-11-16T06:00:00Z",
       "text": ""
     },
@@ -779,30 +803,6 @@
       "summary": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world.",
       "published_at": "2026-11-03T12:00:00Z",
       "text": ""
-    },
-    "https://openai.com/index/cisco-cyber": {
-      "title": "How Cisco defends at machine speed with OpenAI",
-      "url": "https://openai.com/index/cisco-cyber",
-      "hash": "94ec1b10ba1573bf",
-      "summary": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses.",
-      "published_at": "2026-11-03T08:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/heimstaden": {
-      "title": "Heimstaden is changing residential real estate management with AI",
-      "url": "https://openai.com/index/heimstaden",
-      "hash": "213e31388f690019",
-      "summary": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe.",
-      "published_at": "2026-11-03T08:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer": {
-      "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-      "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-      "hash": "ab1a0010298d65db",
-      "summary": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning.",
-      "published_at": "2026-11-03T00:00:00Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -1067,7 +1067,10 @@
     "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "https://openai.com/index/vulnerability-response-with-ai",
     "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "https://openai.com/index/millennium-expands-openai-access"
+    "https://openai.com/index/millennium-expands-openai-access",
+    "https://openai.com/index/violence-interventions-in-chatgpt",
+    "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
   ],
   "scope": "https://openai.com/news/rss.xml|100|None"
 }

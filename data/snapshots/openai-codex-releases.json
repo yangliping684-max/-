@@ -1,47 +1,47 @@
 {
   "source_id": "openai-codex-releases",
-  "taken_at": "2026-12-09T07:43:49.309206Z",
-  "etag": "W/\"e4ef13ab9cfe269136cf024080221358dcca5d427af71ce270b69b6dd4e960db\"",
+  "taken_at": "2026-12-10T11:19:24.508829Z",
+  "etag": "W/\"4355e615787dc4c5d8a08fcfb42df311b3929a321dc7c4e37301e212905e689c\"",
   "last_modified": null,
   "items": {
-    "474571381": {
-      "title": "0.175.0 (rust-v0.175.0)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
-      "hash": "22440df717c49694",
-      "summary": "## New Features\n- Run Cloud tasks from scripts with `codex exec --cloud`, resume existing Cloud threads, and stream results as JSON. (#65586)\n- `/diff` now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. (#65094, #65211)\n- Set `tui.max_conversation_width` in `config.toml` to limit the width of conversations and the prompt box on wide terminals. (#65216)\n- Configure Unicode keyboard shortcuts and explore modifier combinations and action labels in the shortcut guide. (#65112, #65176)\n- View rate limits reported by custom model providers in `/s…",
-      "published_at": "2026-12-09T01:53:45Z",
+    "476531203": {
+      "title": "0.177.0-alpha.7 (rust-v0.177.0-alpha.7)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7",
+      "hash": "46b309ea78bfe2fc",
+      "summary": "Release 0.177.0-alpha.7",
+      "published_at": "2026-12-10T10:56:12Z",
       "text": ""
     },
-    "474548591": {
-      "title": "0.177.0-alpha.1 (rust-v0.177.0-alpha.1)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
-      "hash": "7949ea5bcd3347d9",
-      "summary": "Release 0.177.0-alpha.1",
-      "published_at": "2026-12-09T01:18:10Z",
+    "476381293": {
+      "title": "0.177.0-alpha.6 (rust-v0.177.0-alpha.6)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6",
+      "hash": "5a6c62f34be127cc",
+      "summary": "Release 0.177.0-alpha.6",
+      "published_at": "2026-12-10T08:44:07Z",
       "text": ""
     },
-    "474541364": {
-      "title": "0.176.0-alpha.45 (rust-v0.176.0-alpha.45)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
-      "hash": "d1554ae89dbbebd7",
-      "summary": "Release 0.176.0-alpha.45",
-      "published_at": "2026-12-09T01:08:10Z",
+    "476207817": {
+      "title": "0.177.0-alpha.5 (rust-v0.177.0-alpha.5)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5",
+      "hash": "4e205187ceab3aab",
+      "summary": "Release 0.177.0-alpha.5",
+      "published_at": "2026-12-10T05:18:30Z",
       "text": ""
     },
-    "474236761": {
-      "title": "0.176.0-alpha.44 (rust-v0.176.0-alpha.44)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
-      "hash": "37f7db1ab064b672",
-      "summary": "Release 0.176.0-alpha.44",
-      "published_at": "2026-12-08T19:36:00Z",
+    "476096844": {
+      "title": "0.177.0-alpha.4 (rust-v0.177.0-alpha.4)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
+      "hash": "0a1f1f7ddacaeb5f",
+      "summary": "Release 0.177.0-alpha.4",
+      "published_at": "2026-12-10T02:40:24Z",
       "text": ""
     },
-    "474036020": {
-      "title": "0.176.0-alpha.43 (rust-v0.176.0-alpha.43)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43",
-      "hash": "76860d1390c57c3b",
-      "summary": "Release 0.176.0-alpha.43",
-      "published_at": "2026-12-08T16:45:47Z",
+    "476214103": {
+      "title": "0.177.0-alpha.2.1 (rust-v0.177.0-alpha.2.1)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1",
+      "hash": "6086ad1c9d9fd597",
+      "summary": "Release 0.177.0-alpha.2.1",
+      "published_at": "2026-12-10T05:27:36Z",
       "text": ""
     }
   },
@@ -195,7 +195,12 @@
     "474548591",
     "474541364",
     "474236761",
-    "474036020"
+    "474036020",
+    "476531203",
+    "476381293",
+    "476207817",
+    "476096844",
+    "476214103"
   ],
   "scope": "https://github.com/openai/codex|5|None"
 }

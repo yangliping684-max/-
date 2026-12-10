@@ -1,9 +1,17 @@
 {
   "source_id": "claude-code-releases",
-  "taken_at": "2026-12-09T07:43:04.120952Z",
-  "etag": "W/\"b65a14233ac5fcfc83a7ce99e629e560ace9b0637931c066b060fcf74415daa5\"",
+  "taken_at": "2026-12-10T11:18:38.823695Z",
+  "etag": "W/\"cdf1527a0f3d29e377da4ab86f1cd8dfc30e13e6e8e4809fa23362a7d77a336f\"",
   "last_modified": null,
   "items": {
+    "475604530": {
+      "title": "v2.1.341",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "hash": "bc0357e47937148d",
+      "summary": "## What's changed\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code\n- Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a…",
+      "published_at": "2026-12-09T20:25:55Z",
+      "text": ""
+    },
     "474271659": {
       "title": "v2.1.340",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
@@ -235,14 +243,6 @@
       "summary": "## What's changed\n- Added `/claude-api api-version` to move Claude API code to API version `2026-10-21`\n- Added the `claude_code.safety_event` OpenTelemetry event for each tool call a permission rule, auto mode, a safety check, a hook or the sandbox stopped, prompted or sent back\n- Fixed requests failing with a model-not-found error when `CLAUDE_CODE_DISABLE_1M_CONTEXT` is set and the model is an alias with the `[1m]` suffix, such as `opus[1m]`\n- Fixed the `prompt-caching-scope` beta header being sent behind custom `ANTHROPIC_BASE_URL` gateways and on Foundry, where it has no effect\n- Fixed M…",
       "published_at": "2026-10-21T22:17:02Z",
       "text": ""
-    },
-    "419073006": {
-      "title": "v2.1.306",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.306",
-      "hash": "f0aca83bde6fbcac",
-      "summary": "## What's changed\n- Fixed `claude -p` inside cloud sessions reporting \"Not logged in\" when started without the session's environment variables\n- Fixed an API error being replaced by \"prompt is too long\", and an unneeded compaction, in sessions with many MCP tools",
-      "published_at": "2026-10-21T03:16:31Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -312,7 +312,8 @@
     "466942621",
     "469465747",
     "472796646",
-    "474271659"
+    "474271659",
+    "475604530"
   ],
   "scope": "https://github.com/anthropics/claude-code|50|None"
 }

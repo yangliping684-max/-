@@ -7,11 +7,11 @@
       "industry": "人工智能",
       "careers_url": "https://www.anthropic.com/careers",
       "channel": "Greenhouse 官方公开 Job Board API",
-      "count": 681,
+      "count": 690,
       "complete": true,
-      "total_reported": 681,
+      "total_reported": 690,
       "has_catalog": true,
-      "updated_at": "2026-12-09T07:43:13.043304+00:00"
+      "updated_at": "2026-12-10T11:18:47.868769+00:00"
     },
     {
       "source_id": "bosch-china-jobs",
@@ -24,7 +24,7 @@
       "complete": true,
       "total_reported": 1383,
       "has_catalog": true,
-      "updated_at": "2026-12-09T07:43:13.312467+00:00"
+      "updated_at": "2026-12-10T11:18:48.120528+00:00"
     },
     {
       "source_id": "continental-china-jobs",
@@ -89,7 +89,7 @@
       "complete": true,
       "total_reported": 220,
       "has_catalog": true,
-      "updated_at": "2026-12-09T07:42:57.250781+00:00"
+      "updated_at": "2026-12-10T11:18:35.755206+00:00"
     },
     {
       "source_id": "lalamove-jobs",
@@ -98,11 +98,11 @@
       "industry": "同城物流",
       "careers_url": "https://www.lalamove.com/careers",
       "channel": "Lever 官方公开 Postings API",
-      "count": 139,
+      "count": 140,
       "complete": true,
       "total_reported": null,
       "has_catalog": true,
-      "updated_at": "2026-12-09T07:42:57.390741+00:00"
+      "updated_at": "2026-12-10T11:18:35.932331+00:00"
     },
     {
       "source_id": "weride-jobs",
@@ -124,11 +124,11 @@
       "industry": "在线旅游 / 互联网",
       "careers_url": "https://careersatagoda.com/",
       "channel": "Greenhouse 官方公开 Job Board API",
-      "count": 301,
+      "count": 308,
       "complete": true,
-      "total_reported": 301,
+      "total_reported": 308,
       "has_catalog": true,
-      "updated_at": "2026-12-09T07:43:02.352421+00:00"
+      "updated_at": "2026-12-10T11:18:37.985553+00:00"
     },
     {
       "source_id": "china-logistics-group-recruit",
@@ -144,6 +144,6 @@
       "updated_at": "2026-10-11T06:26:34.269419+00:00"
     }
   ],
-  "total": 2773,
-  "generated_at": "2026-12-09T07:43:59.712191+00:00"
+  "total": 2790,
+  "generated_at": "2026-12-10T11:19:35.434417+00:00"
 }

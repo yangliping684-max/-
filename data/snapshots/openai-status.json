@@ -1,9 +1,17 @@
 {
   "source_id": "openai-status",
-  "taken_at": "2026-12-08T08:16:42.531944Z",
+  "taken_at": "2026-12-10T11:19:27.803050Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://status.openai.com//incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN": {
+      "title": "Elevated errors with ChatGPT web and Codex Web",
+      "url": "https://status.openai.com//incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
+      "hash": "746b3621e1200489",
+      "summary": "Status: Resolved The issue affecting ChatGPT and Codex Web is resolved. Error rates have returned to normal across the affected services. We’re sorry for the disruption. Affected components Conversations (Operational) GPTs (Operational) Codex Web (Operational) ChatGPT Work (Operational) Sites (Operational) Space (Operational) dots (Operational)",
+      "published_at": "2026-12-10T10:40:41Z",
+      "text": ""
+    },
     "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F": {
       "title": "Elevated errors with ChatGPT conversations",
       "url": "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F",
@@ -395,14 +403,6 @@
       "summary": "Status: Resolved All impacted services have now fully recovered. Affected components File uploads (Operational) Images (Operational) Files (Operational) Responses (Operational) Image Generation (Operational)",
       "published_at": "2026-10-19T14:14:03Z",
       "text": ""
-    },
-    "https://status.openai.com//incidents/01M4XNQX7C6RCBNGX9H711WFSG": {
-      "title": "Delayed Costs data in the Compliance API",
-      "url": "https://status.openai.com//incidents/01M4XNQX7C6RCBNGX9H711WFSG",
-      "hash": "b68122befb860f1b",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Compliance API (Operational)",
-      "published_at": "2026-10-16T10:44:58Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -509,7 +509,8 @@
     "https://status.openai.com//incidents/01M94FTRJS73YW2AP7XEB4WSES",
     "https://status.openai.com//incidents/01M944191D1M1Z7RX5S060K8Y5",
     "https://status.openai.com//incidents/01M9771AXPCZWVY3RR7NRE11N6",
-    "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F"
+    "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F",
+    "https://status.openai.com//incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN"
   ],
   "scope": "https://status.openai.com/feed.rss|50|None"
 }

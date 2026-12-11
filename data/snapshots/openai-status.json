@@ -1,22 +1,30 @@
 {
   "source_id": "openai-status",
-  "taken_at": "2026-12-10T11:19:27.803050Z",
+  "taken_at": "2026-12-11T12:05:06.357822Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://status.openai.com//incidents/01M9HNXJMJS7GX6CTBV93TCCWH": {
+      "title": "Elevated errors with Codex and ChatGPT conversations",
+      "url": "https://status.openai.com//incidents/01M9HNXJMJS7GX6CTBV93TCCWH",
+      "hash": "f2d24e0e41a6521a",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+      "published_at": "2026-12-11T06:27:21Z",
+      "text": ""
+    },
     "https://status.openai.com//incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN": {
       "title": "Elevated errors with ChatGPT web and Codex Web",
       "url": "https://status.openai.com//incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
-      "hash": "746b3621e1200489",
-      "summary": "Status: Resolved The issue affecting ChatGPT and Codex Web is resolved. Error rates have returned to normal across the affected services. We’re sorry for the disruption. Affected components Conversations (Operational) GPTs (Operational) Codex Web (Operational) ChatGPT Work (Operational) Sites (Operational) Space (Operational) dots (Operational)",
+      "hash": "a9b5db5455c4f010",
+      "summary": "Status: Resolved The issue affecting ChatGPT and Codex Web is resolved. Error rates have returned to normal across the affected services. We’re sorry for the disruption. Affected components Conversations (Operational) Codex on Web (Operational) ChatGPT Work (Operational) Sites (Operational) Space (Operational) Dots (Operational)",
       "published_at": "2026-12-10T10:40:41Z",
       "text": ""
     },
     "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F": {
       "title": "Elevated errors with ChatGPT conversations",
       "url": "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F",
-      "hash": "196d4b9b7a4511c8",
-      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conversations (Operational) Compliance API (Operational) Image Generation (Operational) GPTs (Operational) Agent (Operational) Deep Research (Operational) Connectors/Apps (Operational) Codex in ChatGPT Desktop (Operational) ChatGPT Work (Operational) Sites (Operational) Space (Operational) dots (Operational)",
+      "hash": "887ff8d1740ca168",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conversations (Operational) Compliance API (Operational) Image Generation (Operational) Agent (Operational) Deep Research (Operational) Plugins (Operational) Codex in ChatGPT Desktop (Operational) ChatGPT Work (Operational) Sites (Operational) Space (Operational) Dots (Operational)",
       "published_at": "2026-12-08T07:04:31Z",
       "text": ""
     },
@@ -72,7 +80,7 @@
       "title": "Degraded performance with Dots and Chat",
       "url": "https://status.openai.com//incidents/01M8SCPQM8AA90GBT7FDYV7M0Q",
       "hash": "22daff80d850899e",
-      "summary": "Status: Resolved A fix has been deployed and all affected services are operating normally again. Affected components Conversations (Operational) Codex in ChatGPT Desktop (Operational) dots (Operational)",
+      "summary": "Status: Resolved A fix has been deployed and all affected services are operating normally again. Affected components Conversations (Operational) Codex in ChatGPT Desktop (Operational) Dots (Operational)",
       "published_at": "2026-12-01T19:03:57Z",
       "text": ""
     },
@@ -103,24 +111,24 @@
     "https://status.openai.com//incidents/01M8PEZ6ST0071XMVZ4067FTR0": {
       "title": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
       "url": "https://status.openai.com//incidents/01M8PEZ6ST0071XMVZ4067FTR0",
-      "hash": "ae983af94a4dbb5c",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Conversations (Operational) Codex Web (Operational) ChatGPT Work (Operational)",
+      "hash": "97306cddaab157d2",
+      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Conversations (Operational) Codex on Web (Operational) ChatGPT Work (Operational)",
       "published_at": "2026-11-30T14:07:00Z",
       "text": ""
     },
     "https://status.openai.com//incidents/01M89RGC3STKK2MT53TXHFMY4H": {
       "title": "Elevated errors with Codex GitHub reviews and pull request merges",
       "url": "https://status.openai.com//incidents/01M89RGC3STKK2MT53TXHFMY4H",
-      "hash": "ac12095877720259",
-      "summary": "Status: Resolved The GitHub service disruption has been resolved. Codex automated GitHub pull request reviews and merges are operating normally Affected components Codex Web (Operational)",
+      "hash": "0f8f3beeed3d6ce5",
+      "summary": "Status: Resolved The GitHub service disruption has been resolved. Codex automated GitHub pull request reviews and merges are operating normally Affected components Codex on Web (Operational)",
       "published_at": "2026-11-26T14:07:54Z",
       "text": ""
     },
     "https://status.openai.com//incidents/01M898HVZGXFV2XC4775CG9GF8": {
       "title": "ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors",
       "url": "https://status.openai.com//incidents/01M898HVZGXFV2XC4775CG9GF8",
-      "hash": "0421cf6bf4140107",
-      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Conversations (Operational) Codex Web (Operational) ChatGPT Work (Operational)",
+      "hash": "cf4c278c8b7d81cc",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Conversations (Operational) Codex on Web (Operational) ChatGPT Work (Operational)",
       "published_at": "2026-11-25T16:12:21Z",
       "text": ""
     },
@@ -175,8 +183,8 @@
     "https://status.openai.com//incidents/01M78GAT3AK9P9W8Z230KHFVE8": {
       "title": "Elevated errors affecting the Microsoft 365 connector",
       "url": "https://status.openai.com//incidents/01M78GAT3AK9P9W8Z230KHFVE8",
-      "hash": "de59149f3f071ea5",
-      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Connectors/Apps (Operational)",
+      "hash": "c6c2040a0f5c5701",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Plugins (Operational)",
       "published_at": "2026-11-14T00:18:13Z",
       "text": ""
     },
@@ -208,7 +216,7 @@
       "title": "Elevated errors affecting logins, sign-ups, and ChatGPT features",
       "url": "https://status.openai.com//incidents/01M765MJQK7F85SC82RMTYN0V3",
       "hash": "67b03ec9f4f23156",
-      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Login (Operational) ChatGPT Work (Operational) Sites (Operational) Space (Operational) dots (Operational) Live (Operational)",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Login (Operational) ChatGPT Work (Operational) Sites (Operational) Space (Operational) Dots (Operational) Live (Operational)",
       "published_at": "2026-11-11T20:52:40Z",
       "text": ""
     },
@@ -255,8 +263,8 @@
     "https://status.openai.com//incidents/01M6P50GPP1V98EF8MJ9SH393R": {
       "title": "ChatGPT Work and Dots Errors",
       "url": "https://status.openai.com//incidents/01M6P50GPP1V98EF8MJ9SH393R",
-      "hash": "959285ebaa642c83",
-      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Codex Web (Operational) ChatGPT Work (Operational) dots (Operational)",
+      "hash": "572d730d51975ee3",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Codex on Web (Operational) ChatGPT Work (Operational) Dots (Operational)",
       "published_at": "2026-11-06T04:31:37Z",
       "text": ""
     },
@@ -280,7 +288,7 @@
       "title": "Elevated errors with search in Dots, ChatGPT Work, and certain ChatGPT thinking experiences",
       "url": "https://status.openai.com//incidents/01M6754SR14HCQ3E9FX426E2N7",
       "hash": "6814c5d446188ed2",
-      "summary": "Status: Resolved All affected services are operating normally again.\nWe’re sorry for the disruption, and we appreciate your patience. Affected components ChatGPT Work (Operational) dots (Operational)",
+      "summary": "Status: Resolved All affected services are operating normally again.\nWe’re sorry for the disruption, and we appreciate your patience. Affected components ChatGPT Work (Operational) Dots (Operational)",
       "published_at": "2026-10-30T21:14:12Z",
       "text": ""
     },
@@ -319,8 +327,8 @@
     "https://status.openai.com//incidents/01M5NFF94XCJ6CGTD4S78A9BEB": {
       "title": "Degraded experience with ChatGPT app connections using CIMD",
       "url": "https://status.openai.com//incidents/01M5NFF94XCJ6CGTD4S78A9BEB",
-      "hash": "ec1c0d0b769eecf4",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Connectors/Apps (Operational)",
+      "hash": "2ef78c418440717b",
+      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Plugins (Operational)",
       "published_at": "2026-10-23T23:43:22Z",
       "text": ""
     },
@@ -352,7 +360,7 @@
       "title": "Degraded Performance of Dots on Enterprise",
       "url": "https://status.openai.com//incidents/01M5JF8DR3EGQJNTXPZ24AKX2G",
       "hash": "af11337f608a58ef",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components dots (Operational)",
+      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Dots (Operational)",
       "published_at": "2026-10-22T20:55:48Z",
       "text": ""
     },
@@ -383,8 +391,8 @@
     "https://status.openai.com//incidents/01M5E4G39TD1BW1QWHZG6RFA5H": {
       "title": "Degraded performance in ChatGPT, Codex, and APIs",
       "url": "https://status.openai.com//incidents/01M5E4G39TD1BW1QWHZG6RFA5H",
-      "hash": "6ac1e62970671e2d",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conversations (Operational) Images (Operational) Batch (Operational) Chat Completions (Operational) Audio (Operational) Fine-tuning (Operational) Realtime (Operational) Files (Operational) Embeddings (Operational) Moderations (Operational) Compliance API (Operational) Responses (Operational) Image Generation (Operational) GPTs (Operational) Agent (Operational) Login (Operational) Deep Research (Operational) Codex Web…",
+      "hash": "9d5f60713485ed7c",
+      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conversations (Operational) Images (Operational) Batch (Operational) Chat Completions (Operational) Audio (Operational) Fine-tuning (Operational) Realtime (Operational) Files (Operational) Embeddings (Operational) Moderations (Operational) Compliance API (Operational) Responses (Operational) Image Generation (Operational) Agent (Operational) Login (Operational) Deep Research (Operational) Codex on Web (Operational) Pl…",
       "published_at": "2026-10-21T03:28:00Z",
       "text": ""
     },
@@ -394,14 +402,6 @@
       "hash": "d1f036b2724dcb80",
       "summary": "Status: Resolved On October 20, from 9:35 to 10:35 a.m. PDT, some users near Illinois experienced authentication errors with the API, ChatGPT, and Codex. We rolled back a configuration change, and service was restored. Affected components Login (Operational)",
       "published_at": "2026-10-20T17:35:00Z",
-      "text": ""
-    },
-    "https://status.openai.com//incidents/01M5A5S1ATN3QB2WCHQ3VDZC81": {
-      "title": "File Download errors",
-      "url": "https://status.openai.com//incidents/01M5A5S1ATN3QB2WCHQ3VDZC81",
-      "hash": "4e1cb1df6c3fb35f",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components File uploads (Operational) Images (Operational) Files (Operational) Responses (Operational) Image Generation (Operational)",
-      "published_at": "2026-10-19T14:14:03Z",
       "text": ""
     }
   },
@@ -510,7 +510,8 @@
     "https://status.openai.com//incidents/01M944191D1M1Z7RX5S060K8Y5",
     "https://status.openai.com//incidents/01M9771AXPCZWVY3RR7NRE11N6",
     "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F",
-    "https://status.openai.com//incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN"
+    "https://status.openai.com//incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
+    "https://status.openai.com//incidents/01M9HNXJMJS7GX6CTBV93TCCWH"
   ],
   "scope": "https://status.openai.com/feed.rss|50|None"
 }

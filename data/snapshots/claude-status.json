@@ -1,9 +1,17 @@
 {
   "source_id": "claude-status",
-  "taken_at": "2026-12-10T11:19:25.680311Z",
-  "etag": "W/\"c12534b05f234903fd0549685d978562\"",
+  "taken_at": "2026-12-11T12:05:04.261477Z",
+  "etag": "W/\"9c91b391b2a4bb391a1eb82661646fe2\"",
   "last_modified": null,
   "items": {
+    "https://status.claude.com/incidents/ny2cxjf1b0hr": {
+      "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+      "url": "https://status.claude.com/incidents/ny2cxjf1b0hr",
+      "hash": "3820dfdc104067a5",
+      "summary": "Dec 11 , 01:17 UTC Resolved - The issue affecting Claude Mythos 5.2 and Claude Fable 5.2 has been resolved. Impact occurred from December 10 4:26pm PT / December 11 00:26 UTC to December 10 4:48pm PT / December 11 00:48 UTC. Dec 11 , 00:52 UTC Monitoring - A fix has been deployed for Claude Mythos 5.2 and Claude Fable 5.2 and we are monitoring for recovery. Dec 11 , 00:49 UTC Investigating - We are investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2, and to Claude Opus 5.5 in fast mode. We will provide an update as soon as possible.",
+      "published_at": "2026-12-11T01:17:31Z",
+      "text": ""
+    },
     "https://status.claude.com/incidents/9hy5kp9hjyd2": {
       "title": "Some users unable to make purchases in the Claude iOS app",
       "url": "https://status.claude.com/incidents/9hy5kp9hjyd2",
@@ -195,14 +203,6 @@
       "summary": "Oct 27 , 09:56 UTC Resolved - The issue affecting Claude services has been resolved. Oct 27 , 09:38 UTC Monitoring - A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery. Oct 27 , 09:14 UTC Investigating - We are investigating elevated errors on requests to Claude Sonnet 5.5. We will provide an update as soon as possible.",
       "published_at": "2026-10-27T09:56:46Z",
       "text": ""
-    },
-    "https://status.claude.com/incidents/vx06kp8wfpq2": {
-      "title": "Elevated errors for Claude Fable 5.1",
-      "url": "https://status.claude.com/incidents/vx06kp8wfpq2",
-      "hash": "bc77d4c6714c2b57",
-      "summary": "Oct 25 , 08:49 UTC Resolved - The issue affecting Claude services has been resolved. Impact occurred from 01:08 PT / 08:08 UTC to 01:29 PT / 08:29 UTC. Oct 25 , 08:30 UTC Monitoring - A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery. Oct 25 , 08:17 UTC Identified - We have identified the cause of elevated errors on requests to Claude Fable 5.1 and are working on a fix. We will provide an update as soon as possible. Oct 25 , 08:17 UTC Investigating - We are investigating elevated errors on requests to Claude Fable 5.1. We will provide an update…",
-      "published_at": "2026-10-25T08:49:29Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -261,7 +261,8 @@
     "https://status.claude.com/incidents/0x1yvzkfmmxj",
     "https://status.claude.com/incidents/fm226sc92blq",
     "https://status.claude.com/incidents/ghh37vs48662",
-    "https://status.claude.com/incidents/9hy5kp9hjyd2"
+    "https://status.claude.com/incidents/9hy5kp9hjyd2",
+    "https://status.claude.com/incidents/ny2cxjf1b0hr"
   ],
   "scope": "https://status.claude.com/history.rss|50|None"
 }

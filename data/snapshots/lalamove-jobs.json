@@ -1,7 +1,7 @@
 {
   "source_id": "lalamove-jobs",
-  "taken_at": "2026-12-10T11:18:35.932331Z",
-  "etag": "W/\"125e85-AI7c5+voaneGt45djfteN5r2QLs\"",
+  "taken_at": "2026-12-11T12:04:06.727695Z",
+  "etag": "W/\"1286c1-YirH83UUpqt27YJWR0tLDXS7lBU\"",
   "last_modified": null,
   "items": {
     "8b1e674f-4b04-4bbc-9564-dcf235b37f60": {
@@ -756,6 +756,14 @@
       "published_at": "2025-09-11T10:07:37.281000Z",
       "text": ""
     },
+    "6b679762-47dd-402f-9810-7dbc589c4b74": {
+      "title": "Product Manager, Customer Service Operations",
+      "url": "https://jobs.lever.co/lalamove/6b679762-47dd-402f-9810-7dbc589c4b74",
+      "hash": "a072e80cdf3c08df",
+      "summary": "",
+      "published_at": "2026-07-20T06:50:40.376000Z",
+      "text": ""
+    },
     "3660ba06-1b6d-46c1-bcca-f45ea08ff045": {
       "title": "Product Manager, User",
       "url": "https://jobs.lever.co/lalamove/3660ba06-1b6d-46c1-bcca-f45ea08ff045",
@@ -1406,7 +1414,8 @@
     "2cf42db2-775b-4f24-9fb8-229245fa0234",
     "eae5051f-b055-4b8a-9ab4-3d090752cc9e",
     "0853390d-5c45-4ad2-b1d8-22ee5eae0d1b",
-    "8653defc-b548-4baa-abfb-0a48f3737d05"
+    "8653defc-b548-4baa-abfb-0a48f3737d05",
+    "6b679762-47dd-402f-9810-7dbc589c4b74"
   ],
   "scope": "https://api.lever.co/v0/postings/lalamove?mode=json|2000|None"
 }

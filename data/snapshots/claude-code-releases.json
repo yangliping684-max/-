@@ -1,9 +1,17 @@
 {
   "source_id": "claude-code-releases",
-  "taken_at": "2026-12-10T11:18:38.823695Z",
-  "etag": "W/\"cdf1527a0f3d29e377da4ab86f1cd8dfc30e13e6e8e4809fa23362a7d77a336f\"",
+  "taken_at": "2026-12-11T12:04:17.859484Z",
+  "etag": "W/\"45b10a2d0ce7ba603f9d02f7fc0af53088f5380de0558840a295267ed04a3e53\"",
   "last_modified": null,
   "items": {
+    "477129310": {
+      "title": "v2.1.345",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "hash": "22347c111e529ffd",
+      "summary": "## What's changed\n- Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again\n- Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code\n- Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast`\n- Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5\n- Added Workforce…",
+      "published_at": "2026-12-10T22:04:55Z",
+      "text": ""
+    },
     "475604530": {
       "title": "v2.1.341",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
@@ -235,14 +243,6 @@
       "summary": "## What's changed\n- Bug fixes and reliability improvements",
       "published_at": "2026-10-22T04:34:55Z",
       "text": ""
-    },
-    "420041378": {
-      "title": "v2.1.307",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.307",
-      "hash": "f949f93d281530e7",
-      "summary": "## What's changed\n- Added `/claude-api api-version` to move Claude API code to API version `2026-10-21`\n- Added the `claude_code.safety_event` OpenTelemetry event for each tool call a permission rule, auto mode, a safety check, a hook or the sandbox stopped, prompted or sent back\n- Fixed requests failing with a model-not-found error when `CLAUDE_CODE_DISABLE_1M_CONTEXT` is set and the model is an alias with the `[1m]` suffix, such as `opus[1m]`\n- Fixed the `prompt-caching-scope` beta header being sent behind custom `ANTHROPIC_BASE_URL` gateways and on Foundry, where it has no effect\n- Fixed M…",
-      "published_at": "2026-10-21T22:17:02Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -313,7 +313,8 @@
     "469465747",
     "472796646",
     "474271659",
-    "475604530"
+    "475604530",
+    "477129310"
   ],
   "scope": "https://github.com/anthropics/claude-code|50|None"
 }

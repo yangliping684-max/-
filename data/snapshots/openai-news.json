@@ -1,9 +1,25 @@
 {
   "source_id": "openai-news",
-  "taken_at": "2026-12-11T12:04:54.109265Z",
+  "taken_at": "2026-12-12T12:21:13.593668Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://openai.com/index/introducing-gpt-6-3-astra": {
+      "title": "Introducing GPT‐6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "hash": "c14352457482a0c8",
+      "summary": "We’re introducing GPT‐6.3 Astra, our new flagship model for your hardest work.",
+      "published_at": "2026-12-11T19:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/mozilla-firefox-security": {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "hash": "2be9724de659f2cc",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "published_at": "2026-12-11T00:00:00Z",
+      "text": ""
+    },
     "https://openai.com/index/investing-in-san-francisco-housing": {
       "title": "Investing in San Francisco",
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
@@ -324,14 +340,6 @@
       "published_at": "2026-11-19T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/learn/pr-scans-demo": {
-      "title": "See PR scans in action",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "hash": "477982d60b16fe6f",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "published_at": "2026-11-19T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/learn/codex-security-plugin-demo": {
       "title": "Explore the Codex Security Plugin",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
@@ -356,8 +364,16 @@
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
+    "https://openai.com/business/learn/pr-scans-demo": {
+      "title": "See PR scans in action",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
+      "hash": "477982d60b16fe6f",
+      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+      "published_at": "2026-11-19T00:00:00Z",
+      "text": ""
+    },
     "https://openai.com/index/the-silent-consensus": {
-      "title": "The Silent Consensus",
+      "title": "The silent consensus",
       "url": "https://openai.com/index/the-silent-consensus",
       "hash": "f44b37df57fb0705",
       "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
@@ -396,19 +412,19 @@
       "published_at": "2026-11-18T06:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "hash": "8a0d26770b095be6",
-      "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-      "published_at": "2026-11-18T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/advancing-chip-design-with-our-models": {
       "title": "Advancing chip design with OpenAI models",
       "url": "https://openai.com/index/advancing-chip-design-with-our-models",
       "hash": "1420ffbe27960fa4",
       "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‐V core designs, showing progress in AI-assisted chip design with GPT‐6 Astra.",
+      "published_at": "2026-11-18T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
+      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "hash": "8a0d26770b095be6",
+      "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
       "published_at": "2026-11-18T00:00:00Z",
       "text": ""
     },
@@ -436,19 +452,19 @@
       "published_at": "2026-11-17T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/introducing-openai-for-chile": {
-      "title": "Introducing OpenAI for Chile",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "hash": "c88f9ef5a878730b",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "published_at": "2026-11-17T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/astra-law-6-2": {
       "title": "Astra for Law leads in legal intelligence",
       "url": "https://openai.com/index/astra-law-6-2",
       "hash": "53e7b3c6cdc05627",
       "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+      "published_at": "2026-11-17T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/introducing-openai-for-chile": {
+      "title": "Introducing OpenAI for Chile",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "hash": "c88f9ef5a878730b",
+      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
       "published_at": "2026-11-17T00:00:00Z",
       "text": ""
     },
@@ -500,19 +516,19 @@
       "published_at": "2026-11-16T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/advancing-computer-use-for-healthcare-teams": {
-      "title": "Advancing computer-use agents for healthcare teams",
-      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "hash": "9ef84f7bc10afa4e",
-      "summary": "",
-      "published_at": "2026-11-16T06:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
       "title": "More ways to move care forward with ChatGPT for Healthcare",
       "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
       "hash": "a04ed517ae530484",
       "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
+      "published_at": "2026-11-16T06:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/advancing-computer-use-for-healthcare-teams": {
+      "title": "Advancing computer-use agents for healthcare teams",
+      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "hash": "9ef84f7bc10afa4e",
+      "summary": "",
       "published_at": "2026-11-16T06:00:00Z",
       "text": ""
     },
@@ -787,22 +803,6 @@
       "summary": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks.",
       "published_at": "2026-11-05T00:00:00Z",
       "text": ""
-    },
-    "https://openai.com/index/openai-to-acquire-pierre": {
-      "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-      "url": "https://openai.com/index/openai-to-acquire-pierre",
-      "hash": "52bd5647d1c6e5d4",
-      "summary": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
-      "published_at": "2026-11-04T14:30:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/daybreak-red-aws-govcloud": {
-      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-      "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-      "hash": "2071360b50c77b4f",
-      "summary": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.",
-      "published_at": "2026-11-04T07:00:00Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -1074,7 +1074,9 @@
     "https://openai.com/index/investing-in-san-francisco-housing",
     "https://openai.com/index/honoring-human-rights-defenders",
     "https://openai.com/policies/au-privacy-information",
-    "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security"
   ],
   "scope": "https://openai.com/news/rss.xml|100|None"
 }

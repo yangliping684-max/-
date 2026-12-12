@@ -1,9 +1,17 @@
 {
   "source_id": "openai-status",
-  "taken_at": "2026-12-11T12:05:06.357822Z",
+  "taken_at": "2026-12-12T12:21:26.507529Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://status.openai.com//incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A": {
+      "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
+      "url": "https://status.openai.com//incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+      "hash": "1823752225ada91a",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Conversations (Operational) ChatGPT Work (Operational)",
+      "published_at": "2026-12-11T13:01:59Z",
+      "text": ""
+    },
     "https://status.openai.com//incidents/01M9HNXJMJS7GX6CTBV93TCCWH": {
       "title": "Elevated errors with Codex and ChatGPT conversations",
       "url": "https://status.openai.com//incidents/01M9HNXJMJS7GX6CTBV93TCCWH",
@@ -395,14 +403,6 @@
       "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conversations (Operational) Images (Operational) Batch (Operational) Chat Completions (Operational) Audio (Operational) Fine-tuning (Operational) Realtime (Operational) Files (Operational) Embeddings (Operational) Moderations (Operational) Compliance API (Operational) Responses (Operational) Image Generation (Operational) Agent (Operational) Login (Operational) Deep Research (Operational) Codex on Web (Operational) Pl…",
       "published_at": "2026-10-21T03:28:00Z",
       "text": ""
-    },
-    "https://status.openai.com//incidents/01M5G9QQ9V4CYDWFRYF9BWZ5GG": {
-      "title": "Authentication errors for some users",
-      "url": "https://status.openai.com//incidents/01M5G9QQ9V4CYDWFRYF9BWZ5GG",
-      "hash": "d1f036b2724dcb80",
-      "summary": "Status: Resolved On October 20, from 9:35 to 10:35 a.m. PDT, some users near Illinois experienced authentication errors with the API, ChatGPT, and Codex. We rolled back a configuration change, and service was restored. Affected components Login (Operational)",
-      "published_at": "2026-10-20T17:35:00Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -511,7 +511,8 @@
     "https://status.openai.com//incidents/01M9771AXPCZWVY3RR7NRE11N6",
     "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F",
     "https://status.openai.com//incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
-    "https://status.openai.com//incidents/01M9HNXJMJS7GX6CTBV93TCCWH"
+    "https://status.openai.com//incidents/01M9HNXJMJS7GX6CTBV93TCCWH",
+    "https://status.openai.com//incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A"
   ],
   "scope": "https://status.openai.com/feed.rss|50|None"
 }

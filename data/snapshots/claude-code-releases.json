@@ -1,9 +1,17 @@
 {
   "source_id": "claude-code-releases",
-  "taken_at": "2026-12-11T12:04:17.859484Z",
-  "etag": "W/\"45b10a2d0ce7ba603f9d02f7fc0af53088f5380de0558840a295267ed04a3e53\"",
+  "taken_at": "2026-12-12T12:20:37.525226Z",
+  "etag": "W/\"307da0fa332176f82dbd8764580d3b4f900a3d2f2063a181b193299b0be43bec\"",
   "last_modified": null,
   "items": {
+    "478525102": {
+      "title": "v2.1.346",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "hash": "b7a4eeada6d4dd45",
+      "summary": "## What's changed\n- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next\n- Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default\n- Added `error.type`, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards…",
+      "published_at": "2026-12-11T19:54:56Z",
+      "text": ""
+    },
     "477129310": {
       "title": "v2.1.345",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
@@ -235,14 +243,6 @@
       "summary": "## What's changed\n- Fixed sandboxed Bash commands on macOS and Linux running the shell's startup files outside the sandbox before each command\n- Fixed macOS sandbox `denyWrite` glob patterns not applying at a path's real location when the pattern's folder is reached through a symlink\n- Fixed sandboxed commands and auto-accepted edits being able to modify the MCP config file passed with `--mcp-config`\n- Fixed a disabled MCP server being reconnected by a later permission prompt in print and SDK sessions\n- Fixed the Bash permission check trusting a variable set by a command whose redirect can fa…",
       "published_at": "2026-10-22T22:18:57Z",
       "text": ""
-    },
-    "420299398": {
-      "title": "v2.1.308",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.308",
-      "hash": "4be7b707a2d57f83",
-      "summary": "## What's changed\n- Bug fixes and reliability improvements",
-      "published_at": "2026-10-22T04:34:55Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -314,7 +314,8 @@
     "472796646",
     "474271659",
     "475604530",
-    "477129310"
+    "477129310",
+    "478525102"
   ],
   "scope": "https://github.com/anthropics/claude-code|50|None"
 }

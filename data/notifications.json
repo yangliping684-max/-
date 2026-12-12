@@ -1,6 +1,62 @@
 {
   "notifications": [
     {
+      "id": "alert-b39a8ef970218081",
+      "kind": "alert",
+      "created_at": "2026-12-12T12:21:34.014074Z",
+      "title": "2 条情报达到提醒条件",
+      "body": "- [重要·84] Introducing GPT‐6.3 Astra（OpenAI News）\n- [重要·71] How Mozilla used GPT-6 Cyber to find 146 Firefox bugs（OpenAI News）",
+      "event_ids": [
+        "6d409260adcafb86",
+        "7cbe98d1db9cfe1b"
+      ],
+      "level": "high"
+    },
+    {
+      "id": "digest-2026-12-12",
+      "kind": "digest",
+      "created_at": "2026-12-12T12:21:34.014074Z",
+      "title": "每日摘要 2026-12-12：34 条变化",
+      "body": "# 知更日报 2026-12-12\n\n共发现 **34** 条变化（按规则评分排序，评分仅用于辅助筛选）：\n\n- **[重要 84]** [Introducing GPT‐6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 新增 · 关键词：GPT、model\n- **[重要 71]** [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) — OpenAI News · 新增 · 关键词：GPT\n- **[关注 68]** [Customs Associate](https://job-boards.greenhouse.io/flexport/jobs/8477952) — Flexport 全球职位 · 新增 · 关键词：物流与供应链\n- **[关注 68]** [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) — Claude Code Releases · 新增\n- **[关注 68]** [v3.67.0](https://github.com/openai/openai-python/releases/tag/v3.67.0) — OpenAI Python SDK Releases · 新增 · 关键词：responses\n- **[关注 68]** [Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm) — Federal Reserve Press Releases · 新增\n- **[关注 68]** [Accounts Receivable Lead, EMEA](https://job-boards.greenhouse.io/anthropic/jobs/5474624008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Applied AI Architect,Cybersecurity](https://job-boards.greenhouse.io/anthropic/jobs/5507949008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Applied AI Architect,Cybersecurity](https://job-boards.greenhouse.io/anthropic/jobs/5507943008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Applied AI Architect, Cybersecurity](https://job-boards.greenhouse.io/anthropic/jobs/5507935008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Channel Partner Manager, Public Sector](https://job-boards.greenhouse.io/anthropic/jobs/5504163008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Data Center Electrical Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5508491008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Data Center Mechanical Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5508496008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Discovery Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5507727008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [EHS Lead: LifeScience R&D Labs](https://job-boards.greenhouse.io/anthropic/jobs/5508906008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Enterprise Account Executive, Cybersecurity](https://job-boards.greenhouse.io/anthropic/jobs/5508615008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [International Policy Lead, Technical Government Partnerships](https://job-boards.greenhouse.io/anthropic/jobs/5507996008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Manager, Applied AI Engineer Specialists](https://job-boards.greenhouse.io/anthropic/jobs/5390774008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Policy Design Lead, Health](https://job-boards.greenhouse.io/anthropic/jobs/5506847008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Product Manager, Compute](https://job-boards.greenhouse.io/anthropic/jobs/5504455008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Program Manager, Corporate Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5508322008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Recruiting Coordinator [contract]](https://job-boards.greenhouse.io/anthropic/jobs/5486491008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Safeguards Enforcement Analyst, Geo Operations](https://job-boards.greenhouse.io/anthropic/jobs/5506867008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Vendor Operations Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5505998008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 60]** [v3.68.0](https://github.com/openai/openai-python/releases/tag/v3.68.0) — OpenAI Python SDK Releases · 新增\n- **[关注 55]** [0.177.3 (rust-v0.177.3)](https://github.com/openai/codex/releases/tag/rust-v0.177.3) — OpenAI Codex CLI Releases · 新增\n- **[关注 55]** [Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work](https://status.openai.com//incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A) — OpenAI 服务状态 · 新增\n- **[关注 48]** [Enterprise Account Executive, Cybersecurity](https://job-boards.greenhouse.io/anthropic/jobs/5508581008) — Anthropic 公开职位（Greenhouse） · 移除\n- **[一般 28]** [Applied AI Architect, International Policy](https://job-boards.greenhouse.io/anthropic/jobs/5473195008) — Anthropic 公开职位（Greenhouse） · 移除\n- **[一般 28]** [Applied AI Engineer, Startups (Life Sciences)](https://job-boards.greenhouse.io/anthropic/jobs/5454650008) — Anthropic 公开职位（Greenhouse） · 移除\n- …以及另外 4 条，请在情报中心查看。\n",
+      "event_ids": [
+        "223872c5c0c6a885",
+        "29f94560674066b6",
+        "32e79d9730ca176e",
+        "dc6c2aeee6411086",
+        "cf55c7dcc113527f",
+        "4de4ac12e7e17f0c",
+        "c3141b9fad020231",
+        "ca355c44479388c2",
+        "c8561699a77e2087",
+        "ec6865b03dd9c7fb",
+        "75a447d70349b536",
+        "def2013322ef4ca7",
+        "a7851c683a7b9c2c",
+        "d32fbaf00cc014c8",
+        "565659219d63078d",
+        "b3bfbe0ea675c238",
+        "41e732897591abd5",
+        "5340e9e493c65dd6",
+        "1c601a863d99d39b",
+        "1fdab65c59d68564",
+        "97a17bb6f596a06b",
+        "fff9f28ee218c4a4",
+        "e005eb236168cc59",
+        "c9c80c14a62037e8",
+        "13fc7022047a2cff",
+        "208f0eda1b07180a",
+        "ba824c8bd08c754c",
+        "ebe33c5533730ab6",
+        "f8122d0a39ddccb1",
+        "317c162fb70e128a",
+        "6d409260adcafb86",
+        "7cbe98d1db9cfe1b",
+        "a6bc42f9cfc62556",
+        "bc552d23409fffd0"
+      ],
+      "level": "high"
+    },
+    {
       "id": "alert-9c57d49a1c8f15be",
       "kind": "alert",
       "created_at": "2026-12-11T12:05:13.918701Z",

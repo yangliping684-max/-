@@ -1,7 +1,7 @@
 {
   "source_id": "agoda-jobs",
-  "taken_at": "2026-12-11T12:04:16.894534Z",
-  "etag": "W/\"244c426032735623890d9705695c3c3d\"",
+  "taken_at": "2026-12-12T12:20:35.528930Z",
+  "etag": "W/\"1148e3986746c915bca0ab3cb7402927\"",
   "last_modified": null,
   "items": {
     "8129477": {
@@ -540,6 +540,14 @@
       "published_at": "2026-10-01T11:29:38Z",
       "text": ""
     },
+    "8477074": {
+      "title": "Commercial Counsel, Booking Partner Division",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8477074",
+      "hash": "c8c749117c0f9ca6",
+      "summary": "",
+      "published_at": "2026-12-11T18:47:34Z",
+      "text": ""
+    },
     "8206854": {
       "title": "Commercial Finance Analyst (Relocation NOT provided)",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/8206854",
@@ -740,14 +748,6 @@
       "published_at": "2026-10-13T03:10:17Z",
       "text": ""
     },
-    "8475875": {
-      "title": "Escalations Team Manager",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8475875",
-      "hash": "2ec3e2f485de1b05",
-      "summary": "",
-      "published_at": "2026-12-11T06:56:12Z",
-      "text": ""
-    },
     "8475884": {
       "title": "Escalations Team Manager",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/8475884",
@@ -756,12 +756,12 @@
       "published_at": "2026-12-11T06:56:22Z",
       "text": ""
     },
-    "8041111": {
-      "title": "Finance Operations Excellence Manager (Bangkok Based, Relocation Provided)",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8041111",
-      "hash": "510a605d75791d54",
+    "8475875": {
+      "title": "Escalations Team Manager",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8475875",
+      "hash": "2ec3e2f485de1b05",
       "summary": "",
-      "published_at": "2026-07-03T06:46:03Z",
+      "published_at": "2026-12-11T06:56:12Z",
       "text": ""
     },
     "8041113": {
@@ -770,6 +770,14 @@
       "hash": "510a605d75791d54",
       "summary": "",
       "published_at": "2026-07-03T06:46:04Z",
+      "text": ""
+    },
+    "8041111": {
+      "title": "Finance Operations Excellence Manager (Bangkok Based, Relocation Provided)",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8041111",
+      "hash": "510a605d75791d54",
+      "summary": "",
+      "published_at": "2026-07-03T06:46:03Z",
       "text": ""
     },
     "8418817": {
@@ -965,9 +973,9 @@
       "text": ""
     },
     "8286712": {
-      "title": "Manager, B2B Communications",
+      "title": "Manager, B2B Communications (Booking Partner Division)",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/8286712",
-      "hash": "7397fb1c1e7e2bc2",
+      "hash": "d98c3f74762b375b",
       "summary": "",
       "published_at": "2026-11-02T21:07:53Z",
       "text": ""
@@ -1701,9 +1709,9 @@
       "text": ""
     },
     "8358225": {
-      "title": "Senior Product Manager, Product Systems",
+      "title": "Senior Product Manager, Product Systems (Booking Partner Division)",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/8358225",
-      "hash": "941daffeb3280829",
+      "hash": "303d6ff9395b4894",
       "summary": "",
       "published_at": "2026-11-06T07:10:54Z",
       "text": ""
@@ -2004,20 +2012,20 @@
       "published_at": "2025-11-18T09:54:11Z",
       "text": ""
     },
-    "8345388": {
-      "title": "Strategic Account Manager",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8345388",
-      "hash": "2de252f0a4d83ca3",
-      "summary": "",
-      "published_at": "2026-11-09T10:14:00Z",
-      "text": ""
-    },
     "7981356": {
       "title": "Strategic Account Manager",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/7981356",
       "hash": "2de252f0a4d83ca3",
       "summary": "",
       "published_at": "2026-06-05T05:33:48Z",
+      "text": ""
+    },
+    "8345388": {
+      "title": "Strategic Account Manager",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8345388",
+      "hash": "2de252f0a4d83ca3",
+      "summary": "",
+      "published_at": "2026-11-09T10:14:00Z",
       "text": ""
     },
     "8335946": {
@@ -3099,7 +3107,8 @@
     "8472758",
     "8472769",
     "8472595",
-    "8472770"
+    "8472770",
+    "8477074"
   ],
   "scope": "https://boards-api.greenhouse.io/v1/boards/agoda/jobs|2000|None"
 }

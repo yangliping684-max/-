@@ -1,9 +1,25 @@
 {
   "source_id": "openai-python-releases",
-  "taken_at": "2026-12-11T12:04:18.622341Z",
-  "etag": "W/\"1486939797e7b10a9fbf4c4a06a0e73bd31b62ff5c01ad47089a54f0484f5627\"",
+  "taken_at": "2026-12-12T12:20:38.215550Z",
+  "etag": "W/\"f1aacdb40b76a1f3bf12f140013f211dfae30cfbfe16b500b0a0634367fb7a6e\"",
   "last_modified": null,
   "items": {
+    "479156960": {
+      "title": "v3.68.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
+      "hash": "a0b0aa79f22c5f7c",
+      "summary": "## [3.68.0](https://github.com/openai/openai-python/compare/v3.67.0...v3.68.0) (2026-12-12)\n### Features\n* **api:** support agent session expiration ([#4401](https://github.com/openai/openai-python/issues/4401)) ([2be3787](https://github.com/openai/openai-python/commit/2be378765ab856018b10d3171f10012f5c9fd853))",
+      "published_at": "2026-12-12T04:27:21Z",
+      "text": ""
+    },
+    "478757831": {
+      "title": "v3.67.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
+      "hash": "73649a91991186db",
+      "summary": "## [3.67.0](https://github.com/openai/openai-python/compare/v3.66.0...v3.67.0) (2026-12-11)\n### Features\n* **api:** add GPT-6.3 Astra to Responses and Chat Completions ([ecdc740](https://github.com/openai/openai-python/commit/ecdc740dbc468a3e85192e12d1655c3fa1aa3789))\n* **api:** add hosted and client-side video reads ([ecdc740](https://github.com/openai/openai-python/commit/ecdc740dbc468a3e85192e12d1655c3fa1aa3789))\n* **api:** add organization and project text watermarking settings ([#4398](https://github.com/openai/openai-python/issues/4398)) ([9a64cf7](https://github.com/openai/openai-pytho…",
+      "published_at": "2026-12-11T19:46:27Z",
+      "text": ""
+    },
     "472826931": {
       "title": "v3.66.0",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
@@ -227,22 +243,6 @@
       "summary": "## [3.42.1](https://github.com/openai/openai-python/compare/v3.42.0...v3.42.1) (2026-11-01)\n### Bug Fixes\n* **api:** preserve Responses WebSocket connection behavior ([#4221](https://github.com/openai/openai-python/issues/4221)) ([38075d8](https://github.com/openai/openai-python/commit/38075d8c6d90ba03557e991eb75991e65cfee88b))\n* **realtime:** validate beta WebSocket authentication profiles ([#4218](https://github.com/openai/openai-python/issues/4218)) ([3622a97](https://github.com/openai/openai-python/commit/3622a973d5db2adb26e6ef5c7dd8626b6af075ed))\n### Refactors\n* **websocket:** add SDK-ow…",
       "published_at": "2026-11-01T20:56:19Z",
       "text": ""
-    },
-    "429614273": {
-      "title": "v3.42.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.42.0",
-      "hash": "84f76320f877a3d1",
-      "summary": "## [3.42.0](https://github.com/openai/openai-python/compare/v3.41.0...v3.42.0) (2026-10-31)\n### Features\n* **api:** add agent context compaction settings ([#4209](https://github.com/openai/openai-python/issues/4209)) ([f552fcf](https://github.com/openai/openai-python/commit/f552fcffcf774520e946121704b5fbbf7ba986e8))\n* **api:** add agent session review and tool settings ([#4217](https://github.com/openai/openai-python/issues/4217)) ([a63c4cd](https://github.com/openai/openai-python/commit/a63c4cdb1c758af3a2ca8edace3b5291f8b0318a))\n* **api:** add experimental agent time awareness ([#4211](https…",
-      "published_at": "2026-10-31T00:26:41Z",
-      "text": ""
-    },
-    "427257427": {
-      "title": "v3.41.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.41.0",
-      "hash": "04aad8eb1774c54a",
-      "summary": "## [3.41.0](https://github.com/openai/openai-python/compare/v3.40.0...v3.41.0) (2026-10-28)\n### Features\n* **api:** accept typed references in Realtime response inputs ([#4189](https://github.com/openai/openai-python/issues/4189)) ([8ecb487](https://github.com/openai/openai-python/commit/8ecb487ceb746f3af492c2d94083eb4e5d82a14f))\n* **api:** add response tool usage models ([#4201](https://github.com/openai/openai-python/issues/4201)) ([55fc500](https://github.com/openai/openai-python/commit/55fc5008533deef3ad99ab6ffe48021e95aa22c2))\n* **api:** filter agent sessions by metadata ([#4200](https:/…",
-      "published_at": "2026-10-28T22:26:54Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -319,7 +319,9 @@
     "467304117",
     "470013891",
     "469970286",
-    "472826931"
+    "472826931",
+    "479156960",
+    "478757831"
   ],
   "scope": "https://github.com/openai/openai-python|50|None"
 }

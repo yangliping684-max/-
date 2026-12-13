@@ -1,6 +1,20 @@
 {
   "notifications": [
     {
+      "id": "digest-2026-12-13",
+      "kind": "digest",
+      "created_at": "2026-12-13T10:01:07.635790Z",
+      "title": "每日摘要 2026-12-13：4 条变化",
+      "body": "# 知更日报 2026-12-13\n\n共发现 **4** 条变化（按规则评分排序，评分仅用于辅助筛选）：\n\n- **[关注 55]** [0.177.4 (rust-v0.177.4)](https://github.com/openai/codex/releases/tag/rust-v0.177.4) — OpenAI Codex CLI Releases · 新增\n- **[关注 55]** [0.178.0-alpha.5 (rust-v0.178.0-alpha.5)](https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5) — OpenAI Codex CLI Releases · 新增\n- **[关注 55]** [0.178.0-alpha.4 (rust-v0.178.0-alpha.4)](https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4) — OpenAI Codex CLI Releases · 新增\n- **[关注 46]** [Manager, Account Executive](https://job-boards.greenhouse.io/anthropic/jobs/5474013008) — Anthropic 公开职位（Greenhouse） · 修改\n",
+      "event_ids": [
+        "cf3c8901054c4f7d",
+        "a5537cf9000c32e7",
+        "6d8016de8cfba6b4",
+        "7b3443206061d68b"
+      ],
+      "level": "medium"
+    },
+    {
       "id": "alert-b39a8ef970218081",
       "kind": "alert",
       "created_at": "2026-12-12T12:21:34.014074Z",

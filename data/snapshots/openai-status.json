@@ -1,9 +1,17 @@
 {
   "source_id": "openai-status",
-  "taken_at": "2026-12-12T12:21:26.507529Z",
+  "taken_at": "2026-12-14T10:49:20.510768Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R": {
+      "title": "Elevated error rates in ChatGPT, Codex",
+      "url": "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R",
+      "hash": "5cd4afba3f2a4913",
+      "summary": "Status: Monitoring We’ve applied a mitigation and are monitoring the affected services to confirm recovery. Affected components Codex on Web (Degraded performance) CLI (Degraded performance) VS Code extension (Degraded performance) Codex API (Degraded performance) ChatGPT Work (Degraded performance) Dots (Degraded performance)",
+      "published_at": "2026-12-13T21:56:13Z",
+      "text": ""
+    },
     "https://status.openai.com//incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A": {
       "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
       "url": "https://status.openai.com//incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
@@ -395,14 +403,6 @@
       "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Chat Completions (Operational) Responses (Operational)",
       "published_at": "2026-10-21T16:44:09Z",
       "text": ""
-    },
-    "https://status.openai.com//incidents/01M5E4G39TD1BW1QWHZG6RFA5H": {
-      "title": "Degraded performance in ChatGPT, Codex, and APIs",
-      "url": "https://status.openai.com//incidents/01M5E4G39TD1BW1QWHZG6RFA5H",
-      "hash": "9d5f60713485ed7c",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conversations (Operational) Images (Operational) Batch (Operational) Chat Completions (Operational) Audio (Operational) Fine-tuning (Operational) Realtime (Operational) Files (Operational) Embeddings (Operational) Moderations (Operational) Compliance API (Operational) Responses (Operational) Image Generation (Operational) Agent (Operational) Login (Operational) Deep Research (Operational) Codex on Web (Operational) Pl…",
-      "published_at": "2026-10-21T03:28:00Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -512,7 +512,8 @@
     "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F",
     "https://status.openai.com//incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
     "https://status.openai.com//incidents/01M9HNXJMJS7GX6CTBV93TCCWH",
-    "https://status.openai.com//incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A"
+    "https://status.openai.com//incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+    "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R"
   ],
   "scope": "https://status.openai.com/feed.rss|50|None"
 }

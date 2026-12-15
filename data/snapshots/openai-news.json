@@ -1,9 +1,73 @@
 {
   "source_id": "openai-news",
-  "taken_at": "2026-12-12T12:21:13.593668Z",
+  "taken_at": "2026-12-15T16:51:46.545816Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://openai.com/index/enterprise-ai-in-2027": {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "hash": "33e6345238cb0945",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "published_at": "2026-12-15T06:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/norad-tracks-santa-2026": {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "hash": "21dc68e5082a8768",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "published_at": "2026-12-14T20:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/meet-skydive": {
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "hash": "37614e593ba38e17",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "published_at": "2026-12-14T18:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/preserving-human-understanding": {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "hash": "fd740b901011bb97",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "published_at": "2026-12-14T12:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/is-insurance-the-answer": {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "hash": "a8d603cc1a25bec6",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "published_at": "2026-12-14T18:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/mixi-codex": {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "hash": "9d6193a78511f70f",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "hash": "14e67125d514f824",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "hash": "6d7e48c8bbed962a",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "text": ""
+    },
     "https://openai.com/index/introducing-gpt-6-3-astra": {
       "title": "Introducing GPT‐6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -188,19 +252,19 @@
       "published_at": "2026-12-02T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "hash": "d2479118ffa4c5a8",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "published_at": "2026-12-02T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/customer-stories/momentic": {
       "title": "Momentic builds software tests that adapt as products change",
       "url": "https://openai.com/business/customer-stories/momentic",
       "hash": "a18b44c2e5091257",
       "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "published_at": "2026-12-02T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "hash": "d2479118ffa4c5a8",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "published_at": "2026-12-02T00:00:00Z",
       "text": ""
     },
@@ -340,6 +404,14 @@
       "published_at": "2026-11-19T08:00:00Z",
       "text": ""
     },
+    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
+      "title": "Get started with Daybreak Blue",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "hash": "dba8a93b486b93d1",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "published_at": "2026-11-19T00:00:00Z",
+      "text": ""
+    },
     "https://openai.com/business/learn/codex-security-plugin-demo": {
       "title": "Explore the Codex Security Plugin",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
@@ -353,14 +425,6 @@
       "url": "https://openai.com/business/learn/deploying-daybreak-red",
       "hash": "5fc578cd552354e2",
       "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "published_at": "2026-11-19T00:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
-      "title": "Get started with Daybreak Blue",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "hash": "dba8a93b486b93d1",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -380,19 +444,19 @@
       "published_at": "2026-11-18T10:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/research-acceleration-jagged-frontier": {
-      "title": "Research acceleration: The jagged frontier",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "hash": "9b44d35114fd82ff",
-      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-      "published_at": "2026-11-18T08:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/customer-stories/sumitomo-life": {
       "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
       "url": "https://openai.com/business/customer-stories/sumitomo-life",
       "hash": "65671232c2ca4690",
       "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
+      "published_at": "2026-11-18T08:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/research-acceleration-jagged-frontier": {
+      "title": "Research acceleration: The jagged frontier",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+      "hash": "9b44d35114fd82ff",
+      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
       "published_at": "2026-11-18T08:00:00Z",
       "text": ""
     },
@@ -516,19 +580,19 @@
       "published_at": "2026-11-16T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "hash": "a04ed517ae530484",
-      "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-      "published_at": "2026-11-16T06:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/advancing-computer-use-for-healthcare-teams": {
       "title": "Advancing computer-use agents for healthcare teams",
       "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
       "hash": "9ef84f7bc10afa4e",
       "summary": "",
+      "published_at": "2026-11-16T06:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
+      "title": "More ways to move care forward with ChatGPT for Healthcare",
+      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+      "hash": "a04ed517ae530484",
+      "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
       "published_at": "2026-11-16T06:00:00Z",
       "text": ""
     },
@@ -738,70 +802,6 @@
       "hash": "a1c78576d914e3ca",
       "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
       "published_at": "2026-11-06T08:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": {
-      "title": "Measuring how AI agents handle everyday wet-lab science",
-      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "hash": "978ba653c0d43a50",
-      "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-      "published_at": "2026-11-06T00:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/australian-universities-ai-native-graduates": {
-      "title": "Australian universities are creating AI-native graduates",
-      "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-      "hash": "649871a4f57324f1",
-      "summary": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.",
-      "published_at": "2026-11-05T17:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/cultfit-builds-with-codex": {
-      "title": "Cult.fit builds operational muscle with Codex",
-      "url": "https://openai.com/index/cultfit-builds-with-codex",
-      "hash": "214a8c4ee8f07a10",
-      "summary": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done.",
-      "published_at": "2026-11-05T20:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/introducing-gpt-6-cyber": {
-      "title": "GPT‐6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-      "url": "https://openai.com/index/introducing-gpt-6-cyber",
-      "hash": "8976bd6a70b0d228",
-      "summary": "Introducing GPT‐6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.",
-      "published_at": "2026-11-05T09:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/merge-builds-with-openai": {
-      "title": "Merge builds product and business tools with OpenAI technology",
-      "url": "https://openai.com/index/merge-builds-with-openai",
-      "hash": "f625979bec3922eb",
-      "summary": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates.",
-      "published_at": "2026-11-05T08:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure": {
-      "title": "Setting a new standard for responsible AI infrastructure",
-      "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-      "hash": "b3e78c4556313144",
-      "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development.",
-      "published_at": "2026-11-05T02:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/ads/customers/flipsnack": {
-      "title": "Flipsnack grows product signups with conversion optimization",
-      "url": "https://openai.com/ads/customers/flipsnack",
-      "hash": "f69098a511883706",
-      "summary": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup.",
-      "published_at": "2026-11-05T00:45:15Z",
-      "text": ""
-    },
-    "https://openai.com/index/franklin-templeton": {
-      "title": "Franklin Templeton uses OpenAI to support investment research",
-      "url": "https://openai.com/index/franklin-templeton",
-      "hash": "80ca9db6c57a4604",
-      "summary": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks.",
-      "published_at": "2026-11-05T00:00:00Z",
       "text": ""
     }
   },
@@ -1076,7 +1076,15 @@
     "https://openai.com/policies/au-privacy-information",
     "https://openai.com/index/reconstructing-molecular-structures-with-ai",
     "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "https://openai.com/index/enterprise-ai-in-2027",
+    "https://openai.com/index/norad-tracks-santa-2026",
+    "https://openai.com/index/meet-skydive",
+    "https://openai.com/index/preserving-human-understanding",
+    "https://openai.com/index/is-insurance-the-answer",
+    "https://openai.com/business/customer-stories/mixi-codex",
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
   ],
   "scope": "https://openai.com/news/rss.xml|100|None"
 }

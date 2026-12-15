@@ -1,9 +1,17 @@
 {
   "source_id": "claude-code-releases",
-  "taken_at": "2026-12-14T10:48:32.330963Z",
-  "etag": "W/\"0b6dceb05126e32169f1afdeb224dbff3ed92aa0a03f46cd34e95cf029d57e96\"",
+  "taken_at": "2026-12-15T16:51:10.347911Z",
+  "etag": "W/\"ea500f5978068fc10f20fbb7398f6aecd6e8c544d0af8c53610b669060964b12\"",
   "last_modified": null,
   "items": {
+    "481973826": {
+      "title": "v2.1.347",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "hash": "4916afd73b8fccf3",
+      "summary": "## What's changed\n- Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps\n- Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to allow it once\n- Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)\n- Added a check on macOS, Linux and WSL that refuses to `rm` your home folder, the whole di…",
+      "published_at": "2026-12-14T19:55:28Z",
+      "text": ""
+    },
     "478525102": {
       "title": "v2.1.346",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
@@ -235,14 +243,6 @@
       "summary": "## What's changed\n- Added the Monitor tool and plugin monitors on Bedrock, Vertex, and Foundry, and when telemetry or nonessential traffic is disabled; long foreground sleeps are now blocked there too\n- Fixed requests failing behind some gateways and compatible servers that reject the `effort-2025-11-24` beta value or mid-conversation system messages; Claude Code now retries without them\n- Fixed background cleanup deleting some recent files, such as pasted images, when `cleanupPeriodDays` is set to a very large value\n- Fixed compaction after a \"Prompt is too long\" error keeping too much of a…",
       "published_at": "2026-10-23T23:39:00Z",
       "text": ""
-    },
-    "421170674": {
-      "title": "v2.1.309",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.309",
-      "hash": "6c86e6e23c383f9c",
-      "summary": "## What's changed\n- Fixed sandboxed Bash commands on macOS and Linux running the shell's startup files outside the sandbox before each command\n- Fixed macOS sandbox `denyWrite` glob patterns not applying at a path's real location when the pattern's folder is reached through a symlink\n- Fixed sandboxed commands and auto-accepted edits being able to modify the MCP config file passed with `--mcp-config`\n- Fixed a disabled MCP server being reconnected by a later permission prompt in print and SDK sessions\n- Fixed the Bash permission check trusting a variable set by a command whose redirect can fa…",
-      "published_at": "2026-10-22T22:18:57Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -315,7 +315,8 @@
     "474271659",
     "475604530",
     "477129310",
-    "478525102"
+    "478525102",
+    "481973826"
   ],
   "scope": "https://github.com/anthropics/claude-code|50|None"
 }

@@ -1,47 +1,47 @@
 {
   "source_id": "openai-codex-releases",
-  "taken_at": "2026-12-14T10:49:17.271006Z",
-  "etag": "W/\"5a465e26fee3c01b69d7328ddf37fae51292ca2f013da23327e4422a2cc779d5\"",
+  "taken_at": "2026-12-15T16:51:55.701929Z",
+  "etag": "W/\"9bdf01be0a122aea766508e46c4d1229b15c59199332defd2ba9686bd5b9e8cd\"",
   "last_modified": null,
   "items": {
-    "479869332": {
-      "title": "0.177.4 (rust-v0.177.4)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
-      "hash": "bffce2ae4d5d3c9c",
-      "summary": "## Changelog\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4",
-      "published_at": "2026-12-12T21:59:07Z",
+    "483553509": {
+      "title": "0.179.0-alpha.4 (rust-v0.179.0-alpha.4)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
+      "hash": "5cfaf039f6482b3b",
+      "summary": "Release 0.179.0-alpha.4",
+      "published_at": "2026-12-15T16:40:51Z",
       "text": ""
     },
-    "479794656": {
-      "title": "0.178.0-alpha.5 (rust-v0.178.0-alpha.5)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
-      "hash": "357a3f449b4f99de",
-      "summary": "Release 0.178.0-alpha.5",
-      "published_at": "2026-12-12T20:04:12Z",
+    "482662331": {
+      "title": "0.179.0-alpha.3 (rust-v0.179.0-alpha.3)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
+      "hash": "8ed8d50738e20b79",
+      "summary": "Release 0.179.0-alpha.3",
+      "published_at": "2026-12-15T04:06:58Z",
       "text": ""
     },
-    "479681210": {
-      "title": "0.178.0-alpha.4 (rust-v0.178.0-alpha.4)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
-      "hash": "bb6ae64cc6f7edcb",
-      "summary": "Release 0.178.0-alpha.4",
-      "published_at": "2026-12-12T17:32:19Z",
+    "482366845": {
+      "title": "0.179.0-alpha.2 (rust-v0.179.0-alpha.2)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
+      "hash": "8b6e7d92ac95802e",
+      "summary": "Release 0.179.0-alpha.2",
+      "published_at": "2026-12-14T22:08:07Z",
       "text": ""
     },
-    "478976751": {
-      "title": "0.177.3 (rust-v0.177.3)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
-      "hash": "874f4f92aa9fc674",
-      "summary": "## New Features\n- GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)\n## Bug Fixes\n- Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276)\n## Changelog\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.1...rust-v0.177.3",
-      "published_at": "2026-12-11T23:26:08Z",
+    "482224369": {
+      "title": "0.178.0-alpha.7 (rust-v0.178.0-alpha.7)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
+      "hash": "3ae5e464c28328d4",
+      "summary": "Release 0.178.0-alpha.7",
+      "published_at": "2026-12-14T20:04:22Z",
       "text": ""
     },
-    "477730322": {
-      "title": "0.177.1 (rust-v0.177.1)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
-      "hash": "aed1b37793aaa272",
-      "summary": "## Changelog\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1",
-      "published_at": "2026-12-11T05:52:49Z",
+    "482042625": {
+      "title": "0.178.0-alpha.6 (rust-v0.178.0-alpha.6)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
+      "hash": "1c53d2035b8cfde3",
+      "summary": "Release 0.178.0-alpha.6",
+      "published_at": "2026-12-14T17:36:06Z",
       "text": ""
     }
   },
@@ -209,7 +209,12 @@
     "478976751",
     "479869332",
     "479794656",
-    "479681210"
+    "479681210",
+    "483553509",
+    "482662331",
+    "482366845",
+    "482224369",
+    "482042625"
   ],
   "scope": "https://github.com/openai/codex|5|None"
 }

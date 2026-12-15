@@ -1,9 +1,41 @@
 {
   "source_id": "expeditors-china-jobs",
-  "taken_at": "2026-12-08T08:15:37.601056Z",
+  "taken_at": "2026-12-15T16:50:58.491691Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "744000167098419": {
+      "title": "Air Export Agent",
+      "url": "https://jobs.smartrecruiters.com/Expeditors/744000167098419",
+      "hash": "27d3a6a0dacc28ea",
+      "summary": "",
+      "published_at": "2026-12-15T07:45:57.537000Z",
+      "text": ""
+    },
+    "744000167098162": {
+      "title": "Air Export Agent",
+      "url": "https://jobs.smartrecruiters.com/Expeditors/744000167098162",
+      "hash": "27d3a6a0dacc28ea",
+      "summary": "",
+      "published_at": "2026-12-15T07:44:14.704000Z",
+      "text": ""
+    },
+    "744000167096069": {
+      "title": "Ocean Export Agent",
+      "url": "https://jobs.smartrecruiters.com/Expeditors/744000167096069",
+      "hash": "97e9d13f5b7dfa55",
+      "summary": "",
+      "published_at": "2026-12-15T07:23:46.285000Z",
+      "text": ""
+    },
+    "744000167080389": {
+      "title": "Account Manager",
+      "url": "https://jobs.smartrecruiters.com/Expeditors/744000167080389",
+      "hash": "a759e609e35a7bc9",
+      "summary": "",
+      "published_at": "2026-12-15T02:55:19.587000Z",
+      "text": ""
+    },
     "744000165708906": {
       "title": "Regional Account Manager - Asia Pacific",
       "url": "https://jobs.smartrecruiters.com/Expeditors/744000165708906",
@@ -74,7 +106,11 @@
     "744000163139859",
     "744000163138619",
     "744000163966014",
-    "744000165708906"
+    "744000165708906",
+    "744000167098419",
+    "744000167098162",
+    "744000167096069",
+    "744000167080389"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/Expeditors/postings?limit=100&country=cn|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

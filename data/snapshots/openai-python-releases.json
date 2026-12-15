@@ -1,9 +1,25 @@
 {
   "source_id": "openai-python-releases",
-  "taken_at": "2026-12-14T10:48:33.274284Z",
-  "etag": "W/\"a91e383a9e8b87ddc9776623747af69c735ad79d392c01ac693c5b0f5c301173\"",
+  "taken_at": "2026-12-15T16:51:11.051588Z",
+  "etag": "W/\"be6d58a5164cd5c881c6acf5c9e3629544820871dafdc97d3c2935df461900ed\"",
   "last_modified": null,
   "items": {
+    "482366719": {
+      "title": "v3.69.1",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
+      "hash": "4a4f23e351d33bb4",
+      "summary": "## [3.69.1](https://github.com/openai/openai-python/compare/v3.69.0...v3.69.1) (2026-12-14)\n### Bug Fixes\n* **api:** document two deprecated Responses model aliases ([#4413](https://github.com/openai/openai-python/issues/4413)) ([a9fe185](https://github.com/openai/openai-python/commit/a9fe185c33fc402bde188713d475505b64162730))\n### Chores\n* **api:** use native constants for additional fixed schema values ([#4411](https://github.com/openai/openai-python/issues/4411)) ([5997026](https://github.com/openai/openai-python/commit/5997026de61923612c064c884fb34f3a3dbb541d))",
+      "published_at": "2026-12-14T22:08:00Z",
+      "text": ""
+    },
+    "481867596": {
+      "title": "v3.69.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
+      "hash": "2134050a744a0fe4",
+      "summary": "## [3.69.0](https://github.com/openai/openai-python/compare/v3.68.0...v3.69.0) (2026-12-12)\n### Features\n* expose retry waits and call summaries in Python ([#4404](https://github.com/openai/openai-python/issues/4404)) ([249599d](https://github.com/openai/openai-python/commit/249599d8c6a48288735a5815cbabbd52c03f13de))",
+      "published_at": "2026-12-14T15:30:50Z",
+      "text": ""
+    },
     "479156960": {
       "title": "v3.68.0",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
@@ -227,22 +243,6 @@
       "summary": "## [3.44.0](https://github.com/openai/openai-python/compare/v3.43.0...v3.44.0) (2026-11-03)\n### Features\n* **api:** add workload identity providers and federation rules ([#4237](https://github.com/openai/openai-python/issues/4237)) ([12709d7](https://github.com/openai/openai-python/commit/12709d708ad03291d8a81371a55a4dadfbcce31d))",
       "published_at": "2026-11-03T20:20:42Z",
       "text": ""
-    },
-    "433049090": {
-      "title": "v3.43.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.43.0",
-      "hash": "82854cfcd2b1bc77",
-      "summary": "## [3.43.0](https://github.com/openai/openai-python/compare/v3.42.1...v3.43.0) (2026-11-03)\n### Features\n* **api:** expand Live Responses delegation tools ([#4233](https://github.com/openai/openai-python/issues/4233)) ([f6e8480](https://github.com/openai/openai-python/commit/f6e8480f9a5b2a4d02b17a1da54a1e57964bc312))\n* **responses:** accumulate rich WebSocket progress ([#4224](https://github.com/openai/openai-python/issues/4224)) ([48cdad3](https://github.com/openai/openai-python/commit/48cdad3a61321cf9a27834b818c6d1fcfe651138))\n* **responses:** add WebSocket lane overflow isolation ([#4225](…",
-      "published_at": "2026-11-03T18:05:44Z",
-      "text": ""
-    },
-    "430852203": {
-      "title": "v3.42.1",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.42.1",
-      "hash": "7e160a792287f466",
-      "summary": "## [3.42.1](https://github.com/openai/openai-python/compare/v3.42.0...v3.42.1) (2026-11-01)\n### Bug Fixes\n* **api:** preserve Responses WebSocket connection behavior ([#4221](https://github.com/openai/openai-python/issues/4221)) ([38075d8](https://github.com/openai/openai-python/commit/38075d8c6d90ba03557e991eb75991e65cfee88b))\n* **realtime:** validate beta WebSocket authentication profiles ([#4218](https://github.com/openai/openai-python/issues/4218)) ([3622a97](https://github.com/openai/openai-python/commit/3622a973d5db2adb26e6ef5c7dd8626b6af075ed))\n### Refactors\n* **websocket:** add SDK-ow…",
-      "published_at": "2026-11-01T20:56:19Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -321,7 +321,9 @@
     "469970286",
     "472826931",
     "479156960",
-    "478757831"
+    "478757831",
+    "482366719",
+    "481867596"
   ],
   "scope": "https://github.com/openai/openai-python|50|None"
 }

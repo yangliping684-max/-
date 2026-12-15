@@ -1,9 +1,17 @@
 {
   "source_id": "xai-release-notes",
-  "taken_at": "2026-12-01T11:55:07.448064Z",
+  "taken_at": "2026-12-15T16:51:53.423482Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://docs.grok.com/developers/release-notes#ramp-limits": {
+      "title": "Ramp limits",
+      "url": "https://docs.grok.com/developers/release-notes#ramp-limits",
+      "hash": "46ee4f62c2e66c54",
+      "summary": "",
+      "published_at": null,
+      "text": ""
+    },
     "https://docs.grok.com/developers/release-notes#grok-build-01-end-of-life": {
       "title": "grok-build-0.1 end of life",
       "url": "https://docs.grok.com/developers/release-notes#grok-build-01-end-of-life",
@@ -395,14 +403,6 @@
       "summary": "",
       "published_at": null,
       "text": ""
-    },
-    "https://docs.grok.com/developers/release-notes#grok-3-models-launch-on-api": {
-      "title": "Grok 3 models launch on API",
-      "url": "https://docs.grok.com/developers/release-notes#grok-3-models-launch-on-api",
-      "hash": "69eaa66d3e839099",
-      "summary": "",
-      "published_at": null,
-      "text": ""
     }
   },
   "seen_keys": [
@@ -515,7 +515,8 @@
     "https://docs.grok.com/developers/release-notes#management-api-is-released",
     "https://docs.grok.com/developers/release-notes#cached-prompt-is-now-available",
     "https://docs.grok.com/developers/release-notes#live-search-is-available-on-api",
-    "https://docs.grok.com/developers/release-notes#grok-3-models-launch-on-api"
+    "https://docs.grok.com/developers/release-notes#grok-3-models-launch-on-api",
+    "https://docs.grok.com/developers/release-notes#ramp-limits"
   ],
   "scope": "https://docs.x.ai/developers/release-notes|50|None"
 }

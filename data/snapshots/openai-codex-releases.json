@@ -1,9 +1,33 @@
 {
   "source_id": "openai-codex-releases",
-  "taken_at": "2026-12-15T16:51:55.701929Z",
-  "etag": "W/\"9bdf01be0a122aea766508e46c4d1229b15c59199332defd2ba9686bd5b9e8cd\"",
+  "taken_at": "2026-12-16T10:13:49.570579Z",
+  "etag": "W/\"3827a6f0702b66d8e6771ca11b0bf4ba298caf468011fb04cd71ad29244af7c0\"",
   "last_modified": null,
   "items": {
+    "484283306": {
+      "title": "0.180.0-alpha.2 (rust-v0.180.0-alpha.2)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
+      "hash": "39139c6d7df0de9e",
+      "summary": "Release 0.180.0-alpha.2",
+      "published_at": "2026-12-16T04:53:59Z",
+      "text": ""
+    },
+    "484170757": {
+      "title": "0.179.0-alpha.5 (rust-v0.179.0-alpha.5)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5",
+      "hash": "45c2318c566abbca",
+      "summary": "Release 0.179.0-alpha.5",
+      "published_at": "2026-12-16T02:26:00Z",
+      "text": ""
+    },
+    "483942721": {
+      "title": "0.178.0 (rust-v0.178.0)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "hash": "9c8a00f41c2cfa27",
+      "summary": "## New Features\n- New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing your saved default. (#67276, #67370, #67380)\n- In supported chats, run `/goal` on its own, then send your task. Use `/persistent` to toggle Persistent mode and `Tab` to steer the current turn, even while it sleeps. (#67312, #67313, #67314, #67315)\n- Windows users can now open Cloud chats through the experimental `/agents` integration. In Cloud chats, type `$` to choose uploaded skills, built-in ChatGPT skills, or sk…",
+      "published_at": "2026-12-15T22:13:51Z",
+      "text": ""
+    },
     "483553509": {
       "title": "0.179.0-alpha.4 (rust-v0.179.0-alpha.4)",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
@@ -18,30 +42,6 @@
       "hash": "8ed8d50738e20b79",
       "summary": "Release 0.179.0-alpha.3",
       "published_at": "2026-12-15T04:06:58Z",
-      "text": ""
-    },
-    "482366845": {
-      "title": "0.179.0-alpha.2 (rust-v0.179.0-alpha.2)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
-      "hash": "8b6e7d92ac95802e",
-      "summary": "Release 0.179.0-alpha.2",
-      "published_at": "2026-12-14T22:08:07Z",
-      "text": ""
-    },
-    "482224369": {
-      "title": "0.178.0-alpha.7 (rust-v0.178.0-alpha.7)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
-      "hash": "3ae5e464c28328d4",
-      "summary": "Release 0.178.0-alpha.7",
-      "published_at": "2026-12-14T20:04:22Z",
-      "text": ""
-    },
-    "482042625": {
-      "title": "0.178.0-alpha.6 (rust-v0.178.0-alpha.6)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
-      "hash": "1c53d2035b8cfde3",
-      "summary": "Release 0.178.0-alpha.6",
-      "published_at": "2026-12-14T17:36:06Z",
       "text": ""
     }
   },
@@ -214,7 +214,10 @@
     "482662331",
     "482366845",
     "482224369",
-    "482042625"
+    "482042625",
+    "484283306",
+    "484170757",
+    "483942721"
   ],
   "scope": "https://github.com/openai/codex|5|None"
 }

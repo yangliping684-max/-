@@ -1,9 +1,25 @@
 {
   "source_id": "continental-china-jobs",
-  "taken_at": "2026-12-14T10:48:22.486133Z",
+  "taken_at": "2026-12-16T10:12:51.695300Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "744000167356779": {
+      "title": "CN_Sales Representative_Hubei",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000167356779",
+      "hash": "0f4abe812ccd5e37",
+      "summary": "",
+      "published_at": "2026-12-16T03:45:25.914000Z",
+      "text": ""
+    },
+    "744000167356769": {
+      "title": "CN_Sales Representative_Sichuan",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000167356769",
+      "hash": "defb49ed01ad12e9",
+      "summary": "",
+      "published_at": "2026-12-16T03:44:55.236000Z",
+      "text": ""
+    },
     "744000166866509": {
       "title": "Senior IT Locations Coordinator",
       "url": "https://jobs.smartrecruiters.com/Continental/744000166866509",
@@ -66,14 +82,6 @@
       "hash": "3f96e5dcda2b7e63",
       "summary": "",
       "published_at": "2026-11-18T02:23:03.462000Z",
-      "text": ""
-    },
-    "744000157718959": {
-      "title": "CN - Tires - Conti Care Specialist (Leasing HC)",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000157718959",
-      "hash": "29cad4783a19ff86",
-      "summary": "",
-      "published_at": "2026-10-26T03:44:46.718000Z",
       "text": ""
     },
     "744000155159729": {
@@ -256,7 +264,9 @@
     "744000165930716",
     "744000165928786",
     "744000165930019",
-    "744000166866509"
+    "744000166866509",
+    "744000167356779",
+    "744000167356769"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/Continental/postings?limit=100&country=cn|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

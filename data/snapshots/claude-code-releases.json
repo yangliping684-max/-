@@ -1,9 +1,17 @@
 {
   "source_id": "claude-code-releases",
-  "taken_at": "2026-12-15T16:51:10.347911Z",
-  "etag": "W/\"ea500f5978068fc10f20fbb7398f6aecd6e8c544d0af8c53610b669060964b12\"",
+  "taken_at": "2026-12-16T10:13:02.179214Z",
+  "etag": "W/\"a072c4f5e4c84607fb879a2993fbdb3995f03143418fe54b2b7ec31f36145433\"",
   "last_modified": null,
   "items": {
+    "483562779": {
+      "title": "v2.1.348",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "hash": "ec8833ef16947cd5",
+      "summary": "## What's changed\n- Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image\n- Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it\n- Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting\n- Added a warning on stderr when `claude -p` continues although a managed hook couldn't run, timed out or returned in…",
+      "published_at": "2026-12-15T20:07:02Z",
+      "text": ""
+    },
     "481973826": {
       "title": "v2.1.347",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
@@ -235,14 +243,6 @@
       "summary": "## What's changed\n- Added `--hold-idle-file` and `--max-hold-min` to `self-hosted-runner`, to keep an idle session while your host reports processes it left running\n- Added a tip for the Explanatory output style, shown when you ask Claude for explanations\n- Fixed long freezes at startup and after reading or editing files when a CLAUDE.md file holds a very long list item\n- Fixed interrupting Claude not taking effect until a timeout while an MCP server had not answered a resource read or a skill was still downloading\n- Fixed standard-context sessions stopping with \"Usage credits required for 1M…",
       "published_at": "2026-10-26T21:51:23Z",
       "text": ""
-    },
-    "422315867": {
-      "title": "v2.1.310",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.310",
-      "hash": "b821409ebd817d81",
-      "summary": "## What's changed\n- Added the Monitor tool and plugin monitors on Bedrock, Vertex, and Foundry, and when telemetry or nonessential traffic is disabled; long foreground sleeps are now blocked there too\n- Fixed requests failing behind some gateways and compatible servers that reject the `effort-2025-11-24` beta value or mid-conversation system messages; Claude Code now retries without them\n- Fixed background cleanup deleting some recent files, such as pasted images, when `cleanupPeriodDays` is set to a very large value\n- Fixed compaction after a \"Prompt is too long\" error keeping too much of a…",
-      "published_at": "2026-10-23T23:39:00Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -316,7 +316,8 @@
     "475604530",
     "477129310",
     "478525102",
-    "481973826"
+    "481973826",
+    "483562779"
   ],
   "scope": "https://github.com/anthropics/claude-code|50|None"
 }

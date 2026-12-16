@@ -1,9 +1,25 @@
 {
   "source_id": "openai-python-releases",
-  "taken_at": "2026-12-15T16:51:11.051588Z",
-  "etag": "W/\"be6d58a5164cd5c881c6acf5c9e3629544820871dafdc97d3c2935df461900ed\"",
+  "taken_at": "2026-12-16T10:13:02.848364Z",
+  "etag": "W/\"bb10b848e19d263922993e362433e2e7125ace201f314ef65835719e1e7f8767\"",
   "last_modified": null,
   "items": {
+    "484377893": {
+      "title": "v3.71.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
+      "hash": "16d01c8956c6b072",
+      "summary": "## [3.71.0](https://github.com/openai/openai-python/compare/v3.70.0...v3.71.0) (2026-12-16)\n### Features\n* **api:** manage organization webhook endpoints ([#4431](https://github.com/openai/openai-python/issues/4431)) ([4084de6](https://github.com/openai/openai-python/commit/4084de629c05c2ded31825c0a4371b72d833dee6))\n### Bug Fixes\n* **api:** correct model choices in request documentation ([#4428](https://github.com/openai/openai-python/issues/4428)) ([d0aebdd](https://github.com/openai/openai-python/commit/d0aebdd8b3bd56901f215764c2d06f7bc251380d))\n### Chores\n* **api:** clarify when a transcri…",
+      "published_at": "2026-12-16T06:52:09Z",
+      "text": ""
+    },
+    "484144526": {
+      "title": "v3.70.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
+      "hash": "2840d0ea838b9e49",
+      "summary": "## [3.70.0](https://github.com/openai/openai-python/compare/v3.69.1...v3.70.0) (2026-12-16)\n### Features\n* **api:** add agent session budget warning event ([#4427](https://github.com/openai/openai-python/issues/4427)) ([9007279](https://github.com/openai/openai-python/commit/9007279e3372a7f401b5b5697a874358dd1f4ae8))\n* **api:** add gpt-6.3-astra-law to Responses models ([#4417](https://github.com/openai/openai-python/issues/4417)) ([2119cf4](https://github.com/openai/openai-python/commit/2119cf4d2b189a30363b1bbf40e645c4438da713))\n* **api:** filter agent sessions by fleet ([#4425](https://gith…",
+      "published_at": "2026-12-16T01:52:35Z",
+      "text": ""
+    },
     "482366719": {
       "title": "v3.69.1",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
@@ -227,22 +243,6 @@
       "summary": "## [3.46.0](https://github.com/openai/openai-python/compare/v3.45.0...v3.46.0) (2026-11-05)\n### Features\n* **api:** add Australia, India, and Japan residency options ([#4246](https://github.com/openai/openai-python/issues/4246)) ([2634b87](https://github.com/openai/openai-python/commit/2634b87c2f3d31960936cb0653e662356cd138a2))\n* **api:** add GPT-6 Rosalind to the model catalog ([#4243](https://github.com/openai/openai-python/issues/4243)) ([0f8e5f3](https://github.com/openai/openai-python/commit/0f8e5f382861120809b1d149a18c744f725746a0))\n* **api:** add image complexity and GIF and SVG output…",
       "published_at": "2026-11-05T00:55:06Z",
       "text": ""
-    },
-    "433440661": {
-      "title": "v3.45.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.45.0",
-      "hash": "3a0576c65b4c7a9e",
-      "summary": "## [3.45.0](https://github.com/openai/openai-python/compare/v3.44.0...v3.45.0) (2026-11-03)\n### Features\n* **api:** add 12-hour Responses caching and cache-write usage ([#4240](https://github.com/openai/openai-python/issues/4240)) ([5f717b5](https://github.com/openai/openai-python/commit/5f717b537b7c230e2a38d0cebb0d5ccc8f97d00b))\n* **api:** add project service tier settings ([#4239](https://github.com/openai/openai-python/issues/4239)) ([1a2a3d0](https://github.com/openai/openai-python/commit/1a2a3d02247f9eaf0614bae9d35c60cbddf1d460))\n### Documentation\n* clarify generated-file ownership ([#42…",
-      "published_at": "2026-11-04T02:23:23Z",
-      "text": ""
-    },
-    "433175574": {
-      "title": "v3.44.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.44.0",
-      "hash": "52f04d5229a8ed19",
-      "summary": "## [3.44.0](https://github.com/openai/openai-python/compare/v3.43.0...v3.44.0) (2026-11-03)\n### Features\n* **api:** add workload identity providers and federation rules ([#4237](https://github.com/openai/openai-python/issues/4237)) ([12709d7](https://github.com/openai/openai-python/commit/12709d708ad03291d8a81371a55a4dadfbcce31d))",
-      "published_at": "2026-11-03T20:20:42Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -323,7 +323,9 @@
     "479156960",
     "478757831",
     "482366719",
-    "481867596"
+    "481867596",
+    "484377893",
+    "484144526"
   ],
   "scope": "https://github.com/openai/openai-python|50|None"
 }

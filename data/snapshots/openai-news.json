@@ -1,15 +1,39 @@
 {
   "source_id": "openai-news",
-  "taken_at": "2026-12-15T16:51:46.545816Z",
+  "taken_at": "2026-12-16T10:13:38.330499Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://openai.com/index/the-judgement-bubble": {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "hash": "98541f178f2b749a",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/dynamic-weird-machine-programming": {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "hash": "ac07e988d2168662",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "text": ""
+    },
     "https://openai.com/index/enterprise-ai-in-2027": {
       "title": "AI use is accelerating. So is the gap between companies.",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "hash": "33e6345238cb0945",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "published_at": "2026-12-15T06:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/meesho-code-review-codex": {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "hash": "7710b6a7d1a288fa",
+      "summary": "Built with GPT‐6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "published_at": "2026-12-15T08:00:00Z",
       "text": ""
     },
     "https://openai.com/index/norad-tracks-santa-2026": {
@@ -44,11 +68,11 @@
       "published_at": "2026-12-14T18:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/mixi-codex": {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "hash": "9d6193a78511f70f",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "hash": "6d7e48c8bbed962a",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "published_at": "2026-12-14T00:00:00Z",
       "text": ""
     },
@@ -60,11 +84,11 @@
       "published_at": "2026-12-14T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "hash": "6d7e48c8bbed962a",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "https://openai.com/business/customer-stories/mixi-codex": {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "hash": "9d6193a78511f70f",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "published_at": "2026-12-14T00:00:00Z",
       "text": ""
     },
@@ -404,11 +428,11 @@
       "published_at": "2026-11-19T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
-      "title": "Get started with Daybreak Blue",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "hash": "dba8a93b486b93d1",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "https://openai.com/business/learn/pr-scans-demo": {
+      "title": "See PR scans in action",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
+      "hash": "477982d60b16fe6f",
+      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -428,11 +452,11 @@
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/learn/pr-scans-demo": {
-      "title": "See PR scans in action",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "hash": "477982d60b16fe6f",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
+      "title": "Get started with Daybreak Blue",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "hash": "dba8a93b486b93d1",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -516,19 +540,19 @@
       "published_at": "2026-11-17T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/astra-law-6-2": {
-      "title": "Astra for Law leads in legal intelligence",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "hash": "53e7b3c6cdc05627",
-      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "published_at": "2026-11-17T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/introducing-openai-for-chile": {
       "title": "Introducing OpenAI for Chile",
       "url": "https://openai.com/index/introducing-openai-for-chile",
       "hash": "c88f9ef5a878730b",
       "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+      "published_at": "2026-11-17T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/astra-law-6-2": {
+      "title": "Astra for Law leads in legal intelligence",
+      "url": "https://openai.com/index/astra-law-6-2",
+      "hash": "53e7b3c6cdc05627",
+      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
       "published_at": "2026-11-17T00:00:00Z",
       "text": ""
     },
@@ -778,30 +802,6 @@
       "hash": "6fd246b33af7d226",
       "summary": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
       "published_at": "2026-11-09T08:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/kuken": {
-      "title": "Kuken Industries searches 70 years of drawings in minutes",
-      "url": "https://openai.com/index/kuken",
-      "hash": "1ca168bcc2338123",
-      "summary": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour.",
-      "published_at": "2026-11-09T08:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/ads/customers/vistaprint": {
-      "title": "How VistaPrint helps small businesses get the word out",
-      "url": "https://openai.com/ads/customers/vistaprint",
-      "hash": "f73eb91d6d85202a",
-      "summary": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out.",
-      "published_at": "2026-11-09T00:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/partnering-with-hacktron": {
-      "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-      "url": "https://openai.com/index/partnering-with-hacktron",
-      "hash": "a1c78576d914e3ca",
-      "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
-      "published_at": "2026-11-06T08:00:00Z",
       "text": ""
     }
   },
@@ -1084,7 +1084,10 @@
     "https://openai.com/index/is-insurance-the-answer",
     "https://openai.com/business/customer-stories/mixi-codex",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "https://openai.com/index/the-judgement-bubble",
+    "https://openai.com/index/dynamic-weird-machine-programming",
+    "https://openai.com/business/customer-stories/meesho-code-review-codex"
   ],
   "scope": "https://openai.com/news/rss.xml|100|None"
 }

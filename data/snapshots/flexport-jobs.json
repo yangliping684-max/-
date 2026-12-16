@@ -1,7 +1,7 @@
 {
   "source_id": "flexport-jobs",
-  "taken_at": "2026-12-15T16:51:04.469365Z",
-  "etag": "W/\"eea527b1b76ffaeb404255e4f3920b63\"",
+  "taken_at": "2026-12-16T10:12:57.944204Z",
+  "etag": "W/\"bee63fbc8f9afd2599cc833f8f94ae09\"",
   "last_modified": null,
   "items": {
     "8397662": {
@@ -20,12 +20,12 @@
       "published_at": "2026-06-25T14:50:08Z",
       "text": ""
     },
-    "6893746": {
+    "8164060": {
       "title": "Account Executive, Enterprise",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/6893746",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8164060",
       "hash": "7aebfcd631acc850",
       "summary": "",
-      "published_at": "2025-05-19T08:33:28Z",
+      "published_at": "2026-08-28T12:13:40Z",
       "text": ""
     },
     "8413656": {
@@ -36,22 +36,6 @@
       "published_at": "2026-11-27T10:01:03Z",
       "text": ""
     },
-    "7564336": {
-      "title": "Account Executive, Enterprise",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/7564336",
-      "hash": "7aebfcd631acc850",
-      "summary": "",
-      "published_at": "2026-03-05T15:43:35Z",
-      "text": ""
-    },
-    "8164060": {
-      "title": "Account Executive, Enterprise",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8164060",
-      "hash": "7aebfcd631acc850",
-      "summary": "",
-      "published_at": "2026-08-28T12:13:40Z",
-      "text": ""
-    },
     "7564342": {
       "title": "Account Executive, Enterprise",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/7564342",
@@ -60,12 +44,28 @@
       "published_at": "2026-03-11T15:57:53Z",
       "text": ""
     },
+    "7564336": {
+      "title": "Account Executive, Enterprise",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/7564336",
+      "hash": "7aebfcd631acc850",
+      "summary": "",
+      "published_at": "2026-03-05T15:43:35Z",
+      "text": ""
+    },
     "7372929": {
       "title": "Account Executive, Enterprise",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/7372929",
       "hash": "7aebfcd631acc850",
       "summary": "",
       "published_at": "2025-11-11T10:38:27Z",
+      "text": ""
+    },
+    "6893746": {
+      "title": "Account Executive, Enterprise",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/6893746",
+      "hash": "7aebfcd631acc850",
+      "summary": "",
+      "published_at": "2025-05-19T08:33:28Z",
       "text": ""
     },
     "8383190": {
@@ -92,20 +92,20 @@
       "published_at": "2026-11-12T22:25:59Z",
       "text": ""
     },
-    "8399555": {
-      "title": "Account Executive II",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8399555",
-      "hash": "0d0bb720918236cf",
-      "summary": "",
-      "published_at": "2026-12-01T16:05:33Z",
-      "text": ""
-    },
     "8438702": {
       "title": "Account Executive II",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8438702",
       "hash": "0d0bb720918236cf",
       "summary": "",
       "published_at": "2026-12-02T21:31:46Z",
+      "text": ""
+    },
+    "8399555": {
+      "title": "Account Executive II",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8399555",
+      "hash": "0d0bb720918236cf",
+      "summary": "",
+      "published_at": "2026-12-01T16:05:33Z",
       "text": ""
     },
     "8275333": {
@@ -132,12 +132,12 @@
       "published_at": "2026-11-20T16:36:15Z",
       "text": ""
     },
-    "8224875": {
+    "8017046": {
       "title": "Account Manager",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8224875",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8017046",
       "hash": "a759e609e35a7bc9",
       "summary": "",
-      "published_at": "2026-09-25T22:58:14Z",
+      "published_at": "2026-08-17T12:08:20Z",
       "text": ""
     },
     "7559949": {
@@ -156,12 +156,12 @@
       "published_at": "2026-12-02T15:52:51Z",
       "text": ""
     },
-    "8017046": {
+    "8224875": {
       "title": "Account Manager",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8017046",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8224875",
       "hash": "a759e609e35a7bc9",
       "summary": "",
-      "published_at": "2026-08-17T12:08:20Z",
+      "published_at": "2026-09-25T22:58:14Z",
       "text": ""
     },
     "8439445": {
@@ -196,20 +196,20 @@
       "published_at": "2026-11-04T21:54:00Z",
       "text": ""
     },
-    "8382386": {
-      "title": "Air Operations Associate",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8382386",
-      "hash": "9e750311461e14ac",
-      "summary": "",
-      "published_at": "2026-11-13T03:01:53Z",
-      "text": ""
-    },
     "8203454": {
       "title": "Air Operations Associate",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8203454",
       "hash": "9e750311461e14ac",
       "summary": "",
       "published_at": "2026-09-16T03:38:02Z",
+      "text": ""
+    },
+    "8382386": {
+      "title": "Air Operations Associate",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8382386",
+      "hash": "9e750311461e14ac",
+      "summary": "",
+      "published_at": "2026-11-13T03:01:53Z",
       "text": ""
     },
     "8411338": {
@@ -260,12 +260,20 @@
       "published_at": "2026-06-16T22:48:46Z",
       "text": ""
     },
-    "8240206": {
+    "8029374": {
       "title": "Area Manager",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8240206",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8029374",
       "hash": "3e63a63c532603fc",
       "summary": "",
-      "published_at": "2026-09-29T17:31:34Z",
+      "published_at": "2026-06-26T21:23:11Z",
+      "text": ""
+    },
+    "8473907": {
+      "title": "Area Manager",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8473907",
+      "hash": "3e63a63c532603fc",
+      "summary": "",
+      "published_at": "2026-12-15T17:23:29Z",
       "text": ""
     },
     "8473909": {
@@ -276,12 +284,12 @@
       "published_at": "2026-12-15T16:35:22Z",
       "text": ""
     },
-    "8029374": {
+    "8240206": {
       "title": "Area Manager",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8029374",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8240206",
       "hash": "3e63a63c532603fc",
       "summary": "",
-      "published_at": "2026-06-26T21:23:11Z",
+      "published_at": "2026-09-29T17:31:34Z",
       "text": ""
     },
     "8396799": {
@@ -300,6 +308,14 @@
       "published_at": "2026-07-16T20:02:40Z",
       "text": ""
     },
+    "7953585": {
+      "title": "Assistant Manager, Ocean Operations (Gurugram)",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/7953585",
+      "hash": "57370c4a875b3fcf",
+      "summary": "",
+      "published_at": "2026-05-22T10:31:02Z",
+      "text": ""
+    },
     "8214366": {
       "title": "Associate Program Manager",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8214366",
@@ -308,20 +324,20 @@
       "published_at": "2026-10-10T16:13:10Z",
       "text": ""
     },
-    "8265074": {
-      "title": "Auditor, Accounts Payable & Freight Audit",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8265074",
-      "hash": "c3777a01a7b5aa19",
-      "summary": "",
-      "published_at": "2026-11-16T08:13:57Z",
-      "text": ""
-    },
     "7660304": {
       "title": "Auditor, Accounts Payable & Freight Audit",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/7660304",
       "hash": "c3777a01a7b5aa19",
       "summary": "",
       "published_at": "2026-02-27T06:23:26Z",
+      "text": ""
+    },
+    "8265074": {
+      "title": "Auditor, Accounts Payable & Freight Audit",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8265074",
+      "hash": "c3777a01a7b5aa19",
+      "summary": "",
+      "published_at": "2026-11-16T08:13:57Z",
       "text": ""
     },
     "7166036": {
@@ -356,28 +372,12 @@
       "published_at": "2026-03-04T19:09:32Z",
       "text": ""
     },
-    "8466373": {
-      "title": "Customs Associate",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8466373",
-      "hash": "d0984910d092b614",
-      "summary": "",
-      "published_at": "2026-12-09T03:48:03Z",
-      "text": ""
-    },
     "8263427": {
       "title": "Customs Associate",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8263427",
       "hash": "d0984910d092b614",
       "summary": "",
       "published_at": "2026-10-08T17:22:14Z",
-      "text": ""
-    },
-    "8477952": {
-      "title": "Customs Associate",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8477952",
-      "hash": "d0984910d092b614",
-      "summary": "",
-      "published_at": "2026-12-12T00:47:09Z",
       "text": ""
     },
     "8470445": {
@@ -396,12 +396,20 @@
       "published_at": "2026-10-30T14:14:59Z",
       "text": ""
     },
-    "8435667": {
-      "title": "Customs Brokerage Solutions Manager",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8435667",
-      "hash": "17422ec0152b3494",
+    "8477952": {
+      "title": "Customs Associate",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8477952",
+      "hash": "d0984910d092b614",
       "summary": "",
-      "published_at": "2026-12-03T19:43:52Z",
+      "published_at": "2026-12-12T00:47:09Z",
+      "text": ""
+    },
+    "8466373": {
+      "title": "Customs Associate",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8466373",
+      "hash": "d0984910d092b614",
+      "summary": "",
+      "published_at": "2026-12-09T03:48:03Z",
       "text": ""
     },
     "8399578": {
@@ -412,12 +420,28 @@
       "published_at": "2026-12-03T19:43:48Z",
       "text": ""
     },
+    "8435667": {
+      "title": "Customs Brokerage Solutions Manager",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8435667",
+      "hash": "17422ec0152b3494",
+      "summary": "",
+      "published_at": "2026-12-03T19:43:52Z",
+      "text": ""
+    },
     "8435658": {
       "title": "Customs Brokerage Solutions Manager",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8435658",
       "hash": "17422ec0152b3494",
       "summary": "",
       "published_at": "2026-12-03T19:43:50Z",
+      "text": ""
+    },
+    "8286860": {
+      "title": "Customs Specialist",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8286860",
+      "hash": "ad634165ad1d7da1",
+      "summary": "",
+      "published_at": "2026-10-15T18:11:29Z",
       "text": ""
     },
     "7713237": {
@@ -434,14 +458,6 @@
       "hash": "ad634165ad1d7da1",
       "summary": "",
       "published_at": "2025-11-07T23:22:19Z",
-      "text": ""
-    },
-    "8286860": {
-      "title": "Customs Specialist",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8286860",
-      "hash": "ad634165ad1d7da1",
-      "summary": "",
-      "published_at": "2026-10-15T18:11:29Z",
       "text": ""
     },
     "7867207": {
@@ -500,14 +516,6 @@
       "published_at": "2026-09-16T11:21:22Z",
       "text": ""
     },
-    "8457851": {
-      "title": "Employment Counsel",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8457851",
-      "hash": "73295fc4ec285fa7",
-      "summary": "",
-      "published_at": "2026-12-09T00:05:33Z",
-      "text": ""
-    },
     "8457945": {
       "title": "Employment Counsel",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8457945",
@@ -516,20 +524,12 @@
       "published_at": "2026-12-09T00:07:20Z",
       "text": ""
     },
-    "8457943": {
+    "8457851": {
       "title": "Employment Counsel",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8457943",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8457851",
       "hash": "73295fc4ec285fa7",
       "summary": "",
-      "published_at": "2026-12-09T00:07:02Z",
-      "text": ""
-    },
-    "8457928": {
-      "title": "Employment Counsel",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8457928",
-      "hash": "73295fc4ec285fa7",
-      "summary": "",
-      "published_at": "2026-12-09T00:06:17Z",
+      "published_at": "2026-12-09T00:05:33Z",
       "text": ""
     },
     "8457913": {
@@ -540,28 +540,20 @@
       "published_at": "2026-12-09T00:05:54Z",
       "text": ""
     },
-    "7472386": {
-      "title": "Enterprise Account Executive",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/7472386",
-      "hash": "c50015b267a9bb60",
+    "8457928": {
+      "title": "Employment Counsel",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8457928",
+      "hash": "73295fc4ec285fa7",
       "summary": "",
-      "published_at": "2026-01-06T17:10:07Z",
+      "published_at": "2026-12-09T00:06:17Z",
       "text": ""
     },
-    "8044066": {
-      "title": "Enterprise Account Executive",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8044066",
-      "hash": "c50015b267a9bb60",
+    "8457943": {
+      "title": "Employment Counsel",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8457943",
+      "hash": "73295fc4ec285fa7",
       "summary": "",
-      "published_at": "2026-07-15T15:08:15Z",
-      "text": ""
-    },
-    "7954920": {
-      "title": "Enterprise Account Executive",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/7954920",
-      "hash": "c50015b267a9bb60",
-      "summary": "",
-      "published_at": "2026-06-08T17:41:22Z",
+      "published_at": "2026-12-09T00:07:02Z",
       "text": ""
     },
     "8031531": {
@@ -572,6 +564,22 @@
       "published_at": "2026-06-26T20:20:17Z",
       "text": ""
     },
+    "7954920": {
+      "title": "Enterprise Account Executive",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/7954920",
+      "hash": "c50015b267a9bb60",
+      "summary": "",
+      "published_at": "2026-06-08T17:41:22Z",
+      "text": ""
+    },
+    "7472386": {
+      "title": "Enterprise Account Executive",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/7472386",
+      "hash": "c50015b267a9bb60",
+      "summary": "",
+      "published_at": "2026-01-06T17:10:07Z",
+      "text": ""
+    },
     "8136587": {
       "title": "Enterprise Account Executive",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8136587",
@@ -580,12 +588,12 @@
       "published_at": "2026-09-24T20:29:31Z",
       "text": ""
     },
-    "7896356": {
+    "8044066": {
       "title": "Enterprise Account Executive",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/7896356",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8044066",
       "hash": "c50015b267a9bb60",
       "summary": "",
-      "published_at": "2026-06-23T19:47:46Z",
+      "published_at": "2026-07-15T15:08:15Z",
       "text": ""
     },
     "7977805": {
@@ -596,6 +604,14 @@
       "published_at": "2026-06-09T19:04:17Z",
       "text": ""
     },
+    "7905168": {
+      "title": "Enterprise Account Executive",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/7905168",
+      "hash": "c50015b267a9bb60",
+      "summary": "",
+      "published_at": "2026-06-02T15:28:42Z",
+      "text": ""
+    },
     "8029024": {
       "title": "Enterprise Account Executive",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8029024",
@@ -604,12 +620,12 @@
       "published_at": "2026-06-30T16:26:45Z",
       "text": ""
     },
-    "7905168": {
+    "7896356": {
       "title": "Enterprise Account Executive",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/7905168",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/7896356",
       "hash": "c50015b267a9bb60",
       "summary": "",
-      "published_at": "2026-06-02T15:28:42Z",
+      "published_at": "2026-06-23T19:47:46Z",
       "text": ""
     },
     "8024004": {
@@ -652,46 +668,6 @@
       "published_at": "2026-08-21T15:09:02Z",
       "text": ""
     },
-    "7450540": {
-      "title": "Global Operations Associate",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/7450540",
-      "hash": "80482dde3ec94d5e",
-      "summary": "",
-      "published_at": "2025-12-10T23:34:16Z",
-      "text": ""
-    },
-    "8460962": {
-      "title": "Global Operations Associate",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8460962",
-      "hash": "80482dde3ec94d5e",
-      "summary": "",
-      "published_at": "2026-12-08T01:04:02Z",
-      "text": ""
-    },
-    "8207775": {
-      "title": "Global Operations Associate",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8207775",
-      "hash": "80482dde3ec94d5e",
-      "summary": "",
-      "published_at": "2026-09-16T14:06:22Z",
-      "text": ""
-    },
-    "7311915": {
-      "title": "Global Operations Associate",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/7311915",
-      "hash": "80482dde3ec94d5e",
-      "summary": "",
-      "published_at": "2026-02-02T16:23:19Z",
-      "text": ""
-    },
-    "7450543": {
-      "title": "Global Operations Associate",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/7450543",
-      "hash": "80482dde3ec94d5e",
-      "summary": "",
-      "published_at": "2025-12-10T23:34:17Z",
-      "text": ""
-    },
     "7450532": {
       "title": "Global Operations Associate",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/7450532",
@@ -716,12 +692,52 @@
       "published_at": "2025-12-10T23:34:10Z",
       "text": ""
     },
+    "8207775": {
+      "title": "Global Operations Associate",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8207775",
+      "hash": "80482dde3ec94d5e",
+      "summary": "",
+      "published_at": "2026-09-16T14:06:22Z",
+      "text": ""
+    },
     "8378837": {
       "title": "Global Operations Associate",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8378837",
       "hash": "80482dde3ec94d5e",
       "summary": "",
       "published_at": "2026-11-11T14:39:10Z",
+      "text": ""
+    },
+    "7311915": {
+      "title": "Global Operations Associate",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/7311915",
+      "hash": "80482dde3ec94d5e",
+      "summary": "",
+      "published_at": "2026-02-02T16:23:19Z",
+      "text": ""
+    },
+    "7450543": {
+      "title": "Global Operations Associate",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/7450543",
+      "hash": "80482dde3ec94d5e",
+      "summary": "",
+      "published_at": "2025-12-10T23:34:17Z",
+      "text": ""
+    },
+    "7450540": {
+      "title": "Global Operations Associate",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/7450540",
+      "hash": "80482dde3ec94d5e",
+      "summary": "",
+      "published_at": "2025-12-10T23:34:16Z",
+      "text": ""
+    },
+    "8460962": {
+      "title": "Global Operations Associate",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8460962",
+      "hash": "80482dde3ec94d5e",
+      "summary": "",
+      "published_at": "2026-12-08T01:04:02Z",
       "text": ""
     },
     "8207646": {
@@ -740,12 +756,20 @@
       "published_at": "2026-09-18T10:13:10Z",
       "text": ""
     },
-    "8414677": {
+    "8414628": {
       "title": "Global Operations Specialist",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8414677",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8414628",
       "hash": "93937d82e8671082",
       "summary": "",
-      "published_at": "2026-11-24T18:13:26Z",
+      "published_at": "2026-11-24T17:58:11Z",
+      "text": ""
+    },
+    "8488969": {
+      "title": "Global Operations Specialist",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8488969",
+      "hash": "93937d82e8671082",
+      "summary": "",
+      "published_at": "2026-12-15T21:14:33Z",
       "text": ""
     },
     "8472125": {
@@ -756,6 +780,14 @@
       "published_at": "2026-12-10T03:12:46Z",
       "text": ""
     },
+    "8208042": {
+      "title": "Global Operations Specialist",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8208042",
+      "hash": "93937d82e8671082",
+      "summary": "",
+      "published_at": "2026-09-24T11:14:45Z",
+      "text": ""
+    },
     "8106441": {
       "title": "Global Operations Specialist",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8106441",
@@ -764,28 +796,20 @@
       "published_at": "2026-11-17T21:55:57Z",
       "text": ""
     },
+    "8414677": {
+      "title": "Global Operations Specialist",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8414677",
+      "hash": "93937d82e8671082",
+      "summary": "",
+      "published_at": "2026-11-24T18:13:26Z",
+      "text": ""
+    },
     "8414620": {
       "title": "Global Operations Specialist",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8414620",
       "hash": "93937d82e8671082",
       "summary": "",
       "published_at": "2026-11-24T17:50:39Z",
-      "text": ""
-    },
-    "8414628": {
-      "title": "Global Operations Specialist",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8414628",
-      "hash": "93937d82e8671082",
-      "summary": "",
-      "published_at": "2026-11-24T17:58:11Z",
-      "text": ""
-    },
-    "8208042": {
-      "title": "Global Operations Specialist",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8208042",
-      "hash": "93937d82e8671082",
-      "summary": "",
-      "published_at": "2026-09-24T11:14:45Z",
       "text": ""
     },
     "8084124": {
@@ -860,12 +884,12 @@
       "published_at": "2026-10-29T03:55:04Z",
       "text": ""
     },
-    "8381262": {
+    "8335626": {
       "title": "Manager, Ocean Freight",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8381262",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8335626",
       "hash": "7be70793868bcbac",
       "summary": "",
-      "published_at": "2026-11-13T22:23:05Z",
+      "published_at": "2026-10-29T23:06:57Z",
       "text": ""
     },
     "8222058": {
@@ -876,12 +900,12 @@
       "published_at": "2026-09-22T23:07:24Z",
       "text": ""
     },
-    "8335626": {
+    "8381262": {
       "title": "Manager, Ocean Freight",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8335626",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8381262",
       "hash": "7be70793868bcbac",
       "summary": "",
-      "published_at": "2026-10-29T23:06:57Z",
+      "published_at": "2026-11-13T22:23:05Z",
       "text": ""
     },
     "8280926": {
@@ -916,12 +940,12 @@
       "published_at": "2026-07-01T06:56:02Z",
       "text": ""
     },
-    "8304749": {
+    "8401429": {
       "title": "Ocean Operations Associate",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8304749",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8401429",
       "hash": "6b6c247011d2f3d9",
       "summary": "",
-      "published_at": "2026-10-28T05:25:18Z",
+      "published_at": "2026-11-19T06:19:05Z",
       "text": ""
     },
     "8415957": {
@@ -932,12 +956,12 @@
       "published_at": "2026-11-25T03:11:20Z",
       "text": ""
     },
-    "8401429": {
+    "7273081": {
       "title": "Ocean Operations Associate",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8401429",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/7273081",
       "hash": "6b6c247011d2f3d9",
       "summary": "",
-      "published_at": "2026-11-19T06:19:05Z",
+      "published_at": "2025-09-25T01:16:59Z",
       "text": ""
     },
     "7702522": {
@@ -948,20 +972,20 @@
       "published_at": "2026-03-11T05:16:25Z",
       "text": ""
     },
-    "7273081": {
-      "title": "Ocean Operations Associate",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/7273081",
-      "hash": "6b6c247011d2f3d9",
-      "summary": "",
-      "published_at": "2025-09-25T01:16:59Z",
-      "text": ""
-    },
     "7774352": {
       "title": "Ocean Operations Associate",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/7774352",
       "hash": "6b6c247011d2f3d9",
       "summary": "",
       "published_at": "2026-04-02T03:05:48Z",
+      "text": ""
+    },
+    "8304749": {
+      "title": "Ocean Operations Associate",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8304749",
+      "hash": "6b6c247011d2f3d9",
+      "summary": "",
+      "published_at": "2026-10-28T05:25:18Z",
       "text": ""
     },
     "8484649": {
@@ -986,14 +1010,6 @@
       "hash": "10210ad33d5f13f5",
       "summary": "",
       "published_at": "2025-11-21T07:57:38Z",
-      "text": ""
-    },
-    "8364510": {
-      "title": "Ocean Procurement Manager, Intra APAC",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8364510",
-      "hash": "6fc43e305623d617",
-      "summary": "",
-      "published_at": "2026-11-10T03:05:55Z",
       "text": ""
     },
     "8384368": {
@@ -1028,6 +1044,14 @@
       "published_at": "2026-05-08T20:49:38Z",
       "text": ""
     },
+    "8396840": {
+      "title": "Operations Manager",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8396840",
+      "hash": "90797e42cbdea1e7",
+      "summary": "",
+      "published_at": "2026-11-18T03:32:17Z",
+      "text": ""
+    },
     "8073106": {
       "title": "Operations Manager",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8073106",
@@ -1042,14 +1066,6 @@
       "hash": "90797e42cbdea1e7",
       "summary": "",
       "published_at": "2026-11-17T15:44:51Z",
-      "text": ""
-    },
-    "8396840": {
-      "title": "Operations Manager",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8396840",
-      "hash": "90797e42cbdea1e7",
-      "summary": "",
-      "published_at": "2026-11-18T03:32:17Z",
       "text": ""
     },
     "8473911": {
@@ -1124,12 +1140,12 @@
       "published_at": "2026-10-30T09:38:58Z",
       "text": ""
     },
-    "8353044": {
+    "8224715": {
       "title": "Rotational Development Program",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8353044",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8224715",
       "hash": "7d7e2c1c1cc37bc8",
       "summary": "",
-      "published_at": "2026-11-04T16:47:45Z",
+      "published_at": "2026-09-22T22:29:50Z",
       "text": ""
     },
     "8172300": {
@@ -1140,28 +1156,12 @@
       "published_at": "2026-09-04T22:49:30Z",
       "text": ""
     },
-    "8224715": {
+    "8353044": {
       "title": "Rotational Development Program",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8224715",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8353044",
       "hash": "7d7e2c1c1cc37bc8",
       "summary": "",
-      "published_at": "2026-09-22T22:29:50Z",
-      "text": ""
-    },
-    "7242880": {
-      "title": "Sales Development Representative",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/7242880",
-      "hash": "971956e3a4d62833",
-      "summary": "",
-      "published_at": "2025-09-10T15:49:29Z",
-      "text": ""
-    },
-    "8211206": {
-      "title": "Sales Development Representative",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8211206",
-      "hash": "971956e3a4d62833",
-      "summary": "",
-      "published_at": "2026-09-17T15:59:54Z",
+      "published_at": "2026-11-04T16:47:45Z",
       "text": ""
     },
     "8084123": {
@@ -1172,12 +1172,28 @@
       "published_at": "2026-07-24T19:24:30Z",
       "text": ""
     },
+    "8211206": {
+      "title": "Sales Development Representative",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8211206",
+      "hash": "971956e3a4d62833",
+      "summary": "",
+      "published_at": "2026-09-17T15:59:54Z",
+      "text": ""
+    },
     "8476154": {
       "title": "Sales Development Representative",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8476154",
       "hash": "971956e3a4d62833",
       "summary": "",
       "published_at": "2026-12-11T11:33:05Z",
+      "text": ""
+    },
+    "7242880": {
+      "title": "Sales Development Representative",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/7242880",
+      "hash": "971956e3a4d62833",
+      "summary": "",
+      "published_at": "2025-09-10T15:49:29Z",
       "text": ""
     },
     "8050576": {
@@ -1220,12 +1236,12 @@
       "published_at": "2026-07-24T19:24:31Z",
       "text": ""
     },
-    "8172867": {
+    "8169010": {
       "title": "Sales Manager",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8172867",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8169010",
       "hash": "4bcb9163b4e690d0",
       "summary": "",
-      "published_at": "2026-09-02T08:26:46Z",
+      "published_at": "2026-09-10T10:35:42Z",
       "text": ""
     },
     "8229684": {
@@ -1236,6 +1252,14 @@
       "published_at": "2026-09-24T04:35:39Z",
       "text": ""
     },
+    "8386969": {
+      "title": "Sales Manager",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8386969",
+      "hash": "4bcb9163b4e690d0",
+      "summary": "",
+      "published_at": "2026-11-14T00:20:32Z",
+      "text": ""
+    },
     "8203251": {
       "title": "Sales Manager",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8203251",
@@ -1244,12 +1268,12 @@
       "published_at": "2026-09-15T02:35:54Z",
       "text": ""
     },
-    "8169010": {
+    "8172867": {
       "title": "Sales Manager",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8169010",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8172867",
       "hash": "4bcb9163b4e690d0",
       "summary": "",
-      "published_at": "2026-09-10T10:35:42Z",
+      "published_at": "2026-09-02T08:26:46Z",
       "text": ""
     },
     "8184563": {
@@ -1258,14 +1282,6 @@
       "hash": "4bcb9163b4e690d0",
       "summary": "",
       "published_at": "2026-09-07T04:20:49Z",
-      "text": ""
-    },
-    "8386969": {
-      "title": "Sales Manager",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8386969",
-      "hash": "4bcb9163b4e690d0",
-      "summary": "",
-      "published_at": "2026-11-14T00:20:32Z",
       "text": ""
     },
     "8172875": {
@@ -1292,20 +1308,12 @@
       "published_at": "2026-09-18T08:18:48Z",
       "text": ""
     },
-    "8166040": {
-      "title": "Security Engineer, Corporate Security",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8166040",
-      "hash": "ff1b6408a1f0c2d5",
+    "8375181": {
+      "title": "Security Engineer, Product Security",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8375181",
+      "hash": "8308b2a64998d2f1",
       "summary": "",
-      "published_at": "2026-08-31T19:38:43Z",
-      "text": ""
-    },
-    "8166038": {
-      "title": "Security Engineer, Corporate Security",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8166038",
-      "hash": "ff1b6408a1f0c2d5",
-      "summary": "",
-      "published_at": "2026-08-31T19:38:40Z",
+      "published_at": "2026-11-11T00:06:55Z",
       "text": ""
     },
     "8375179": {
@@ -1314,14 +1322,6 @@
       "hash": "8308b2a64998d2f1",
       "summary": "",
       "published_at": "2026-11-11T00:06:53Z",
-      "text": ""
-    },
-    "8375181": {
-      "title": "Security Engineer, Product Security",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8375181",
-      "hash": "8308b2a64998d2f1",
-      "summary": "",
-      "published_at": "2026-11-11T00:06:55Z",
       "text": ""
     },
     "7961631": {
@@ -1364,6 +1364,14 @@
       "published_at": "2026-11-19T22:11:16Z",
       "text": ""
     },
+    "8492621": {
+      "title": "Senior Associate, Account Management",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8492621",
+      "hash": "ebeaa9ae9a4602e3",
+      "summary": "",
+      "published_at": "2026-12-16T07:31:28Z",
+      "text": ""
+    },
     "8276112": {
       "title": "Senior Associate, Account Management",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8276112",
@@ -1380,20 +1388,20 @@
       "published_at": "2026-10-30T20:18:23Z",
       "text": ""
     },
-    "8439447": {
-      "title": "Senior Business Operations Associate, Flexport Capital",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8439447",
-      "hash": "c2b0fa9e68ff3387",
-      "summary": "",
-      "published_at": "2026-12-10T17:24:08Z",
-      "text": ""
-    },
     "8471232": {
       "title": "Senior Business Operations Associate, Flexport Capital",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8471232",
       "hash": "c2b0fa9e68ff3387",
       "summary": "",
       "published_at": "2026-12-10T17:24:06Z",
+      "text": ""
+    },
+    "8439447": {
+      "title": "Senior Business Operations Associate, Flexport Capital",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8439447",
+      "hash": "c2b0fa9e68ff3387",
+      "summary": "",
+      "published_at": "2026-12-10T17:24:08Z",
       "text": ""
     },
     "8406039": {
@@ -1508,6 +1516,14 @@
       "published_at": "2026-11-25T01:53:51Z",
       "text": ""
     },
+    "8491306": {
+      "title": "Senior Ocean Procurement Manager, ISC",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8491306",
+      "hash": "b12501f67fcdf444",
+      "summary": "",
+      "published_at": "2026-12-16T03:17:31Z",
+      "text": ""
+    },
     "8070801": {
       "title": "Senior Operations Manager",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8070801",
@@ -1572,22 +1588,6 @@
       "published_at": "2026-10-09T17:15:01Z",
       "text": ""
     },
-    "8164847": {
-      "title": "Senior Security Engineer, Detection & Response",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8164847",
-      "hash": "e256354681d82f1e",
-      "summary": "",
-      "published_at": "2026-08-28T18:19:17Z",
-      "text": ""
-    },
-    "8160833": {
-      "title": "Senior Security Engineer, Detection & Response",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8160833",
-      "hash": "e256354681d82f1e",
-      "summary": "",
-      "published_at": "2026-08-27T17:20:30Z",
-      "text": ""
-    },
     "8131941": {
       "title": "Senior Software Engineer",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8131941",
@@ -1644,12 +1644,12 @@
       "published_at": "2026-07-24T01:49:30Z",
       "text": ""
     },
-    "8054644": {
+    "8054645": {
       "title": "Social Media & Content Manager",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8054644",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8054645",
       "hash": "bcee457d4b4dd801",
       "summary": "",
-      "published_at": "2026-07-09T23:07:14Z",
+      "published_at": "2026-07-09T23:07:15Z",
       "text": ""
     },
     "8044163": {
@@ -1660,12 +1660,12 @@
       "published_at": "2026-07-09T23:07:13Z",
       "text": ""
     },
-    "8054645": {
+    "8054644": {
       "title": "Social Media & Content Manager",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8054645",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8054644",
       "hash": "bcee457d4b4dd801",
       "summary": "",
-      "published_at": "2026-07-09T23:07:15Z",
+      "published_at": "2026-07-09T23:07:14Z",
       "text": ""
     },
     "7978696": {
@@ -1676,20 +1676,20 @@
       "published_at": "2026-06-03T08:51:54Z",
       "text": ""
     },
-    "5745289": {
-      "title": "Software Engineer II",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/5745289",
-      "hash": "b10713b635fce4f2",
-      "summary": "",
-      "published_at": "2024-02-23T08:02:13Z",
-      "text": ""
-    },
     "7906161": {
       "title": "Software Engineer II",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/7906161",
       "hash": "b10713b635fce4f2",
       "summary": "",
       "published_at": "2026-05-08T02:54:35Z",
+      "text": ""
+    },
+    "5745289": {
+      "title": "Software Engineer II",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/5745289",
+      "hash": "b10713b635fce4f2",
+      "summary": "",
+      "published_at": "2024-02-23T08:02:13Z",
       "text": ""
     },
     "8326088": {
@@ -1796,14 +1796,6 @@
       "published_at": "2026-12-02T15:14:56Z",
       "text": ""
     },
-    "8385664": {
-      "title": "Trade Advisory Associate",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8385664",
-      "hash": "4a489dab6168f47f",
-      "summary": "",
-      "published_at": "2026-11-13T15:14:25Z",
-      "text": ""
-    },
     "8384698": {
       "title": "Trade Advisory Associate",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8384698",
@@ -1818,6 +1810,14 @@
       "hash": "4a489dab6168f47f",
       "summary": "",
       "published_at": "2026-11-13T15:13:12Z",
+      "text": ""
+    },
+    "8385664": {
+      "title": "Trade Advisory Associate",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8385664",
+      "hash": "4a489dab6168f47f",
+      "summary": "",
+      "published_at": "2026-11-13T15:14:25Z",
       "text": ""
     },
     "8419892": {
@@ -2184,7 +2184,11 @@
     "8473909",
     "8485722",
     "8485707",
-    "8473911"
+    "8473911",
+    "8473907",
+    "8488969",
+    "8492621",
+    "8491306"
   ],
   "scope": "https://boards-api.greenhouse.io/v1/boards/flexport/jobs|2000|None"
 }

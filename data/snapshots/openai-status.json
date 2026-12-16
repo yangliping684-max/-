@@ -1,9 +1,25 @@
 {
   "source_id": "openai-status",
-  "taken_at": "2026-12-15T16:51:58.640986Z",
+  "taken_at": "2026-12-16T10:13:52.330759Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://status.openai.com//incidents/01M9XP3AVEKE64AMNNWTR9T4TC": {
+      "title": "Some private plugin skills may not load in ChatGPT",
+      "url": "https://status.openai.com//incidents/01M9XP3AVEKE64AMNNWTR9T4TC",
+      "hash": "6e7a8544ab5825e4",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Plugins (Operational)",
+      "published_at": "2026-12-16T06:57:32Z",
+      "text": ""
+    },
+    "https://status.openai.com//incidents/01M9VE1PE09RNXST33PT0ZTXPT": {
+      "title": "Delays opening and sharing files in ChatGPT",
+      "url": "https://status.openai.com//incidents/01M9VE1PE09RNXST33PT0ZTXPT",
+      "hash": "80560609f72276bb",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components File uploads (Operational) Conversations (Operational)",
+      "published_at": "2026-12-16T05:50:02Z",
+      "text": ""
+    },
     "https://status.openai.com//incidents/01M9WHGEF3X6GW7EP189WBZ7A3": {
       "title": "Elevated errors with Responses API background mode",
       "url": "https://status.openai.com//incidents/01M9WHGEF3X6GW7EP189WBZ7A3",
@@ -18,14 +34,6 @@
       "hash": "20305be876cf1d1b",
       "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conversations (Operational) Compliance API (Operational) Image Generation (Operational) Agent (Operational) Deep Research (Operational) Plugins (Operational) Codex in ChatGPT Desktop (Operational) ChatGPT Work (Operational) Sites (Operational) Space (Operational) Dots (Operational)",
       "published_at": "2026-12-15T01:43:59Z",
-      "text": ""
-    },
-    "https://status.openai.com//incidents/01M9VE1PE09RNXST33PT0ZTXPT": {
-      "title": "Delays opening and sharing files in ChatGPT",
-      "url": "https://status.openai.com//incidents/01M9VE1PE09RNXST33PT0ZTXPT",
-      "hash": "e73f6587a10f7ced",
-      "summary": "Status: Monitoring We’ve applied a mitigation and are monitoring the affected services to confirm recovery. Affected components File uploads (Degraded performance) Conversations (Degraded performance)",
-      "published_at": "2026-12-15T01:35:11Z",
       "text": ""
     },
     "https://status.openai.com//incidents/01M9VARJQ2DT0ARA9MM5PCSP4H": {
@@ -395,14 +403,6 @@
       "summary": "Status: Resolved All impacted services have now fully recovered.",
       "published_at": "2026-10-23T05:58:06Z",
       "text": ""
-    },
-    "https://status.openai.com//incidents/01M5JHVJVC8WAXB4WRYFMKG6HP": {
-      "title": "New Ad Accounts failing to provision admins",
-      "url": "https://status.openai.com//incidents/01M5JHVJVC8WAXB4WRYFMKG6HP",
-      "hash": "360f583a5850c9cb",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Ads Manager (Operational) Ads API (Operational)",
-      "published_at": "2026-10-23T00:07:55Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -517,7 +517,8 @@
     "https://status.openai.com//incidents/01M9WHGEF3X6GW7EP189WBZ7A3",
     "https://status.openai.com//incidents/01M9VJT5YX934SDTK57YZT3N62",
     "https://status.openai.com//incidents/01M9VE1PE09RNXST33PT0ZTXPT",
-    "https://status.openai.com//incidents/01M9VARJQ2DT0ARA9MM5PCSP4H"
+    "https://status.openai.com//incidents/01M9VARJQ2DT0ARA9MM5PCSP4H",
+    "https://status.openai.com//incidents/01M9XP3AVEKE64AMNNWTR9T4TC"
   ],
   "scope": "https://status.openai.com/feed.rss|50|None"
 }

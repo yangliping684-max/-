@@ -1,7 +1,7 @@
 {
   "source_id": "lalamove-jobs",
-  "taken_at": "2026-12-16T10:12:58.112307Z",
-  "etag": "W/\"10d820-nJSl13dtdPki3RfucxtDGU2ScsM\"",
+  "taken_at": "2026-12-17T03:17:37.789007Z",
+  "etag": "W/\"1109f9-WsID0T/vI4QXHlsdJQgQFeLtcMQ\"",
   "last_modified": null,
   "items": {
     "8b1e674f-4b04-4bbc-9564-dcf235b37f60": {
@@ -988,6 +988,14 @@
       "published_at": "2026-07-15T08:11:11.019000Z",
       "text": ""
     },
+    "d535cb64-c869-4b88-9864-03416cb9ec23": {
+      "title": "Senior Software Engineer, Communication Platform",
+      "url": "https://jobs.lever.co/lalamove/d535cb64-c869-4b88-9864-03416cb9ec23",
+      "hash": "bd7a7eacab2cb757",
+      "summary": "",
+      "published_at": "2026-12-16T11:04:03.022000Z",
+      "text": ""
+    },
     "c21460a4-9dfb-4317-8f4d-b320789a5a95": {
       "title": "Sr. Sales Executive",
       "url": "https://jobs.lever.co/lalamove/c21460a4-9dfb-4317-8f4d-b320789a5a95",
@@ -1323,7 +1331,8 @@
     "fa1c1d90-6728-4485-ba4e-4079c1efbd77",
     "2eb47ef4-fde8-4f0d-8f70-e3abcf282294",
     "689ee57b-0278-44f1-a78d-22e26c2c84c7",
-    "be4022dd-0fda-4b90-a286-a35f183891be"
+    "be4022dd-0fda-4b90-a286-a35f183891be",
+    "d535cb64-c869-4b88-9864-03416cb9ec23"
   ],
   "scope": "https://api.lever.co/v0/postings/lalamove?mode=json|2000|None"
 }

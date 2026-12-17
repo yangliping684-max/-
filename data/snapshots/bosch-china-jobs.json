@@ -1,9 +1,25 @@
 {
   "source_id": "bosch-china-jobs",
-  "taken_at": "2026-12-16T10:13:11.664650Z",
+  "taken_at": "2026-12-17T03:17:50.310200Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "744000167541499": {
+      "title": "首席数据架构师_DC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167541499",
+      "hash": "77c404d245cc5a9e",
+      "summary": "",
+      "published_at": "2026-12-17T00:58:36.196000Z",
+      "text": ""
+    },
+    "744000167420069": {
+      "title": "Purchasing Quality Engineer(电芯)_M",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167420069",
+      "hash": "ffd1943321a9dd06",
+      "summary": "",
+      "published_at": "2026-12-16T12:27:31.661000Z",
+      "text": ""
+    },
     "744000167388089": {
       "title": "生产制造项目经理/Manufacturing Project Manager_PT",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167388089",
@@ -8164,14 +8180,6 @@
       "published_at": "2026-03-17T06:01:15.007000Z",
       "text": ""
     },
-    "744000115120484": {
-      "title": "Supplier Quality Engineer/供应商质量工程师_M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000115120484",
-      "hash": "814bd0d72b0447e3",
-      "summary": "",
-      "published_at": "2026-03-17T03:06:30.871000Z",
-      "text": ""
-    },
     "744000114956257": {
       "title": "软件项目管理/SW PCM_BCSC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000114956257",
@@ -12808,7 +12816,9 @@
     "744000167354214",
     "744000167354069",
     "744000167353539",
-    "744000167353499"
+    "744000167353499",
+    "744000167541499",
+    "744000167420069"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?country=cn&limit=100|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

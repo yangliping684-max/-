@@ -1,15 +1,23 @@
 {
   "source_id": "openai-news",
-  "taken_at": "2026-12-16T10:13:38.330499Z",
+  "taken_at": "2026-12-17T03:18:16.912948Z",
   "etag": null,
   "last_modified": null,
   "items": {
-    "https://openai.com/index/the-judgement-bubble": {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "hash": "98541f178f2b749a",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "published_at": "2026-12-15T18:00:00Z",
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "hash": "7fcf1589025d5532",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "published_at": "2026-12-16T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "hash": "05a5e53fff838933",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "published_at": "2026-12-16T00:00:00Z",
       "text": ""
     },
     "https://openai.com/index/dynamic-weird-machine-programming": {
@@ -17,6 +25,14 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "hash": "ac07e988d2168662",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/the-judgement-bubble": {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "hash": "98541f178f2b749a",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "published_at": "2026-12-15T18:00:00Z",
       "text": ""
     },
@@ -32,7 +48,7 @@
       "title": "How Meesho lets AI clear low-risk pull requests",
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "hash": "7710b6a7d1a288fa",
-      "summary": "Built with GPT‐6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "published_at": "2026-12-15T08:00:00Z",
       "text": ""
     },
@@ -76,14 +92,6 @@
       "published_at": "2026-12-14T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "hash": "14e67125d514f824",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "published_at": "2026-12-14T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/customer-stories/mixi-codex": {
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
@@ -92,11 +100,19 @@
       "published_at": "2026-12-14T00:00:00Z",
       "text": ""
     },
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "hash": "14e67125d514f824",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "text": ""
+    },
     "https://openai.com/index/introducing-gpt-6-3-astra": {
       "title": "Introducing GPT‐6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "hash": "c14352457482a0c8",
-      "summary": "We’re introducing GPT‐6.3 Astra, our new flagship model for your hardest work.",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "published_at": "2026-12-11T19:00:00Z",
       "text": ""
     },
@@ -348,19 +364,19 @@
       "published_at": "2026-11-24T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/intentful-dots": {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "hash": "6fe55643f9bde274",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "published_at": "2026-11-24T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/customer-stories/ifood": {
       "title": "How iFood scales coding agents across 15,000 repositories",
       "url": "https://openai.com/business/customer-stories/ifood",
       "hash": "9e9ee9335fc7b859",
       "summary": "",
+      "published_at": "2026-11-24T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/intentful-dots": {
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "hash": "6fe55643f9bde274",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "published_at": "2026-11-24T00:00:00Z",
       "text": ""
     },
@@ -428,19 +444,19 @@
       "published_at": "2026-11-19T08:00:00Z",
       "text": ""
     },
+    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
+      "title": "Get started with Daybreak Blue",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "hash": "dba8a93b486b93d1",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "published_at": "2026-11-19T00:00:00Z",
+      "text": ""
+    },
     "https://openai.com/business/learn/pr-scans-demo": {
       "title": "See PR scans in action",
       "url": "https://openai.com/business/learn/pr-scans-demo",
       "hash": "477982d60b16fe6f",
       "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "published_at": "2026-11-19T00:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/business/learn/codex-security-plugin-demo": {
-      "title": "Explore the Codex Security Plugin",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "hash": "1b6781c4d6b1c963",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -452,11 +468,11 @@
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
-      "title": "Get started with Daybreak Blue",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "hash": "dba8a93b486b93d1",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "https://openai.com/business/learn/codex-security-plugin-demo": {
+      "title": "Explore the Codex Security Plugin",
+      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "hash": "1b6781c4d6b1c963",
+      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -468,19 +484,19 @@
       "published_at": "2026-11-18T10:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/sumitomo-life": {
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "hash": "65671232c2ca4690",
-      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-      "published_at": "2026-11-18T08:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/research-acceleration-jagged-frontier": {
       "title": "Research acceleration: The jagged frontier",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier",
       "hash": "9b44d35114fd82ff",
       "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
+      "published_at": "2026-11-18T08:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/sumitomo-life": {
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "hash": "65671232c2ca4690",
+      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
       "published_at": "2026-11-18T08:00:00Z",
       "text": ""
     },
@@ -500,14 +516,6 @@
       "published_at": "2026-11-18T06:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/advancing-chip-design-with-our-models": {
-      "title": "Advancing chip design with OpenAI models",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "hash": "1420ffbe27960fa4",
-      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‐V core designs, showing progress in AI-assisted chip design with GPT‐6 Astra.",
-      "published_at": "2026-11-18T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
       "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
       "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -516,11 +524,19 @@
       "published_at": "2026-11-18T00:00:00Z",
       "text": ""
     },
+    "https://openai.com/index/advancing-chip-design-with-our-models": {
+      "title": "Advancing chip design with OpenAI models",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+      "hash": "1420ffbe27960fa4",
+      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+      "published_at": "2026-11-18T00:00:00Z",
+      "text": ""
+    },
     "https://openai.com/index/introducing-gpt-6-2-astra-sol": {
       "title": "Introducing GPT-6.2 Astra and Sol",
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
       "hash": "8e8f350500f1c766",
-      "summary": "Introducing GPT‐6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
+      "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
       "published_at": "2026-11-17T17:45:00Z",
       "text": ""
     },
@@ -540,19 +556,19 @@
       "published_at": "2026-11-17T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/introducing-openai-for-chile": {
-      "title": "Introducing OpenAI for Chile",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "hash": "c88f9ef5a878730b",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "published_at": "2026-11-17T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/astra-law-6-2": {
       "title": "Astra for Law leads in legal intelligence",
       "url": "https://openai.com/index/astra-law-6-2",
       "hash": "53e7b3c6cdc05627",
       "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+      "published_at": "2026-11-17T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/introducing-openai-for-chile": {
+      "title": "Introducing OpenAI for Chile",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "hash": "c88f9ef5a878730b",
+      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
       "published_at": "2026-11-17T00:00:00Z",
       "text": ""
     },
@@ -786,22 +802,6 @@
       "hash": "e56fa395fc740d35",
       "summary": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
       "published_at": "2026-11-09T19:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/control-room": {
-      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-      "url": "https://openai.com/index/control-room",
-      "hash": "6028c1e8e04c782e",
-      "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
-      "published_at": "2026-11-09T13:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/coderabbit-codex-daybreak": {
-      "title": "CodeRabbit scales agentic software development and ships 20x more",
-      "url": "https://openai.com/index/coderabbit-codex-daybreak",
-      "hash": "6fd246b33af7d226",
-      "summary": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
-      "published_at": "2026-11-09T08:00:00Z",
       "text": ""
     }
   },
@@ -1087,7 +1087,9 @@
     "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "https://openai.com/index/the-judgement-bubble",
     "https://openai.com/index/dynamic-weird-machine-programming",
-    "https://openai.com/business/customer-stories/meesho-code-review-codex"
+    "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
   ],
   "scope": "https://openai.com/news/rss.xml|100|None"
 }

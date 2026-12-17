@@ -1,9 +1,17 @@
 {
   "source_id": "openai-python-releases",
-  "taken_at": "2026-12-16T10:13:02.848364Z",
-  "etag": "W/\"bb10b848e19d263922993e362433e2e7125ace201f314ef65835719e1e7f8767\"",
+  "taken_at": "2026-12-17T03:17:42.074923Z",
+  "etag": "W/\"20e435e79cfc1f434fd5ee746c1df6e12a513a4d1b5e9a0cce3176c2f6c543a9\"",
   "last_modified": null,
   "items": {
+    "485548534": {
+      "title": "v3.72.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
+      "hash": "e41eb391f65411ae",
+      "summary": "## [3.72.0](https://github.com/openai/openai-python/compare/v3.71.0...v3.72.0) (2026-12-16)\n### Features\n* **api:** expose agent session outcome status ([#4426](https://github.com/openai/openai-python/issues/4426)) ([43ed97a](https://github.com/openai/openai-python/commit/43ed97a9f81357944cdb16a380eeaf811767eb4c))\n* **api:** support agent session outcome commands and events ([#4435](https://github.com/openai/openai-python/issues/4435)) ([5a4c302](https://github.com/openai/openai-python/commit/5a4c3022f555750967d2f65f07c2f848db867005))",
+      "published_at": "2026-12-16T22:29:46Z",
+      "text": ""
+    },
     "484377893": {
       "title": "v3.71.0",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
@@ -235,14 +243,6 @@
       "summary": "## [3.47.0](https://github.com/openai/openai-python/compare/v3.46.0...v3.47.0) (2026-11-05)\n### Features\n* **api:** add a model option for Responses ([#4249](https://github.com/openai/openai-python/issues/4249)) ([090098f](https://github.com/openai/openai-python/commit/090098fd3f00fd46c529c4fd19edc2c762ce7a34))",
       "published_at": "2026-11-05T18:04:10Z",
       "text": ""
-    },
-    "434638564": {
-      "title": "v3.46.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.46.0",
-      "hash": "0034b46623ba7692",
-      "summary": "## [3.46.0](https://github.com/openai/openai-python/compare/v3.45.0...v3.46.0) (2026-11-05)\n### Features\n* **api:** add Australia, India, and Japan residency options ([#4246](https://github.com/openai/openai-python/issues/4246)) ([2634b87](https://github.com/openai/openai-python/commit/2634b87c2f3d31960936cb0653e662356cd138a2))\n* **api:** add GPT-6 Rosalind to the model catalog ([#4243](https://github.com/openai/openai-python/issues/4243)) ([0f8e5f3](https://github.com/openai/openai-python/commit/0f8e5f382861120809b1d149a18c744f725746a0))\n* **api:** add image complexity and GIF and SVG output…",
-      "published_at": "2026-11-05T00:55:06Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -325,7 +325,8 @@
     "482366719",
     "481867596",
     "484377893",
-    "484144526"
+    "484144526",
+    "485548534"
   ],
   "scope": "https://github.com/openai/openai-python|50|None"
 }

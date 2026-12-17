@@ -1,9 +1,17 @@
 {
   "source_id": "openai-codex-releases",
-  "taken_at": "2026-12-16T10:13:49.570579Z",
-  "etag": "W/\"3827a6f0702b66d8e6771ca11b0bf4ba298caf468011fb04cd71ad29244af7c0\"",
+  "taken_at": "2026-12-17T03:18:26.142791Z",
+  "etag": "W/\"8de39cbdff809411163068ff56d40982f0da4ac2f7439b75d78b58addf794f03\"",
   "last_modified": null,
   "items": {
+    "485724433": {
+      "title": "0.179.0-alpha.5.1 (rust-v0.179.0-alpha.5.1)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+      "hash": "50398bc0cba9bb8e",
+      "summary": "Release 0.179.0-alpha.5.1",
+      "published_at": "2026-12-17T02:05:13Z",
+      "text": ""
+    },
     "484283306": {
       "title": "0.180.0-alpha.2 (rust-v0.180.0-alpha.2)",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
@@ -34,14 +42,6 @@
       "hash": "5cfaf039f6482b3b",
       "summary": "Release 0.179.0-alpha.4",
       "published_at": "2026-12-15T16:40:51Z",
-      "text": ""
-    },
-    "482662331": {
-      "title": "0.179.0-alpha.3 (rust-v0.179.0-alpha.3)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
-      "hash": "8ed8d50738e20b79",
-      "summary": "Release 0.179.0-alpha.3",
-      "published_at": "2026-12-15T04:06:58Z",
       "text": ""
     }
   },
@@ -217,7 +217,8 @@
     "482042625",
     "484283306",
     "484170757",
-    "483942721"
+    "483942721",
+    "485724433"
   ],
   "scope": "https://github.com/openai/codex|5|None"
 }

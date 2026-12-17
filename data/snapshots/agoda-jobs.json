@@ -1,7 +1,7 @@
 {
   "source_id": "agoda-jobs",
-  "taken_at": "2026-12-16T10:13:00.204158Z",
-  "etag": "W/\"8eb054fe4de803e965d7eaf159e6882c\"",
+  "taken_at": "2026-12-17T03:17:39.866558Z",
+  "etag": "W/\"97a46bebf7f933c2ba0445f18a2a27d7\"",
   "last_modified": null,
   "items": {
     "8129477": {
@@ -76,14 +76,6 @@
       "published_at": "2026-12-03T05:17:01Z",
       "text": ""
     },
-    "8468623": {
-      "title": "Account Manager, MEA (Cairo-based)",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8468623",
-      "hash": "64cf31f6fd8cab84",
-      "summary": "",
-      "published_at": "2026-12-11T11:19:43Z",
-      "text": ""
-    },
     "8392198": {
       "title": "Account Manager (Seoul-Based)",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/8392198",
@@ -130,6 +122,14 @@
       "hash": "5c6e29cb1b58dc02",
       "summary": "",
       "published_at": "2026-08-07T07:33:59Z",
+      "text": ""
+    },
+    "8266785": {
+      "title": "Account Specialist – Gurgaon Based",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8266785",
+      "hash": "782c50aa39d4a115",
+      "summary": "",
+      "published_at": "2026-10-12T06:04:08Z",
       "text": ""
     },
     "8104953": {
@@ -498,6 +498,14 @@
       "hash": "24eb9c02fb7e4f99",
       "summary": "",
       "published_at": "2026-12-15T03:27:18Z",
+      "text": ""
+    },
+    "8418944": {
+      "title": "Backend-Heavy Full Stack Engineer Manager (Bangkok based, Relocation provided)",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8418944",
+      "hash": "24eb9c02fb7e4f99",
+      "summary": "",
+      "published_at": "2026-11-26T10:53:09Z",
       "text": ""
     },
     "6603735": {
@@ -980,6 +988,14 @@
       "published_at": "2026-09-25T02:05:08Z",
       "text": ""
     },
+    "8497362": {
+      "title": "Localization Marketing Manager, Korea & Japan (Bangkok based, relocation provided)",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8497362",
+      "hash": "c5c0718db01ca0c8",
+      "summary": "",
+      "published_at": "2026-12-17T02:33:29Z",
+      "text": ""
+    },
     "8286712": {
       "title": "Manager, B2B Communications (Booking Partner Division)",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/8286712",
@@ -1018,6 +1034,14 @@
       "hash": "752d7df3da754d9f",
       "summary": "",
       "published_at": "2026-05-28T06:58:05Z",
+      "text": ""
+    },
+    "8484232": {
+      "title": "Manager, Marketing Strategy & Analytics, Korea & Japan (Bangkok based, relocation provided)",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8484232",
+      "hash": "a79bc782ac936279",
+      "summary": "",
+      "published_at": "2026-12-17T02:33:32Z",
       "text": ""
     },
     "8472755": {
@@ -1122,6 +1146,14 @@
       "hash": "79ad218e5d8b02ad",
       "summary": "",
       "published_at": "2026-05-25T04:55:13Z",
+      "text": ""
+    },
+    "8497363": {
+      "title": "Marketing Lead, Korea & Japan Localization (Bangkok based, relocation provided)",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8497363",
+      "hash": "5c00072dc787cab0",
+      "summary": "",
+      "published_at": "2026-12-17T02:33:34Z",
       "text": ""
     },
     "8364830": {
@@ -1364,20 +1396,20 @@
       "published_at": "2026-11-05T08:23:20Z",
       "text": ""
     },
-    "8232454": {
-      "title": "Regional Manager, Operations (Based in Yokohama)",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8232454",
-      "hash": "ec8ed0bb7a443319",
-      "summary": "",
-      "published_at": "2026-09-25T03:40:32Z",
-      "text": ""
-    },
     "8352261": {
       "title": "Regional Manager, Operations (Based in Yokohama)",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/8352261",
       "hash": "ec8ed0bb7a443319",
       "summary": "",
       "published_at": "2026-11-05T08:24:48Z",
+      "text": ""
+    },
+    "8232454": {
+      "title": "Regional Manager, Operations (Based in Yokohama)",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8232454",
+      "hash": "ec8ed0bb7a443319",
+      "summary": "",
+      "published_at": "2026-09-25T03:40:32Z",
       "text": ""
     },
     "8401692": {
@@ -1962,6 +1994,14 @@
       "hash": "752a539ea90d19d2",
       "summary": "",
       "published_at": "2025-03-28T03:40:28Z",
+      "text": ""
+    },
+    "8263843": {
+      "title": "Staff Software Engineer, GenAI",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8263843",
+      "hash": "915b9e56541e6bf5",
+      "summary": "",
+      "published_at": "2026-10-08T10:26:07Z",
       "text": ""
     },
     "7388078": {
@@ -3067,7 +3107,10 @@
     "8486832",
     "8484940",
     "8486831",
-    "8475767"
+    "8475767",
+    "8497362",
+    "8484232",
+    "8497363"
   ],
   "scope": "https://boards-api.greenhouse.io/v1/boards/agoda/jobs|2000|None"
 }

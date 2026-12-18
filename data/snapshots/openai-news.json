@@ -1,9 +1,25 @@
 {
   "source_id": "openai-news",
-  "taken_at": "2026-12-17T03:18:16.912948Z",
+  "taken_at": "2026-12-18T02:25:03.942132Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://openai.com/index/global-post-election-report": {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "hash": "662c08686692680b",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "published_at": "2026-12-17T17:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/perfectted": {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "hash": "440dd01382cd57dd",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "published_at": "2026-12-17T00:00:00Z",
+      "text": ""
+    },
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -84,14 +100,6 @@
       "published_at": "2026-12-14T18:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "hash": "6d7e48c8bbed962a",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "published_at": "2026-12-14T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/customer-stories/mixi-codex": {
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
@@ -105,6 +113,14 @@
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "hash": "14e67125d514f824",
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "hash": "6d7e48c8bbed962a",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "published_at": "2026-12-14T00:00:00Z",
       "text": ""
     },
@@ -356,19 +372,19 @@
       "published_at": "2026-11-24T11:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/clay-plugins-openai": {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "hash": "3e5fd57cc25b6413",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "published_at": "2026-11-24T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/customer-stories/ifood": {
       "title": "How iFood scales coding agents across 15,000 repositories",
       "url": "https://openai.com/business/customer-stories/ifood",
       "hash": "9e9ee9335fc7b859",
       "summary": "",
+      "published_at": "2026-11-24T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/clay-plugins-openai": {
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "hash": "3e5fd57cc25b6413",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "published_at": "2026-11-24T00:00:00Z",
       "text": ""
     },
@@ -444,11 +460,11 @@
       "published_at": "2026-11-19T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
-      "title": "Get started with Daybreak Blue",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "hash": "dba8a93b486b93d1",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "https://openai.com/business/learn/deploying-daybreak-red": {
+      "title": "Deploying Daybreak Red",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "hash": "5fc578cd552354e2",
+      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -460,11 +476,11 @@
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/learn/deploying-daybreak-red": {
-      "title": "Deploying Daybreak Red",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "hash": "5fc578cd552354e2",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
+      "title": "Get started with Daybreak Blue",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "hash": "dba8a93b486b93d1",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -516,19 +532,19 @@
       "published_at": "2026-11-18T06:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "hash": "8a0d26770b095be6",
-      "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-      "published_at": "2026-11-18T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/advancing-chip-design-with-our-models": {
       "title": "Advancing chip design with OpenAI models",
       "url": "https://openai.com/index/advancing-chip-design-with-our-models",
       "hash": "1420ffbe27960fa4",
       "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+      "published_at": "2026-11-18T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
+      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "hash": "8a0d26770b095be6",
+      "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
       "published_at": "2026-11-18T00:00:00Z",
       "text": ""
     },
@@ -556,19 +572,19 @@
       "published_at": "2026-11-17T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/astra-law-6-2": {
-      "title": "Astra for Law leads in legal intelligence",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "hash": "53e7b3c6cdc05627",
-      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "published_at": "2026-11-17T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/introducing-openai-for-chile": {
       "title": "Introducing OpenAI for Chile",
       "url": "https://openai.com/index/introducing-openai-for-chile",
       "hash": "c88f9ef5a878730b",
       "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+      "published_at": "2026-11-17T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/astra-law-6-2": {
+      "title": "Astra for Law leads in legal intelligence",
+      "url": "https://openai.com/index/astra-law-6-2",
+      "hash": "53e7b3c6cdc05627",
+      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
       "published_at": "2026-11-17T00:00:00Z",
       "text": ""
     },
@@ -620,19 +636,19 @@
       "published_at": "2026-11-16T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/advancing-computer-use-for-healthcare-teams": {
-      "title": "Advancing computer-use agents for healthcare teams",
-      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "hash": "9ef84f7bc10afa4e",
-      "summary": "",
-      "published_at": "2026-11-16T06:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
       "title": "More ways to move care forward with ChatGPT for Healthcare",
       "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
       "hash": "a04ed517ae530484",
       "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
+      "published_at": "2026-11-16T06:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/advancing-computer-use-for-healthcare-teams": {
+      "title": "Advancing computer-use agents for healthcare teams",
+      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "hash": "9ef84f7bc10afa4e",
+      "summary": "",
       "published_at": "2026-11-16T06:00:00Z",
       "text": ""
     },
@@ -786,22 +802,6 @@
       "hash": "f01fd386837d4c6d",
       "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
       "published_at": "2026-11-10T07:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/cogent-security": {
-      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "url": "https://openai.com/index/cogent-security",
-      "hash": "ee30dbed10b81533",
-      "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-      "published_at": "2026-11-10T00:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/chatgpt-enterprise-aws-marketplace": {
-      "title": "ChatGPT Enterprise now available in AWS Marketplace",
-      "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "hash": "e56fa395fc740d35",
-      "summary": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
-      "published_at": "2026-11-09T19:00:00Z",
       "text": ""
     }
   },
@@ -1089,7 +1089,9 @@
     "https://openai.com/index/dynamic-weird-machine-programming",
     "https://openai.com/business/customer-stories/meesho-code-review-codex",
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "https://openai.com/index/global-post-election-report",
+    "https://openai.com/business/customer-stories/perfectted"
   ],
   "scope": "https://openai.com/news/rss.xml|100|None"
 }

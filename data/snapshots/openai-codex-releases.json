@@ -1,9 +1,33 @@
 {
   "source_id": "openai-codex-releases",
-  "taken_at": "2026-12-17T03:18:26.142791Z",
-  "etag": "W/\"8de39cbdff809411163068ff56d40982f0da4ac2f7439b75d78b58addf794f03\"",
+  "taken_at": "2026-12-18T02:25:21.886371Z",
+  "etag": "W/\"fc05285e5141fb05e62d8c29370c76c4f30f1220b528a26bd82f25a31ba9a330\"",
   "last_modified": null,
   "items": {
+    "487135826": {
+      "title": "0.179.0 (rust-v0.179.0)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "hash": "e7642c57ab822aa7",
+      "summary": "## New Features\n- Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006)\n- Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667)\n- Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029)\n- Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294)\n- Expand individual commands within grouped transcript entries. (#68270)\n- Autocomplete MCP server names when…",
+      "published_at": "2026-12-17T22:51:58Z",
+      "text": ""
+    },
+    "487065242": {
+      "title": "0.180.0-alpha.3 (rust-v0.180.0-alpha.3)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+      "hash": "5e352afb5f1837b2",
+      "summary": "Release 0.180.0-alpha.3",
+      "published_at": "2026-12-17T21:39:44Z",
+      "text": ""
+    },
+    "486925875": {
+      "title": "0.179.0-alpha.5.2 (rust-v0.179.0-alpha.5.2)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
+      "hash": "8a76c2bcab364f44",
+      "summary": "Release 0.179.0-alpha.5.2",
+      "published_at": "2026-12-17T19:41:19Z",
+      "text": ""
+    },
     "485724433": {
       "title": "0.179.0-alpha.5.1 (rust-v0.179.0-alpha.5.1)",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
@@ -18,30 +42,6 @@
       "hash": "39139c6d7df0de9e",
       "summary": "Release 0.180.0-alpha.2",
       "published_at": "2026-12-16T04:53:59Z",
-      "text": ""
-    },
-    "484170757": {
-      "title": "0.179.0-alpha.5 (rust-v0.179.0-alpha.5)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5",
-      "hash": "45c2318c566abbca",
-      "summary": "Release 0.179.0-alpha.5",
-      "published_at": "2026-12-16T02:26:00Z",
-      "text": ""
-    },
-    "483942721": {
-      "title": "0.178.0 (rust-v0.178.0)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
-      "hash": "9c8a00f41c2cfa27",
-      "summary": "## New Features\n- New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing your saved default. (#67276, #67370, #67380)\n- In supported chats, run `/goal` on its own, then send your task. Use `/persistent` to toggle Persistent mode and `Tab` to steer the current turn, even while it sleeps. (#67312, #67313, #67314, #67315)\n- Windows users can now open Cloud chats through the experimental `/agents` integration. In Cloud chats, type `$` to choose uploaded skills, built-in ChatGPT skills, or sk…",
-      "published_at": "2026-12-15T22:13:51Z",
-      "text": ""
-    },
-    "483553509": {
-      "title": "0.179.0-alpha.4 (rust-v0.179.0-alpha.4)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
-      "hash": "5cfaf039f6482b3b",
-      "summary": "Release 0.179.0-alpha.4",
-      "published_at": "2026-12-15T16:40:51Z",
       "text": ""
     }
   },
@@ -218,7 +218,10 @@
     "484283306",
     "484170757",
     "483942721",
-    "485724433"
+    "485724433",
+    "487135826",
+    "487065242",
+    "486925875"
   ],
   "scope": "https://github.com/openai/codex|5|None"
 }

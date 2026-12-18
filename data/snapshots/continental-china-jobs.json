@@ -1,9 +1,17 @@
 {
   "source_id": "continental-china-jobs",
-  "taken_at": "2026-12-16T10:12:51.695300Z",
+  "taken_at": "2026-12-18T02:23:58.409939Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "744000167626919": {
+      "title": "Tire Development Engineer",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000167626919",
+      "hash": "adef29e83f81385d",
+      "summary": "",
+      "published_at": "2026-12-17T09:38:56.748000Z",
+      "text": ""
+    },
     "744000167356779": {
       "title": "CN_Sales Representative_Hubei",
       "url": "https://jobs.smartrecruiters.com/Continental/744000167356779",
@@ -266,7 +274,8 @@
     "744000165930019",
     "744000166866509",
     "744000167356779",
-    "744000167356769"
+    "744000167356769",
+    "744000167626919"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/Continental/postings?limit=100&country=cn|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

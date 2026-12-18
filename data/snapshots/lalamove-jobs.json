@@ -1,7 +1,7 @@
 {
   "source_id": "lalamove-jobs",
-  "taken_at": "2026-12-17T03:17:37.789007Z",
-  "etag": "W/\"1109f9-WsID0T/vI4QXHlsdJQgQFeLtcMQ\"",
+  "taken_at": "2026-12-18T02:24:05.110474Z",
+  "etag": "W/\"116f05-9pj716EMAlLgIu5sNm05MrwV8/Y\"",
   "last_modified": null,
   "items": {
     "8b1e674f-4b04-4bbc-9564-dcf235b37f60": {
@@ -276,6 +276,14 @@
       "published_at": "2026-07-27T08:12:58.774000Z",
       "text": ""
     },
+    "b495aa45-8985-442d-a634-774f5f0bf95e": {
+      "title": "Customer Support Coordinator (Hourly Rated, Work From Home)",
+      "url": "https://jobs.lever.co/lalamove/b495aa45-8985-442d-a634-774f5f0bf95e",
+      "hash": "2d25eb6c0ad06182",
+      "summary": "",
+      "published_at": "2026-12-17T06:57:40.137000Z",
+      "text": ""
+    },
     "a3d25575-3974-44cc-8e91-0a9508e02fc2": {
       "title": "Data Analyst, Marketing",
       "url": "https://jobs.lever.co/lalamove/a3d25575-3974-44cc-8e91-0a9508e02fc2",
@@ -452,6 +460,14 @@
       "published_at": "2026-10-27T15:11:23.751000Z",
       "text": ""
     },
+    "bbddbcc7-96f9-4f0d-b349-3ec3c7b53e0e": {
+      "title": "Driver Operations Manager",
+      "url": "https://jobs.lever.co/lalamove/bbddbcc7-96f9-4f0d-b349-3ec3c7b53e0e",
+      "hash": "46a90678ee23391c",
+      "summary": "",
+      "published_at": "2026-04-01T14:38:29.652000Z",
+      "text": ""
+    },
     "44768093-a8d6-4f28-a3e7-99c3d3105c87": {
       "title": "Driver Support Partner",
       "url": "https://jobs.lever.co/lalamove/44768093-a8d6-4f28-a3e7-99c3d3105c87",
@@ -626,6 +642,14 @@
       "hash": "ea2cee4f1ba48c49",
       "summary": "",
       "published_at": "2026-02-13T06:08:34.759000Z",
+      "text": ""
+    },
+    "1a9ab2c6-5d21-4187-87ef-f28eb702f0d8": {
+      "title": "Manager, Pricing Strategy",
+      "url": "https://jobs.lever.co/lalamove/1a9ab2c6-5d21-4187-87ef-f28eb702f0d8",
+      "hash": "bd63819fe9382a8b",
+      "summary": "",
+      "published_at": "2026-12-17T03:41:25.210000Z",
       "text": ""
     },
     "9053e477-835b-40ac-9fd9-52411b63edd4": {
@@ -1332,7 +1356,10 @@
     "2eb47ef4-fde8-4f0d-8f70-e3abcf282294",
     "689ee57b-0278-44f1-a78d-22e26c2c84c7",
     "be4022dd-0fda-4b90-a286-a35f183891be",
-    "d535cb64-c869-4b88-9864-03416cb9ec23"
+    "d535cb64-c869-4b88-9864-03416cb9ec23",
+    "b495aa45-8985-442d-a634-774f5f0bf95e",
+    "bbddbcc7-96f9-4f0d-b349-3ec3c7b53e0e",
+    "1a9ab2c6-5d21-4187-87ef-f28eb702f0d8"
   ],
   "scope": "https://api.lever.co/v0/postings/lalamove?mode=json|2000|None"
 }

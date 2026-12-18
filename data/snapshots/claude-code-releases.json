@@ -1,9 +1,17 @@
 {
   "source_id": "claude-code-releases",
-  "taken_at": "2026-12-17T03:17:41.369593Z",
-  "etag": "W/\"b8d32965e1e591e595cd6621e3c69c4de545d64470341cebaa816649b7f0f100\"",
+  "taken_at": "2026-12-18T02:24:08.707313Z",
+  "etag": "W/\"33988619432f08b727dbba20cd60897ce1abb3edce6abb463f17d6c6d6b74a69\"",
   "last_modified": null,
   "items": {
+    "486557951": {
+      "title": "v2.1.352",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "hash": "641248ccf5ffe0fc",
+      "summary": "## What's changed\n- Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request\n- Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`\n- Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options\n- Added tabs to `/diff` for your session's repositories, such a…",
+      "published_at": "2026-12-17T18:35:15Z",
+      "text": ""
+    },
     "485550228": {
       "title": "v2.1.351",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
@@ -235,14 +243,6 @@
       "summary": "## What's changed\n- Added a warning to `/schedule` when a new cloud scheduled task gets connectors you did not ask for, with how to remove them\n- Added a check that asks before a web or shell tool call sends your account email address to the network\n- Added `onFailure: \"block\"` for Agent SDK hook callbacks, so a callback that fails blocks the action instead of letting it run\n- Added a notice in Claude Desktop's Code tab when your organization's remote managed settings haven't loaded for the session, and another once they do\n- Added a notice when auto mode's check has no answer for a subagent'…",
       "published_at": "2026-11-03T01:25:46Z",
       "text": ""
-    },
-    "429617179": {
-      "title": "v2.1.316",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.316",
-      "hash": "fe94e88254b0b019",
-      "summary": "## What's changed\n- Added `CLAUDE_CODE_DISABLE_ULTRATHINK`, which turns the `ultrathink` keyword off\n- Added pooled group budgets to the Claude apps gateway: one monthly budget that a group's members share, on top of each member's own limit, set with `pooled_budget` on the spend limits admin API\n- Added `CLAUDE_CODE_DISABLE_LOOPED_CROSS_CERT_DROP` to keep system cross-certificates that certify each other in a loop, for servers whose private CA needs one\n- Added `CLAUDE_CODE_SUBAGENT_EFFORT` to set the effort level subagents run at when nothing else names one, instead of inheriting the session…",
-      "published_at": "2026-10-31T01:01:35Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -320,7 +320,8 @@
     "483562779",
     "485550228",
     "485282831",
-    "484975428"
+    "484975428",
+    "486557951"
   ],
   "scope": "https://github.com/anthropics/claude-code|50|None"
 }

@@ -1,9 +1,25 @@
 {
   "source_id": "openai-status",
-  "taken_at": "2026-12-16T10:13:52.330759Z",
+  "taken_at": "2026-12-18T02:25:25.465536Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://status.openai.com//incidents/01MA37A2APHTRAC9CNQQN6MNJP": {
+      "title": "Issue creating new support requests",
+      "url": "https://status.openai.com//incidents/01MA37A2APHTRAC9CNQQN6MNJP",
+      "hash": "b1b29ef07e189112",
+      "summary": "Status: Monitoring New support requests are being processed again. We continue to monitor service stability and investigate the impact on requests submitted during the disruption.\nResponse times may be longer than usual. We will provide further updates as more information becomes available.",
+      "published_at": "2026-12-18T02:16:33Z",
+      "text": ""
+    },
+    "https://status.openai.com//incidents/01MA2FKGW2GF5JCKBP5WPB5PNC": {
+      "title": "Elevated errors with ChatGPT conversations",
+      "url": "https://status.openai.com//incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+      "hash": "1b29250baf11f64f",
+      "summary": "Status: Resolved All affected services are operating normally again. Affected components Conversations (Operational)",
+      "published_at": "2026-12-17T18:25:41Z",
+      "text": ""
+    },
     "https://status.openai.com//incidents/01M9XP3AVEKE64AMNNWTR9T4TC": {
       "title": "Some private plugin skills may not load in ChatGPT",
       "url": "https://status.openai.com//incidents/01M9XP3AVEKE64AMNNWTR9T4TC",
@@ -387,22 +403,6 @@
       "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Plugins (Operational)",
       "published_at": "2026-10-23T23:43:22Z",
       "text": ""
-    },
-    "https://status.openai.com//incidents/01M5NAR5GZC5M7D0S7AQ6CGEEN": {
-      "title": "Help Center Chat Support Degraded",
-      "url": "https://status.openai.com//incidents/01M5NAR5GZC5M7D0S7AQ6CGEEN",
-      "hash": "fc89ac3d25de8fe3",
-      "summary": "Status: Resolved All impacted services have now fully recovered.",
-      "published_at": "2026-10-23T22:02:57Z",
-      "text": ""
-    },
-    "https://status.openai.com//incidents/01M5KDJ4079XQTZDSRX40NMN6H": {
-      "title": "Delays in customer support responses",
-      "url": "https://status.openai.com//incidents/01M5KDJ4079XQTZDSRX40NMN6H",
-      "hash": "bc6e16fe5dfe3091",
-      "summary": "Status: Resolved All impacted services have now fully recovered.",
-      "published_at": "2026-10-23T05:58:06Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -518,7 +518,9 @@
     "https://status.openai.com//incidents/01M9VJT5YX934SDTK57YZT3N62",
     "https://status.openai.com//incidents/01M9VE1PE09RNXST33PT0ZTXPT",
     "https://status.openai.com//incidents/01M9VARJQ2DT0ARA9MM5PCSP4H",
-    "https://status.openai.com//incidents/01M9XP3AVEKE64AMNNWTR9T4TC"
+    "https://status.openai.com//incidents/01M9XP3AVEKE64AMNNWTR9T4TC",
+    "https://status.openai.com//incidents/01MA37A2APHTRAC9CNQQN6MNJP",
+    "https://status.openai.com//incidents/01MA2FKGW2GF5JCKBP5WPB5PNC"
   ],
   "scope": "https://status.openai.com/feed.rss|50|None"
 }

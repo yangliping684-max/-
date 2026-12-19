@@ -1,9 +1,33 @@
 {
   "source_id": "openai-python-releases",
-  "taken_at": "2026-12-18T02:24:09.296422Z",
-  "etag": "W/\"9480d386042dcfc035133ba04e5ada92959af187a737efe6cf7a2d0c431de1b8\"",
+  "taken_at": "2026-12-19T02:15:52.606064Z",
+  "etag": "W/\"18a0b3fb991670ea141e0eda8baf9f40310f6aae36318dd705ce231532825bc7\"",
   "last_modified": null,
   "items": {
+    "488514638": {
+      "title": "v3.74.1",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
+      "hash": "5d3255b86b7bd333",
+      "summary": "## [3.74.1](https://github.com/openai/openai-python/compare/v3.74.0...v3.74.1) (2026-12-18)\n### Performance Improvements\n* avoid copying growing text while draining Responses streams ([#4495](https://github.com/openai/openai-python/issues/4495)) ([0512170](https://github.com/openai/openai-python/commit/0512170184dd7b40a053c1330949388dbce9fd60))\n* avoid copying unused initial WebSocket metadata ([#4501](https://github.com/openai/openai-python/issues/4501)) ([a142b53](https://github.com/openai/openai-python/commit/a142b53ef29695e4023ef15cf723e4445c664660))\n* avoid importing NumPy for the first…",
+      "published_at": "2026-12-18T21:48:54Z",
+      "text": ""
+    },
+    "488219573": {
+      "title": "v3.74.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
+      "hash": "06f1ce16005d9ade",
+      "summary": "## [3.74.0](https://github.com/openai/openai-python/compare/v3.73.0...v3.74.0) (2026-12-18)\n### Features\n* **api:** add Live speech eagerness, audio delegation and WebRTC video ([#4469](https://github.com/openai/openai-python/issues/4469)) ([e5c61a9](https://github.com/openai/openai-python/commit/e5c61a964e4c0a20a5018d2bbdc1d17c220ed327))\n* **api:** support Responses tool updates and preserve replayed fields ([#4459](https://github.com/openai/openai-python/issues/4459)) ([1675455](https://github.com/openai/openai-python/commit/16754553ca4abc146c08a5be9e64ce29d44bda0c))\n* **examples:** share e…",
+      "published_at": "2026-12-18T17:09:18Z",
+      "text": ""
+    },
+    "487357700": {
+      "title": "v3.73.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
+      "hash": "6dbedbb3f87c9ac7",
+      "summary": "## [3.73.0](https://github.com/openai/openai-python/compare/v3.72.0...v3.73.0) (2026-12-18)\n### Features\n* **api:** support audio in Responses tool results ([#4461](https://github.com/openai/openai-python/issues/4461)) ([563d025](https://github.com/openai/openai-python/commit/563d025d4042686d7bde53a8360a40bc891c2d51))\n### Bug Fixes\n* check that an upload can be replayed before retrying a 401 ([#4441](https://github.com/openai/openai-python/issues/4441)) ([cd844ea](https://github.com/openai/openai-python/commit/cd844ea3b1b1334aa7003d5367dbe5d39fe99fcb))\n* close paused async stream readers befo…",
+      "published_at": "2026-12-18T03:37:56Z",
+      "text": ""
+    },
     "485548534": {
       "title": "v3.72.0",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
@@ -219,30 +243,6 @@
       "summary": "## [3.50.0](https://github.com/openai/openai-python/compare/v3.49.0...v3.50.0) (2026-11-12)\n### Features\n* **api:** expose reasoning input transformations on responses ([#4268](https://github.com/openai/openai-python/issues/4268)) ([734f75b](https://github.com/openai/openai-python/commit/734f75b5219da0fd74b24afefae81c71af81fcf6))\n### Chores\n* **deps:** bump astral-sh/setup-uv from 10.3.0 to 10.3.3 ([#4261](https://github.com/openai/openai-python/issues/4261)) ([0ebd006](https://github.com/openai/openai-python/commit/0ebd00647f6088fb100b03440c6c4554bbab549d))\n### Documentation\n* simplify revie…",
       "published_at": "2026-11-12T19:26:07Z",
       "text": ""
-    },
-    "440028679": {
-      "title": "v3.49.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.49.0",
-      "hash": "0096ee3dcf6da609",
-      "summary": "## [3.49.0](https://github.com/openai/openai-python/compare/v3.48.0...v3.49.0) (2026-11-10)\n### Features\n* **api:** add typed async function tools ([#4264](https://github.com/openai/openai-python/issues/4264)) ([ea07983](https://github.com/openai/openai-python/commit/ea07983f796144835ab3f2cad38fdca04c997a0e))\n### Bug Fixes\n* encode microphone recordings as valid PCM WAV ([#3900](https://github.com/openai/openai-python/issues/3900)) ([13c000d](https://github.com/openai/openai-python/commit/13c000d1f32c1e3e3c4b3e16bc6b956dfd4f5216))",
-      "published_at": "2026-11-10T06:47:04Z",
-      "text": ""
-    },
-    "439355151": {
-      "title": "v3.48.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.48.0",
-      "hash": "d32d0e21facbd81a",
-      "summary": "## [3.48.0](https://github.com/openai/openai-python/compare/v3.47.0...v3.48.0) (2026-11-09)\n### Features\n* **api:** add stream options for agent sessions ([#4251](https://github.com/openai/openai-python/issues/4251)) ([c6fc264](https://github.com/openai/openai-python/commit/c6fc264689d384d5caec150fafa1a9567c4a3f56))\n* **api:** recognize gpt-6-rosalind in beta Responses ([#4257](https://github.com/openai/openai-python/issues/4257)) ([3774b7e](https://github.com/openai/openai-python/commit/3774b7ed775b4bff99b45ef961c5d1f6c82b8e99))\n### Chores\n* **api:** retain agent scheduling support ([#4255](…",
-      "published_at": "2026-11-09T16:12:58Z",
-      "text": ""
-    },
-    "435545053": {
-      "title": "v3.47.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.47.0",
-      "hash": "23db171442581f24",
-      "summary": "## [3.47.0](https://github.com/openai/openai-python/compare/v3.46.0...v3.47.0) (2026-11-05)\n### Features\n* **api:** add a model option for Responses ([#4249](https://github.com/openai/openai-python/issues/4249)) ([090098f](https://github.com/openai/openai-python/commit/090098fd3f00fd46c529c4fd19edc2c762ce7a34))",
-      "published_at": "2026-11-05T18:04:10Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -326,7 +326,10 @@
     "481867596",
     "484377893",
     "484144526",
-    "485548534"
+    "485548534",
+    "488514638",
+    "488219573",
+    "487357700"
   ],
   "scope": "https://github.com/openai/openai-python|50|None"
 }

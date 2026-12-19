@@ -1,9 +1,73 @@
 {
   "source_id": "bosch-china-jobs",
-  "taken_at": "2026-12-18T02:24:20.083706Z",
+  "taken_at": "2026-12-19T02:16:01.348902Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "744000167828427": {
+      "title": "Process Manager_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167828427",
+      "hash": "31909e297c5b3ec3",
+      "summary": "",
+      "published_at": "2026-12-18T08:53:11.703000Z",
+      "text": ""
+    },
+    "744000167826090": {
+      "title": "Mechanical Design Engineer_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167826090",
+      "hash": "2cc3cc58ee1f8914",
+      "summary": "",
+      "published_at": "2026-12-18T08:37:28.856000Z",
+      "text": ""
+    },
+    "744000167818780": {
+      "title": "电机应用层软件开发工程师_BCSC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167818780",
+      "hash": "8fb6c45238747920",
+      "summary": "",
+      "published_at": "2026-12-18T07:54:55.686000Z",
+      "text": ""
+    },
+    "744000167811419": {
+      "title": "Marketing & Business Strategy Manager_BMG",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167811419",
+      "hash": "a162fc7cafc69701",
+      "summary": "",
+      "published_at": "2026-12-18T06:43:01.626000Z",
+      "text": ""
+    },
+    "744000167810699": {
+      "title": "I4.0 Physical Logistic Engineer_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167810699",
+      "hash": "e30df27c9408562d",
+      "summary": "",
+      "published_at": "2026-12-18T06:31:23.383000Z",
+      "text": ""
+    },
+    "744000167807024": {
+      "title": "Project Purchasing Buyer (Electronics)_ M",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167807024",
+      "hash": "8b1d7d5aaf6a1959",
+      "summary": "",
+      "published_at": "2026-12-18T05:43:36.314000Z",
+      "text": ""
+    },
+    "744000167798539": {
+      "title": "CFD与热管理工程师_PT",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167798539",
+      "hash": "219ee8f17d993889",
+      "summary": "",
+      "published_at": "2026-12-18T02:49:05.404000Z",
+      "text": ""
+    },
+    "744000167798379": {
+      "title": "物流项目工程师Logistics Project Engineer_EM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167798379",
+      "hash": "9a22c0948e6bb8e7",
+      "summary": "",
+      "published_at": "2026-12-18T02:44:18.319000Z",
+      "text": ""
+    },
     "744000167796430": {
       "title": "Buyer",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167796430",
@@ -2618,14 +2682,6 @@
       "hash": "03bb179b202e9d5a",
       "summary": "",
       "published_at": "2026-10-15T06:37:01.401000Z",
-      "text": ""
-    },
-    "744000155658549": {
-      "title": "Strategic component management_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155658549",
-      "hash": "2a85f4327d58268b",
-      "summary": "",
-      "published_at": "2026-10-15T03:04:39.909000Z",
       "text": ""
     },
     "744000155657399": {
@@ -12616,7 +12672,15 @@
     "744000167615263",
     "744000167611959",
     "744000167603439",
-    "744000167594289"
+    "744000167594289",
+    "744000167828427",
+    "744000167826090",
+    "744000167818780",
+    "744000167811419",
+    "744000167810699",
+    "744000167807024",
+    "744000167798539",
+    "744000167798379"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?country=cn&limit=100|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

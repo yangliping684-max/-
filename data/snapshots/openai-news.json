@@ -1,9 +1,65 @@
 {
   "source_id": "openai-news",
-  "taken_at": "2026-12-18T02:25:03.942132Z",
+  "taken_at": "2026-12-19T02:16:28.031985Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://openai.com/index/human-oversight-of-ai-research": {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "hash": "4cf4aab2f38c6131",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "published_at": "2026-12-18T11:30:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/how-we-built-intelligent-ui": {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "hash": "8c6fd8a785c0e6ca",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "published_at": "2026-12-18T08:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/introducing-gpt-live-1-2": {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "hash": "6d53204b2ca1f0b3",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "published_at": "2026-12-18T08:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "hash": "06b2992e13f51597",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "published_at": "2026-12-18T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/qodo": {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "hash": "6a2ec912fb546f10",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "published_at": "2026-12-18T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/market-beyond-your-means": {
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "hash": "125056ca54cef992",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "published_at": "2026-12-18T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/faster-inference-with-etched": {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "hash": "2fa41107b5d0472c",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "published_at": "2026-12-18T00:00:00Z",
+      "text": ""
+    },
     "https://openai.com/index/global-post-election-report": {
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
@@ -108,19 +164,19 @@
       "published_at": "2026-12-14T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "hash": "14e67125d514f824",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "published_at": "2026-12-14T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "hash": "6d7e48c8bbed962a",
       "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "hash": "14e67125d514f824",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "published_at": "2026-12-14T00:00:00Z",
       "text": ""
     },
@@ -460,14 +516,6 @@
       "published_at": "2026-11-19T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/learn/deploying-daybreak-red": {
-      "title": "Deploying Daybreak Red",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "hash": "5fc578cd552354e2",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "published_at": "2026-11-19T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/learn/pr-scans-demo": {
       "title": "See PR scans in action",
       "url": "https://openai.com/business/learn/pr-scans-demo",
@@ -476,11 +524,11 @@
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
-      "title": "Get started with Daybreak Blue",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "hash": "dba8a93b486b93d1",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "https://openai.com/business/learn/deploying-daybreak-red": {
+      "title": "Deploying Daybreak Red",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "hash": "5fc578cd552354e2",
+      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -492,6 +540,14 @@
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
+    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
+      "title": "Get started with Daybreak Blue",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "hash": "dba8a93b486b93d1",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "published_at": "2026-11-19T00:00:00Z",
+      "text": ""
+    },
     "https://openai.com/index/the-silent-consensus": {
       "title": "The silent consensus",
       "url": "https://openai.com/index/the-silent-consensus",
@@ -500,19 +556,19 @@
       "published_at": "2026-11-18T10:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/research-acceleration-jagged-frontier": {
-      "title": "Research acceleration: The jagged frontier",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "hash": "9b44d35114fd82ff",
-      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-      "published_at": "2026-11-18T08:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/customer-stories/sumitomo-life": {
       "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
       "url": "https://openai.com/business/customer-stories/sumitomo-life",
       "hash": "65671232c2ca4690",
       "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
+      "published_at": "2026-11-18T08:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/research-acceleration-jagged-frontier": {
+      "title": "Research acceleration: The jagged frontier",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+      "hash": "9b44d35114fd82ff",
+      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
       "published_at": "2026-11-18T08:00:00Z",
       "text": ""
     },
@@ -532,19 +588,19 @@
       "published_at": "2026-11-18T06:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/advancing-chip-design-with-our-models": {
-      "title": "Advancing chip design with OpenAI models",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "hash": "1420ffbe27960fa4",
-      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-      "published_at": "2026-11-18T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
       "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
       "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
       "hash": "8a0d26770b095be6",
       "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+      "published_at": "2026-11-18T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/advancing-chip-design-with-our-models": {
+      "title": "Advancing chip design with OpenAI models",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+      "hash": "1420ffbe27960fa4",
+      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
       "published_at": "2026-11-18T00:00:00Z",
       "text": ""
     },
@@ -746,62 +802,6 @@
       "hash": "27c1e53b54f6584c",
       "summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
       "published_at": "2026-11-12T00:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/chatgpt-plus-for-veterans": {
-      "title": "ChatGPT Plus for veterans and servicemembers",
-      "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-      "hash": "2439130732000ea3",
-      "summary": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
-      "published_at": "2026-11-11T08:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/jiostar-vijay-seshadri": {
-      "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-      "url": "https://openai.com/index/jiostar-vijay-seshadri",
-      "hash": "ca6053f9c26090d8",
-      "summary": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
-      "published_at": "2026-11-11T00:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life": {
-      "title": "Helping caregivers use AI in everyday life",
-      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "hash": "b8994d9422116858",
-      "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-      "published_at": "2026-11-10T12:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/introducing-businesses-chatgpt": {
-      "title": "Introducing Businesses in ChatGPT",
-      "url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "hash": "d20b517c9f9ab5bb",
-      "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-      "published_at": "2026-11-10T10:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/closing-ai-guidance-gap-education": {
-      "title": "Closing the AI guidance gap in education",
-      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-      "hash": "ddea87927910743d",
-      "summary": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-      "published_at": "2026-11-10T09:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/singapore-airlines-travel-work": {
-      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "url": "https://openai.com/index/singapore-airlines-travel-work",
-      "hash": "250eeb7f81690407",
-      "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-      "published_at": "2026-11-10T08:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/ai-effect-on-freelance-work": {
-      "title": "Work at the Frontier: AI’s effect on freelance work",
-      "url": "https://openai.com/index/ai-effect-on-freelance-work",
-      "hash": "f01fd386837d4c6d",
-      "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-      "published_at": "2026-11-10T07:00:00Z",
       "text": ""
     }
   },
@@ -1091,7 +1091,14 @@
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
     "https://openai.com/index/global-post-election-report",
-    "https://openai.com/business/customer-stories/perfectted"
+    "https://openai.com/business/customer-stories/perfectted",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://openai.com/index/how-we-built-intelligent-ui",
+    "https://openai.com/index/introducing-gpt-live-1-2",
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "https://openai.com/business/customer-stories/qodo",
+    "https://openai.com/index/market-beyond-your-means",
+    "https://openai.com/index/faster-inference-with-etched"
   ],
   "scope": "https://openai.com/news/rss.xml|100|None"
 }

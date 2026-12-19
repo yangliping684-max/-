@@ -1,47 +1,47 @@
 {
   "source_id": "openai-codex-releases",
-  "taken_at": "2026-12-18T02:25:21.886371Z",
-  "etag": "W/\"fc05285e5141fb05e62d8c29370c76c4f30f1220b528a26bd82f25a31ba9a330\"",
+  "taken_at": "2026-12-19T02:16:37.368199Z",
+  "etag": "W/\"7b9f15fc9404007a6ab130c2a64a5999774c965f4ccdd00c1dc9df20fcf506b1\"",
   "last_modified": null,
   "items": {
+    "488539147": {
+      "title": "0.180.0-alpha.8 (rust-v0.180.0-alpha.8)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+      "hash": "50b830cc1e754b79",
+      "summary": "Release 0.180.0-alpha.8",
+      "published_at": "2026-12-18T22:17:00Z",
+      "text": ""
+    },
+    "488249670": {
+      "title": "0.180.0-alpha.7 (rust-v0.180.0-alpha.7)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+      "hash": "2ee053eee111f476",
+      "summary": "Release 0.180.0-alpha.7",
+      "published_at": "2026-12-18T17:34:19Z",
+      "text": ""
+    },
+    "487386644": {
+      "title": "0.180.0-alpha.5 (rust-v0.180.0-alpha.5)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
+      "hash": "4da29627d1794f98",
+      "summary": "Release 0.180.0-alpha.5",
+      "published_at": "2026-12-18T04:19:12Z",
+      "text": ""
+    },
+    "487378190": {
+      "title": "0.180.0-alpha.4 (rust-v0.180.0-alpha.4)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+      "hash": "2d2d3ab510dd03d3",
+      "summary": "Release 0.180.0-alpha.4",
+      "published_at": "2026-12-18T04:07:15Z",
+      "text": ""
+    },
     "487135826": {
       "title": "0.179.0 (rust-v0.179.0)",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
       "hash": "e7642c57ab822aa7",
       "summary": "## New Features\n- Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006)\n- Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667)\n- Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029)\n- Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294)\n- Expand individual commands within grouped transcript entries. (#68270)\n- Autocomplete MCP server names when…",
       "published_at": "2026-12-17T22:51:58Z",
-      "text": ""
-    },
-    "487065242": {
-      "title": "0.180.0-alpha.3 (rust-v0.180.0-alpha.3)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
-      "hash": "5e352afb5f1837b2",
-      "summary": "Release 0.180.0-alpha.3",
-      "published_at": "2026-12-17T21:39:44Z",
-      "text": ""
-    },
-    "486925875": {
-      "title": "0.179.0-alpha.5.2 (rust-v0.179.0-alpha.5.2)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
-      "hash": "8a76c2bcab364f44",
-      "summary": "Release 0.179.0-alpha.5.2",
-      "published_at": "2026-12-17T19:41:19Z",
-      "text": ""
-    },
-    "485724433": {
-      "title": "0.179.0-alpha.5.1 (rust-v0.179.0-alpha.5.1)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
-      "hash": "50398bc0cba9bb8e",
-      "summary": "Release 0.179.0-alpha.5.1",
-      "published_at": "2026-12-17T02:05:13Z",
-      "text": ""
-    },
-    "484283306": {
-      "title": "0.180.0-alpha.2 (rust-v0.180.0-alpha.2)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
-      "hash": "39139c6d7df0de9e",
-      "summary": "Release 0.180.0-alpha.2",
-      "published_at": "2026-12-16T04:53:59Z",
       "text": ""
     }
   },
@@ -221,7 +221,11 @@
     "485724433",
     "487135826",
     "487065242",
-    "486925875"
+    "486925875",
+    "488539147",
+    "488249670",
+    "487386644",
+    "487378190"
   ],
   "scope": "https://github.com/openai/codex|5|None"
 }

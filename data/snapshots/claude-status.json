@@ -1,9 +1,17 @@
 {
   "source_id": "claude-status",
-  "taken_at": "2026-12-18T02:25:22.669433Z",
-  "etag": "W/\"cbbcebecb98bcf23efe1702c8789819c\"",
+  "taken_at": "2026-12-19T02:16:38.126411Z",
+  "etag": "W/\"91e790214b8aeb5ed3896b18f762f27c\"",
   "last_modified": null,
   "items": {
+    "https://status.claude.com/incidents/2bh29nlrjdcv": {
+      "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+      "url": "https://status.claude.com/incidents/2bh29nlrjdcv",
+      "hash": "8ce569b80e605059",
+      "summary": "Dec 18 , 15:59 UTC Resolved - The issue affecting Claude Fable 5.2 and Claude Mythos 5.2 has been resolved. Impact occurred from 07:08 PT / 15:08 UTC to 07:27 PT / 15:27 UTC. Dec 18 , 15:32 UTC Monitoring - A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery. Dec 18 , 15:27 UTC Identified - We are investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2. We will provide an update as soon as possible.",
+      "published_at": "2026-12-18T15:59:24Z",
+      "text": ""
+    },
     "https://status.claude.com/incidents/ny2cxjf1b0hr": {
       "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
       "url": "https://status.claude.com/incidents/ny2cxjf1b0hr",
@@ -195,14 +203,6 @@
       "summary": "Oct 27 , 15:50 UTC Resolved - The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 07:42 PT / 14:42 UTC to 08:17 PT / 15:17 UTC. Oct 27 , 15:09 UTC Identified - We are investigating elevated errors on requests to Claude Sonnet 5.5. We will provide an update as soon as possible.",
       "published_at": "2026-10-27T15:50:17Z",
       "text": ""
-    },
-    "https://status.claude.com/incidents/0q89dylg9vjk": {
-      "title": "Elevated errors for Claude Sonnet 5.5",
-      "url": "https://status.claude.com/incidents/0q89dylg9vjk",
-      "hash": "0b328d7fb2ba1b0a",
-      "summary": "Oct 27 , 09:56 UTC Resolved - The issue affecting Claude services has been resolved. Oct 27 , 09:38 UTC Monitoring - A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery. Oct 27 , 09:14 UTC Investigating - We are investigating elevated errors on requests to Claude Sonnet 5.5. We will provide an update as soon as possible.",
-      "published_at": "2026-10-27T09:56:46Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -262,7 +262,8 @@
     "https://status.claude.com/incidents/fm226sc92blq",
     "https://status.claude.com/incidents/ghh37vs48662",
     "https://status.claude.com/incidents/9hy5kp9hjyd2",
-    "https://status.claude.com/incidents/ny2cxjf1b0hr"
+    "https://status.claude.com/incidents/ny2cxjf1b0hr",
+    "https://status.claude.com/incidents/2bh29nlrjdcv"
   ],
   "scope": "https://status.claude.com/history.rss|50|None"
 }

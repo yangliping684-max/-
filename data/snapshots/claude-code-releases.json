@@ -1,9 +1,17 @@
 {
   "source_id": "claude-code-releases",
-  "taken_at": "2026-12-18T02:24:08.707313Z",
-  "etag": "W/\"33988619432f08b727dbba20cd60897ce1abb3edce6abb463f17d6c6d6b74a69\"",
+  "taken_at": "2026-12-19T02:15:51.967738Z",
+  "etag": "W/\"14e70bf29569e832879948ae39df604222d06d07eba56eed52fbe73eb897cb8d\"",
   "last_modified": null,
   "items": {
+    "488229910": {
+      "title": "v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "hash": "bbb350360959c296",
+      "summary": "## What's changed\n- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off\n- Added tooltips that show a link's address on hover in fullscreen, except on third-party providers\n- Added a hand pointer over…",
+      "published_at": "2026-12-18T20:34:55Z",
+      "text": ""
+    },
     "486557951": {
       "title": "v2.1.352",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
@@ -235,14 +243,6 @@
       "summary": "## What's changed\n- Added a record of your answer when Claude Code asks to turn on the mods it writes in a session\n- Added `assume_role` on `mantle` upstreams of the Claude apps gateway, for a role in another AWS account and for per-developer AWS cost attribution\n- Added an `effort` option to a mod's `$.model.fork`, so a quick side job can run at `low` whatever effort the session uses; the result reports the effort sent\n- Added the date a stored claude.ai sign-in ends to `claude auth status` (`loginExpiresAt`) and to `claude -p` JSON results (`credential_expires_at`)\n- Added a one-line stderr…",
       "published_at": "2026-11-04T00:01:03Z",
       "text": ""
-    },
-    "432094076": {
-      "title": "v2.1.317",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
-      "hash": "793dc58c34ee3514",
-      "summary": "## What's changed\n- Added a warning to `/schedule` when a new cloud scheduled task gets connectors you did not ask for, with how to remove them\n- Added a check that asks before a web or shell tool call sends your account email address to the network\n- Added `onFailure: \"block\"` for Agent SDK hook callbacks, so a callback that fails blocks the action instead of letting it run\n- Added a notice in Claude Desktop's Code tab when your organization's remote managed settings haven't loaded for the session, and another once they do\n- Added a notice when auto mode's check has no answer for a subagent'…",
-      "published_at": "2026-11-03T01:25:46Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -321,7 +321,8 @@
     "485550228",
     "485282831",
     "484975428",
-    "486557951"
+    "486557951",
+    "488229910"
   ],
   "scope": "https://github.com/anthropics/claude-code|50|None"
 }

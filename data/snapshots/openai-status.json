@@ -1,15 +1,39 @@
 {
   "source_id": "openai-status",
-  "taken_at": "2026-12-18T02:25:25.465536Z",
+  "taken_at": "2026-12-19T02:16:40.306357Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD": {
+      "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+      "url": "https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
+      "hash": "45971bca466760a3",
+      "summary": "Status: Resolved We’ve resolved the service disruption affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, API webhooks, Dots, mobile subscription updates, and the Compliance API. Thank you for your patience. Affected components Batch (Operational) Compliance API (Operational) Responses (Operational) Codex on Web (Operational) Dots (Operational)",
+      "published_at": "2026-12-18T20:47:26Z",
+      "text": ""
+    },
+    "https://status.openai.com//incidents/01MA4ZBEKATQ731FN6HPE08YQ9": {
+      "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+      "url": "https://status.openai.com//incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
+      "hash": "9cbb5dc96368162c",
+      "summary": "Status: Resolved ChatGPT conversations are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Conversations (Operational)",
+      "published_at": "2026-12-18T20:38:12Z",
+      "text": ""
+    },
     "https://status.openai.com//incidents/01MA37A2APHTRAC9CNQQN6MNJP": {
       "title": "Issue creating new support requests",
       "url": "https://status.openai.com//incidents/01MA37A2APHTRAC9CNQQN6MNJP",
-      "hash": "b1b29ef07e189112",
-      "summary": "Status: Monitoring New support requests are being processed again. We continue to monitor service stability and investigate the impact on requests submitted during the disruption.\nResponse times may be longer than usual. We will provide further updates as more information becomes available.",
-      "published_at": "2026-12-18T02:16:33Z",
+      "hash": "d4aa0016b3238b2a",
+      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+      "published_at": "2026-12-18T11:08:05Z",
+      "text": ""
+    },
+    "https://status.openai.com//incidents/01MA3JF2R6SXKN7GE5E1319J6Q": {
+      "title": "Elevated errors with ChatGPT Work conversations",
+      "url": "https://status.openai.com//incidents/01MA3JF2R6SXKN7GE5E1319J6Q",
+      "hash": "ba852b8b06f0ea82",
+      "summary": "Status: Resolved On December 17, between 6:02 PM and 7:01 PM PST, some users experienced errors or timeouts during ChatGPT Work conversations.\nThe issue has been resolved, and error rates have returned to normal. We apologize for the disruption.",
+      "published_at": "2026-12-18T03:28:23Z",
       "text": ""
     },
     "https://status.openai.com//incidents/01MA2FKGW2GF5JCKBP5WPB5PNC": {
@@ -379,30 +403,6 @@
       "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Batch (Operational) Chat Completions (Operational) Responses (Operational)",
       "published_at": "2026-10-27T16:20:06Z",
       "text": ""
-    },
-    "https://status.openai.com//incidents/01M5Y60NQGGN514EB3943V94EN": {
-      "title": "Elevated error rates for most hosted Code Reviews and Security Reviews on private GitHub repositories",
-      "url": "https://status.openai.com//incidents/01M5Y60NQGGN514EB3943V94EN",
-      "hash": "6a1b8441a4cbe70a",
-      "summary": "Status: Resolved The issue is now resolved.",
-      "published_at": "2026-10-27T08:30:00Z",
-      "text": ""
-    },
-    "https://status.openai.com//incidents/01M5WPZTT0385GMEV1353ZC4AM": {
-      "title": "Elevated error rates for Ads POST requests",
-      "url": "https://status.openai.com//incidents/01M5WPZTT0385GMEV1353ZC4AM",
-      "hash": "79e3d0a3e2f9bee2",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Ads API (Operational)",
-      "published_at": "2026-10-26T18:30:18Z",
-      "text": ""
-    },
-    "https://status.openai.com//incidents/01M5NFF94XCJ6CGTD4S78A9BEB": {
-      "title": "Degraded experience with ChatGPT app connections using CIMD",
-      "url": "https://status.openai.com//incidents/01M5NFF94XCJ6CGTD4S78A9BEB",
-      "hash": "2ef78c418440717b",
-      "summary": "Status: Resolved All impacted services have now fully recovered. Affected components Plugins (Operational)",
-      "published_at": "2026-10-23T23:43:22Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -520,7 +520,10 @@
     "https://status.openai.com//incidents/01M9VARJQ2DT0ARA9MM5PCSP4H",
     "https://status.openai.com//incidents/01M9XP3AVEKE64AMNNWTR9T4TC",
     "https://status.openai.com//incidents/01MA37A2APHTRAC9CNQQN6MNJP",
-    "https://status.openai.com//incidents/01MA2FKGW2GF5JCKBP5WPB5PNC"
+    "https://status.openai.com//incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+    "https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
+    "https://status.openai.com//incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
+    "https://status.openai.com//incidents/01MA3JF2R6SXKN7GE5E1319J6Q"
   ],
   "scope": "https://status.openai.com/feed.rss|50|None"
 }

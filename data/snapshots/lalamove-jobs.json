@@ -1,7 +1,7 @@
 {
   "source_id": "lalamove-jobs",
-  "taken_at": "2026-12-18T02:24:05.110474Z",
-  "etag": "W/\"116f05-9pj716EMAlLgIu5sNm05MrwV8/Y\"",
+  "taken_at": "2026-12-19T02:15:47.108717Z",
+  "etag": "W/\"11c8cc-puwKX/RQqEqKVT4ySSvDPDZPoto\"",
   "last_modified": null,
   "items": {
     "8b1e674f-4b04-4bbc-9564-dcf235b37f60": {
@@ -324,6 +324,14 @@
       "published_at": "2026-11-18T19:51:36.062000Z",
       "text": ""
     },
+    "4fad6e36-9187-4f5c-b7f8-064c1299554c": {
+      "title": "Driver Operations Associate",
+      "url": "https://jobs.lever.co/lalamove/4fad6e36-9187-4f5c-b7f8-064c1299554c",
+      "hash": "78f73153d43a6689",
+      "summary": "",
+      "published_at": "2026-12-18T20:12:18.176000Z",
+      "text": ""
+    },
     "5976b277-303c-4417-ae1c-d10b81230565": {
       "title": "Driver Operations Associate",
       "url": "https://jobs.lever.co/lalamove/5976b277-303c-4417-ae1c-d10b81230565",
@@ -490,6 +498,14 @@
       "hash": "2ab3ba637b550f58",
       "summary": "",
       "published_at": "2026-11-27T22:28:41.698000Z",
+      "text": ""
+    },
+    "9ad3dd07-277d-4b65-99e9-cd07b7634ccd": {
+      "title": "Field Sales Associate (Dubai, Sharjah, Ajman, RAK, Umm Al Qwain focused)",
+      "url": "https://jobs.lever.co/lalamove/9ad3dd07-277d-4b65-99e9-cd07b7634ccd",
+      "hash": "545741c162cd85ce",
+      "summary": "",
+      "published_at": "2026-12-18T10:58:55.386000Z",
       "text": ""
     },
     "64adc014-532d-4271-add4-7dbeaa7d6e3a": {
@@ -788,6 +804,14 @@
       "published_at": "2026-12-03T02:01:02.267000Z",
       "text": ""
     },
+    "0fe7b0d6-2bef-4692-98b2-61c120414cc3": {
+      "title": "Sales Associate",
+      "url": "https://jobs.lever.co/lalamove/0fe7b0d6-2bef-4692-98b2-61c120414cc3",
+      "hash": "29b60b94728a1cc5",
+      "summary": "",
+      "published_at": "2026-12-18T20:13:37.145000Z",
+      "text": ""
+    },
     "5a779361-1f83-4ab1-b4c5-e8ef98708506": {
       "title": "Sales Associate",
       "url": "https://jobs.lever.co/lalamove/5a779361-1f83-4ab1-b4c5-e8ef98708506",
@@ -1013,9 +1037,9 @@
       "text": ""
     },
     "d535cb64-c869-4b88-9864-03416cb9ec23": {
-      "title": "Senior Software Engineer, Communication Platform",
+      "title": "Software Engineer, Communication Platform",
       "url": "https://jobs.lever.co/lalamove/d535cb64-c869-4b88-9864-03416cb9ec23",
-      "hash": "bd7a7eacab2cb757",
+      "hash": "d535fbc43a161db4",
       "summary": "",
       "published_at": "2026-12-16T11:04:03.022000Z",
       "text": ""
@@ -1359,7 +1383,10 @@
     "d535cb64-c869-4b88-9864-03416cb9ec23",
     "b495aa45-8985-442d-a634-774f5f0bf95e",
     "bbddbcc7-96f9-4f0d-b349-3ec3c7b53e0e",
-    "1a9ab2c6-5d21-4187-87ef-f28eb702f0d8"
+    "1a9ab2c6-5d21-4187-87ef-f28eb702f0d8",
+    "4fad6e36-9187-4f5c-b7f8-064c1299554c",
+    "9ad3dd07-277d-4b65-99e9-cd07b7634ccd",
+    "0fe7b0d6-2bef-4692-98b2-61c120414cc3"
   ],
   "scope": "https://api.lever.co/v0/postings/lalamove?mode=json|2000|None"
 }

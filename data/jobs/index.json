@@ -7,11 +7,11 @@
       "industry": "人工智能",
       "careers_url": "https://www.anthropic.com/careers",
       "channel": "Greenhouse 官方公开 Job Board API",
-      "count": 721,
+      "count": 727,
       "complete": true,
-      "total_reported": 721,
+      "total_reported": 727,
       "has_catalog": true,
-      "updated_at": "2026-12-18T02:24:18.982685+00:00"
+      "updated_at": "2026-12-19T02:16:01.046868+00:00"
     },
     {
       "source_id": "bosch-china-jobs",
@@ -20,11 +20,11 @@
       "industry": "汽车零部件 / 制造业",
       "careers_url": "https://www.bosch.com.cn/careers/",
       "channel": "SmartRecruiters 官方公开 Posting API",
-      "count": 1355,
+      "count": 1362,
       "complete": true,
-      "total_reported": 1355,
+      "total_reported": 1362,
       "has_catalog": true,
-      "updated_at": "2026-12-18T02:24:20.083706+00:00"
+      "updated_at": "2026-12-19T02:16:01.348902+00:00"
     },
     {
       "source_id": "continental-china-jobs",
@@ -85,11 +85,11 @@
       "industry": "国际物流 / 供应链科技",
       "careers_url": "https://www.flexport.com/careers/",
       "channel": "Greenhouse 官方公开 Job Board API",
-      "count": 230,
+      "count": 226,
       "complete": true,
-      "total_reported": 230,
+      "total_reported": 226,
       "has_catalog": true,
-      "updated_at": "2026-12-18T02:24:04.650764+00:00"
+      "updated_at": "2026-12-19T02:15:46.877877+00:00"
     },
     {
       "source_id": "lalamove-jobs",
@@ -98,11 +98,11 @@
       "industry": "同城物流",
       "careers_url": "https://www.lalamove.com/careers",
       "channel": "Lever 官方公开 Postings API",
-      "count": 133,
+      "count": 136,
       "complete": true,
       "total_reported": null,
       "has_catalog": true,
-      "updated_at": "2026-12-18T02:24:05.110474+00:00"
+      "updated_at": "2026-12-19T02:15:47.108717+00:00"
     },
     {
       "source_id": "weride-jobs",
@@ -124,11 +124,11 @@
       "industry": "在线旅游 / 互联网",
       "careers_url": "https://careersatagoda.com/",
       "channel": "Greenhouse 官方公开 Job Board API",
-      "count": 310,
+      "count": 301,
       "complete": true,
-      "total_reported": 310,
+      "total_reported": 301,
       "has_catalog": true,
-      "updated_at": "2026-12-18T02:24:07.324734+00:00"
+      "updated_at": "2026-12-19T02:15:49.133860+00:00"
     },
     {
       "source_id": "china-logistics-group-recruit",
@@ -144,6 +144,6 @@
       "updated_at": "2026-10-11T06:26:34.269419+00:00"
     }
   ],
-  "total": 2804,
-  "generated_at": "2026-12-18T02:25:34.481341+00:00"
+  "total": 2807,
+  "generated_at": "2026-12-19T02:16:48.094478+00:00"
 }

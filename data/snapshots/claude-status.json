@@ -1,9 +1,17 @@
 {
   "source_id": "claude-status",
-  "taken_at": "2026-12-19T02:16:38.126411Z",
-  "etag": "W/\"91e790214b8aeb5ed3896b18f762f27c\"",
+  "taken_at": "2026-12-20T01:58:46.902071Z",
+  "etag": "W/\"6aa42df8cf97479c22fed3688790ba2c\"",
   "last_modified": null,
   "items": {
+    "https://status.claude.com/incidents/km1ylh66ddcx": {
+      "title": "Some users unable to sign in with Apple on the Claude iOS app",
+      "url": "https://status.claude.com/incidents/km1ylh66ddcx",
+      "hash": "735e4bf21dd02266",
+      "summary": "Dec 19 , 19:56 UTC Update - We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provide an update as soon as possible. Dec 19 , 17:55 UTC Investigating - We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to fail. Sign in with Apple on claude.ai in a web browser is not affected. We will provide an update as soon as possible.",
+      "published_at": "2026-12-20T00:09:11Z",
+      "text": ""
+    },
     "https://status.claude.com/incidents/2bh29nlrjdcv": {
       "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
       "url": "https://status.claude.com/incidents/2bh29nlrjdcv",
@@ -195,14 +203,6 @@
       "summary": "Oct 28 , 05:48 UTC Resolved - The issue affecting the Gmail connector on claude.ai, Claude Code, and Claude Cowork has been resolved. Impact occurred from 16:00 PT / 23:00 UTC on October 27 to 22:29 PT on October 27 / 05:29 UTC on October 28. Oct 28 , 04:00 UTC Update - We are investigating elevated errors when searching and reading email with the Gmail connector. This issue does not affect other connectors. Oct 28 , 03:59 UTC Investigating - We are investigating elevated errors when searching and reading email with the Gmail connector. This issue does not affect other connectors. We will pro…",
       "published_at": "2026-10-28T05:48:13Z",
       "text": ""
-    },
-    "https://status.claude.com/incidents/lqhknfdjrcst": {
-      "title": "Elevated errors for Claude Sonnet 5.5",
-      "url": "https://status.claude.com/incidents/lqhknfdjrcst",
-      "hash": "b2bdc4b1bf599ecb",
-      "summary": "Oct 27 , 15:50 UTC Resolved - The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 07:42 PT / 14:42 UTC to 08:17 PT / 15:17 UTC. Oct 27 , 15:09 UTC Identified - We are investigating elevated errors on requests to Claude Sonnet 5.5. We will provide an update as soon as possible.",
-      "published_at": "2026-10-27T15:50:17Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -263,7 +263,8 @@
     "https://status.claude.com/incidents/ghh37vs48662",
     "https://status.claude.com/incidents/9hy5kp9hjyd2",
     "https://status.claude.com/incidents/ny2cxjf1b0hr",
-    "https://status.claude.com/incidents/2bh29nlrjdcv"
+    "https://status.claude.com/incidents/2bh29nlrjdcv",
+    "https://status.claude.com/incidents/km1ylh66ddcx"
   ],
   "scope": "https://status.claude.com/history.rss|50|None"
 }

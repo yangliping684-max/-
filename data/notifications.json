@@ -1,6 +1,22 @@
 {
   "notifications": [
     {
+      "id": "digest-2026-12-20",
+      "kind": "digest",
+      "created_at": "2026-12-20T01:58:56.511380Z",
+      "title": "每日摘要 2026-12-20：6 条变化",
+      "body": "# 知更日报 2026-12-20\n\n共发现 **6** 条变化（按规则评分排序，评分仅用于辅助筛选）：\n\n- **[关注 68]** [Finance Systems Integration Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5515771008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 68]** [Research Operations, Security Labs](https://job-boards.greenhouse.io/anthropic/jobs/5514560008) — Anthropic 公开职位（Greenhouse） · 新增\n- **[关注 55]** [Some users unable to sign in with Apple on the Claude iOS app](https://status.claude.com/incidents/km1ylh66ddcx) — Claude 服务状态 · 新增\n- **[关注 55]** [Elevated errors and latency across several APIs](https://status.openai.com//incidents/01MA8FJX2WRMQ34T4AB3ATABZZ) — OpenAI 服务状态 · 新增\n- **[关注 48]** [Research Operations, Security Labs](https://job-boards.greenhouse.io/anthropic/jobs/5514565008) — Anthropic 公开职位（Greenhouse） · 移除\n- **[一般 28]** [Data Center Facility Operations Lead](https://job-boards.greenhouse.io/anthropic/jobs/5386214008) — Anthropic 公开职位（Greenhouse） · 移除\n",
+      "event_ids": [
+        "f681644d5ed2192b",
+        "7795efe8c52821a9",
+        "c5cb071452a6cb9f",
+        "35150e322dda536d",
+        "a0720bae4bdedaf6",
+        "394d71d943c81d88"
+      ],
+      "level": "medium"
+    },
+    {
       "id": "alert-207d242a169c1c23",
       "kind": "alert",
       "created_at": "2026-12-19T02:16:48.094478Z",

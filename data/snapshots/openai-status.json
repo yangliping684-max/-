@@ -1,9 +1,17 @@
 {
   "source_id": "openai-status",
-  "taken_at": "2026-12-19T02:16:40.306357Z",
+  "taken_at": "2026-12-20T01:58:49.092291Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://status.openai.com//incidents/01MA8FJX2WRMQ34T4AB3ATABZZ": {
+      "title": "Elevated errors and latency across several APIs",
+      "url": "https://status.openai.com//incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "hash": "d8a9c1a4d0e1edeb",
+      "summary": "Status: Monitoring We’ve implemented a mitigation, and error rates and latency have improved across the affected APIs. We’re continuing to monitor to confirm that the improvement holds. Affected components Chat Completions (Degraded performance) Realtime (Partial outage) Moderations (Degraded performance) Live (Partial outage)",
+      "published_at": "2026-12-20T01:18:34Z",
+      "text": ""
+    },
     "https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD": {
       "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
       "url": "https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
@@ -395,14 +403,6 @@
       "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Images (Operational)",
       "published_at": "2026-10-30T18:36:55Z",
       "text": ""
-    },
-    "https://status.openai.com//incidents/01M5YY4A3TQETEQ53DVSK8SW10": {
-      "title": "6.1 Sol Degraded Model Performance",
-      "url": "https://status.openai.com//incidents/01M5YY4A3TQETEQ53DVSK8SW10",
-      "hash": "6db0423cd49c5031",
-      "summary": "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Batch (Operational) Chat Completions (Operational) Responses (Operational)",
-      "published_at": "2026-10-27T16:20:06Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -523,7 +523,8 @@
     "https://status.openai.com//incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
     "https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
     "https://status.openai.com//incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
-    "https://status.openai.com//incidents/01MA3JF2R6SXKN7GE5E1319J6Q"
+    "https://status.openai.com//incidents/01MA3JF2R6SXKN7GE5E1319J6Q",
+    "https://status.openai.com//incidents/01MA8FJX2WRMQ34T4AB3ATABZZ"
   ],
   "scope": "https://status.openai.com/feed.rss|50|None"
 }

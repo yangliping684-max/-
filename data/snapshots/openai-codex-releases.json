@@ -1,9 +1,25 @@
 {
   "source_id": "openai-codex-releases",
-  "taken_at": "2026-12-20T01:58:46.018251Z",
-  "etag": "W/\"5cf6a18110af0828ddaeb1cdfcbfbe16eaf8a40c2833be33a215064e0d6188cc\"",
+  "taken_at": "2026-12-21T02:13:19.147451Z",
+  "etag": "W/\"77a394af71c33695479f61fce76a1029a7803a493e6de0ad1d2317e432ca21c4\"",
   "last_modified": null,
   "items": {
+    "490547860": {
+      "title": "0.180.0-alpha.13 (rust-v0.180.0-alpha.13)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
+      "hash": "04e779779511fbf3",
+      "summary": "Release 0.180.0-alpha.13",
+      "published_at": "2026-12-21T00:37:03Z",
+      "text": ""
+    },
+    "490465831": {
+      "title": "0.180.0-alpha.12 (rust-v0.180.0-alpha.12)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12",
+      "hash": "e751cd77661a6a4f",
+      "summary": "Release 0.180.0-alpha.12",
+      "published_at": "2026-12-20T22:30:07Z",
+      "text": ""
+    },
     "488539147": {
       "title": "0.180.0-alpha.8 (rust-v0.180.0-alpha.8)",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
@@ -26,22 +42,6 @@
       "hash": "4da29627d1794f98",
       "summary": "Release 0.180.0-alpha.5",
       "published_at": "2026-12-18T04:19:12Z",
-      "text": ""
-    },
-    "487378190": {
-      "title": "0.180.0-alpha.4 (rust-v0.180.0-alpha.4)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
-      "hash": "2d2d3ab510dd03d3",
-      "summary": "Release 0.180.0-alpha.4",
-      "published_at": "2026-12-18T04:07:15Z",
-      "text": ""
-    },
-    "487135826": {
-      "title": "0.179.0 (rust-v0.179.0)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
-      "hash": "e7642c57ab822aa7",
-      "summary": "## New Features\n- Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006)\n- Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667)\n- Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029)\n- Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294)\n- Expand individual commands within grouped transcript entries. (#68270)\n- Autocomplete MCP server names when…",
-      "published_at": "2026-12-17T22:51:58Z",
       "text": ""
     }
   },
@@ -225,7 +225,9 @@
     "488539147",
     "488249670",
     "487386644",
-    "487378190"
+    "487378190",
+    "490547860",
+    "490465831"
   ],
   "scope": "https://github.com/openai/codex|5|None"
 }

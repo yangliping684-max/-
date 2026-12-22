@@ -1,7 +1,7 @@
 {
   "source_id": "lalamove-jobs",
-  "taken_at": "2026-12-19T02:15:47.108717Z",
-  "etag": "W/\"11c8cc-puwKX/RQqEqKVT4ySSvDPDZPoto\"",
+  "taken_at": "2026-12-22T03:57:09.402407Z",
+  "etag": "W/\"12090d-kj5WBSHY6881rayzrtwZJdZ8NEg\"",
   "last_modified": null,
   "items": {
     "8b1e674f-4b04-4bbc-9564-dcf235b37f60": {
@@ -274,6 +274,14 @@
       "hash": "826bdf4a15722fa1",
       "summary": "",
       "published_at": "2026-07-27T08:12:58.774000Z",
+      "text": ""
+    },
+    "d90d9fc1-d898-43db-9557-57e331e3d574": {
+      "title": "Customer Services Assistant Manager",
+      "url": "https://jobs.lever.co/lalamove/d90d9fc1-d898-43db-9557-57e331e3d574",
+      "hash": "c4d9d2837172f9d0",
+      "summary": "",
+      "published_at": "2024-05-03T03:02:18.461000Z",
       "text": ""
     },
     "b495aa45-8985-442d-a634-774f5f0bf95e": {
@@ -804,14 +812,6 @@
       "published_at": "2026-12-03T02:01:02.267000Z",
       "text": ""
     },
-    "0fe7b0d6-2bef-4692-98b2-61c120414cc3": {
-      "title": "Sales Associate",
-      "url": "https://jobs.lever.co/lalamove/0fe7b0d6-2bef-4692-98b2-61c120414cc3",
-      "hash": "29b60b94728a1cc5",
-      "summary": "",
-      "published_at": "2026-12-18T20:13:37.145000Z",
-      "text": ""
-    },
     "5a779361-1f83-4ab1-b4c5-e8ef98708506": {
       "title": "Sales Associate",
       "url": "https://jobs.lever.co/lalamove/5a779361-1f83-4ab1-b4c5-e8ef98708506",
@@ -922,6 +922,14 @@
       "hash": "7d5b1e3a1bf7de07",
       "summary": "",
       "published_at": "2026-03-06T08:59:15.719000Z",
+      "text": ""
+    },
+    "e740897b-79e1-4b84-bcbd-ba5166ea096b": {
+      "title": "Senior Customer Experience Associate",
+      "url": "https://jobs.lever.co/lalamove/e740897b-79e1-4b84-bcbd-ba5166ea096b",
+      "hash": "36ce209d4519d979",
+      "summary": "",
+      "published_at": "2026-12-21T10:19:52.439000Z",
       "text": ""
     },
     "19c7d87a-1f5e-4d2f-ad73-ef3a53d6afe3": {
@@ -1386,7 +1394,9 @@
     "1a9ab2c6-5d21-4187-87ef-f28eb702f0d8",
     "4fad6e36-9187-4f5c-b7f8-064c1299554c",
     "9ad3dd07-277d-4b65-99e9-cd07b7634ccd",
-    "0fe7b0d6-2bef-4692-98b2-61c120414cc3"
+    "0fe7b0d6-2bef-4692-98b2-61c120414cc3",
+    "d90d9fc1-d898-43db-9557-57e331e3d574",
+    "e740897b-79e1-4b84-bcbd-ba5166ea096b"
   ],
   "scope": "https://api.lever.co/v0/postings/lalamove?mode=json|2000|None"
 }

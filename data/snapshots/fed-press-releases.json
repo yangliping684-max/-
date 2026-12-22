@@ -1,9 +1,17 @@
 {
   "source_id": "fed-press-releases",
-  "taken_at": "2026-12-18T02:24:11.012304Z",
-  "etag": "W/\"c1cf326b658edd1:0\"",
-  "last_modified": "Thu, 17 Dec 2026 20:30:13 GMT",
+  "taken_at": "2026-12-22T03:57:18.389689Z",
+  "etag": "W/\"3647f3478e91dd1:0\"",
+  "last_modified": "Mon, 21 Dec 2026 21:00:16 GMT",
   "items": {
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm": {
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "hash": "dd9ef1ced2a0074b",
+      "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "published_at": "2026-12-21T21:00:00Z",
+      "text": ""
+    },
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm": {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
@@ -76,19 +84,19 @@
       "published_at": "2026-12-01T21:00:00Z",
       "text": ""
     },
-    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm": {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "hash": "7a49560c1720ddbc",
-      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "published_at": "2026-11-25T20:00:00Z",
-      "text": ""
-    },
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm": {
       "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "hash": "818c287b6110051a",
       "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "published_at": "2026-11-25T20:00:00Z",
+      "text": ""
+    },
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm": {
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "hash": "7a49560c1720ddbc",
+      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "published_at": "2026-11-25T20:00:00Z",
       "text": ""
     },
@@ -155,14 +163,6 @@
       "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
       "published_at": "2026-11-12T17:45:00Z",
       "text": ""
-    },
-    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm": {
-      "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
-      "hash": "90b90d2db4190c23",
-      "summary": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
-      "published_at": "2026-11-12T16:00:00Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -211,7 +211,8 @@
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
   ],
   "scope": "https://www.federalreserve.gov/feeds/press_all.xml|50|None"
 }

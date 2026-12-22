@@ -1,9 +1,65 @@
 {
   "source_id": "bosch-china-jobs",
-  "taken_at": "2026-12-19T02:16:01.348902Z",
+  "taken_at": "2026-12-22T03:57:25.024622Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "744000168428047": {
+      "title": "TMS Software Engineer_ITK",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168428047",
+      "hash": "db569e3a2f074f49",
+      "summary": "",
+      "published_at": "2026-12-22T03:11:44.020000Z",
+      "text": ""
+    },
+    "744000168415408": {
+      "title": "电力电子产品机械设计工程师_BCSC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168415408",
+      "hash": "4f66a33bfaf5ae33",
+      "summary": "",
+      "published_at": "2026-12-22T02:53:08.509000Z",
+      "text": ""
+    },
+    "744000168188784": {
+      "title": "客户物料计划/Customer Logistics Planner_PT",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168188784",
+      "hash": "95aec365bfc07f79",
+      "summary": "",
+      "published_at": "2026-12-21T09:24:44.406000Z",
+      "text": ""
+    },
+    "744000168184919": {
+      "title": "Preventive Quality Management for LE Products_PS",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168184919",
+      "hash": "f1906649ae2df5e0",
+      "summary": "",
+      "published_at": "2026-12-21T09:06:46.339000Z",
+      "text": ""
+    },
+    "744000168181262": {
+      "title": "销售控制专员",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168181262",
+      "hash": "077d1d759cf845b5",
+      "summary": "",
+      "published_at": "2026-12-21T08:52:14.231000Z",
+      "text": ""
+    },
+    "744000168156246": {
+      "title": "Customer Planner_MA",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168156246",
+      "hash": "0faa3c757dc6939c",
+      "summary": "",
+      "published_at": "2026-12-21T03:29:50.307000Z",
+      "text": ""
+    },
+    "744000168148035": {
+      "title": "EOL Test Engineer for PE Products_PS_RBCW",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168148035",
+      "hash": "ccd82dc0e682b52d",
+      "summary": "",
+      "published_at": "2026-12-21T03:20:48.213000Z",
+      "text": ""
+    },
     "744000167828427": {
       "title": "Process Manager_ME",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167828427",
@@ -490,14 +546,6 @@
       "hash": "7e6e5fab1da63253",
       "summary": "",
       "published_at": "2026-12-09T12:29:23.584000Z",
-      "text": ""
-    },
-    "744000166136529": {
-      "title": "供应商质量工程师_PS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166136529",
-      "hash": "1e2b1b0fff2898a5",
-      "summary": "",
-      "published_at": "2026-12-09T07:13:01.807000Z",
       "text": ""
     },
     "744000166132566": {
@@ -12680,7 +12728,14 @@
     "744000167810699",
     "744000167807024",
     "744000167798539",
-    "744000167798379"
+    "744000167798379",
+    "744000168428047",
+    "744000168415408",
+    "744000168188784",
+    "744000168184919",
+    "744000168181262",
+    "744000168156246",
+    "744000168148035"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?country=cn&limit=100|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

@@ -1,9 +1,33 @@
 {
   "source_id": "openai-python-releases",
-  "taken_at": "2026-12-22T03:57:16.812620Z",
-  "etag": "W/\"3b670fb10a9e01a16315639817fade806586551664ca2b450915c3eaf40a56ec\"",
+  "taken_at": "2026-12-23T03:21:44.045710Z",
+  "etag": "W/\"2bdbcd7d85409ac29580384e664e5b066b6913ccf1da7ac5953aea674a6d9ad0\"",
   "last_modified": null,
   "items": {
+    "493946500": {
+      "title": "v3.76.1",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
+      "hash": "b15153624a081b9f",
+      "summary": "## [3.76.1](https://github.com/openai/openai-python/compare/v3.76.0...v3.76.1) (2026-12-23)\n### Bug Fixes\n* **api:** remove source fields from project rate limits ([#4549](https://github.com/openai/openai-python/issues/4549)) ([bd0b6f5](https://github.com/openai/openai-python/commit/bd0b6f51b859466393fbefa0a4ec46d689efd795))",
+      "published_at": "2026-12-23T03:12:19Z",
+      "text": ""
+    },
+    "493803836": {
+      "title": "v3.76.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
+      "hash": "a92b14dfe3b38b23",
+      "summary": "## [3.76.0](https://github.com/openai/openai-python/compare/v3.75.0...v3.76.0) (2026-12-23)\n### Features\n* **api:** show which project rate limits inherit organization defaults ([#4547](https://github.com/openai/openai-python/issues/4547)) ([11629a3](https://github.com/openai/openai-python/commit/11629a3033f0bbaaf8249eccd5c2a6c0be7eaab7))",
+      "published_at": "2026-12-23T00:37:11Z",
+      "text": ""
+    },
+    "493409729": {
+      "title": "v3.75.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
+      "hash": "bb1f0725d178a79c",
+      "summary": "## [3.75.0](https://github.com/openai/openai-python/compare/v3.74.1...v3.75.0) (2026-12-22)\n### Features\n* **api:** add model family and API source cost filters ([#4434](https://github.com/openai/openai-python/issues/4434)) ([0f1856b](https://github.com/openai/openai-python/commit/0f1856bcae86860967a1025f242cc92c9aae57e5))\n* **api:** support image edits by saved request ID or image reference ([#4543](https://github.com/openai/openai-python/issues/4543)) ([309c255](https://github.com/openai/openai-python/commit/309c25535c453c73124d7e5fa7e1cd10e0ebe759))\n* **embeddings:** share verified billing…",
+      "published_at": "2026-12-22T19:29:29Z",
+      "text": ""
+    },
     "488514638": {
       "title": "v3.74.1",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
@@ -219,30 +243,6 @@
       "summary": "## [3.53.0](https://github.com/openai/openai-python/compare/v3.52.0...v3.53.0) (2026-11-17)\n### Features\n* **api:** add 2-hour and 8-hour Responses background windows ([720bcb5](https://github.com/openai/openai-python/commit/720bcb501dff693e1a57af7ffddd1820e6f2075c))\n* **api:** add the GPT-6.2 Astra Law Responses model identifier ([720bcb5](https://github.com/openai/openai-python/commit/720bcb501dff693e1a57af7ffddd1820e6f2075c))\n* **api:** add the GPT-6.2 Astra model identifier ([720bcb5](https://github.com/openai/openai-python/commit/720bcb501dff693e1a57af7ffddd1820e6f2075c))\n* **api:** add…",
       "published_at": "2026-11-17T18:40:24Z",
       "text": ""
-    },
-    "447705388": {
-      "title": "v3.52.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.52.0",
-      "hash": "de5ea15bc073c12c",
-      "summary": "## [3.52.0](https://github.com/openai/openai-python/compare/v3.51.0...v3.52.0) (2026-11-16)\n### Features\n* **api:** add schedule pause reasons ([#4278](https://github.com/openai/openai-python/issues/4278)) ([a996ce2](https://github.com/openai/openai-python/commit/a996ce2df402c241d042f6d0164361536a99e31a))\n* **api:** deliver beta Agents session errors as stream events ([#4281](https://github.com/openai/openai-python/issues/4281)) ([690fba9](https://github.com/openai/openai-python/commit/690fba90a013d7ece4eff2c3b33937564e3bdde9))",
-      "published_at": "2026-11-16T22:40:22Z",
-      "text": ""
-    },
-    "444743749": {
-      "title": "v3.51.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.51.0",
-      "hash": "e01862b32801a605",
-      "summary": "## [3.51.0](https://github.com/openai/openai-python/compare/v3.50.0...v3.51.0) (2026-11-12)\n### Features\n* **api:** expand agent, image, Live, and external key support ([#4269](https://github.com/openai/openai-python/issues/4269)) ([59738a2](https://github.com/openai/openai-python/commit/59738a289ee82c7b86bf1e10230cceb6daa9716d))",
-      "published_at": "2026-11-13T21:12:49Z",
-      "text": ""
-    },
-    "443409883": {
-      "title": "v3.50.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.50.0",
-      "hash": "4fe1a29a7353c26e",
-      "summary": "## [3.50.0](https://github.com/openai/openai-python/compare/v3.49.0...v3.50.0) (2026-11-12)\n### Features\n* **api:** expose reasoning input transformations on responses ([#4268](https://github.com/openai/openai-python/issues/4268)) ([734f75b](https://github.com/openai/openai-python/commit/734f75b5219da0fd74b24afefae81c71af81fcf6))\n### Chores\n* **deps:** bump astral-sh/setup-uv from 10.3.0 to 10.3.3 ([#4261](https://github.com/openai/openai-python/issues/4261)) ([0ebd006](https://github.com/openai/openai-python/commit/0ebd00647f6088fb100b03440c6c4554bbab549d))\n### Documentation\n* simplify revie…",
-      "published_at": "2026-11-12T19:26:07Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -329,7 +329,10 @@
     "485548534",
     "488514638",
     "488219573",
-    "487357700"
+    "487357700",
+    "493946500",
+    "493803836",
+    "493409729"
   ],
   "scope": "https://github.com/openai/openai-python|50|None"
 }

@@ -1,9 +1,33 @@
 {
   "source_id": "openai-news",
-  "taken_at": "2026-12-22T03:57:51.522858Z",
+  "taken_at": "2026-12-23T03:22:19.404024Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://openai.com/index/chatgpt-financial-services-updates": {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "hash": "3f0273234b1ec1fc",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "published_at": "2026-12-22T19:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/openai-safety-cases-update": {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "hash": "236fd8ae19678445",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/opening-an-openai-office-in-canada": {
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "hash": "19f08764f28c8742",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published_at": "2026-12-22T00:00:00Z",
+      "text": ""
+    },
     "https://openai.com/index/voyager": {
       "title": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
@@ -76,11 +100,11 @@
       "published_at": "2026-12-18T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/qodo": {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "hash": "6a2ec912fb546f10",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "https://openai.com/index/market-beyond-your-means": {
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "hash": "125056ca54cef992",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "published_at": "2026-12-18T00:00:00Z",
       "text": ""
     },
@@ -92,11 +116,11 @@
       "published_at": "2026-12-18T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/market-beyond-your-means": {
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "hash": "125056ca54cef992",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "https://openai.com/business/customer-stories/qodo": {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "hash": "6a2ec912fb546f10",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "published_at": "2026-12-18T00:00:00Z",
       "text": ""
     },
@@ -132,19 +156,19 @@
       "published_at": "2026-12-16T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/the-judgement-bubble": {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "hash": "98541f178f2b749a",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "published_at": "2026-12-15T18:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/dynamic-weird-machine-programming": {
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "hash": "ac07e988d2168662",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/the-judgement-bubble": {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "hash": "98541f178f2b749a",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "published_at": "2026-12-15T18:00:00Z",
       "text": ""
     },
@@ -196,14 +220,6 @@
       "published_at": "2026-12-14T18:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/mixi-codex": {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "hash": "9d6193a78511f70f",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "published_at": "2026-12-14T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
@@ -217,6 +233,14 @@
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "hash": "6d7e48c8bbed962a",
       "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/mixi-codex": {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "hash": "9d6193a78511f70f",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "published_at": "2026-12-14T00:00:00Z",
       "text": ""
     },
@@ -484,19 +508,19 @@
       "published_at": "2026-11-24T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/clay-plugins-openai": {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "hash": "3e5fd57cc25b6413",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "published_at": "2026-11-24T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/customer-stories/ifood": {
       "title": "How iFood scales coding agents across 15,000 repositories",
       "url": "https://openai.com/business/customer-stories/ifood",
       "hash": "9e9ee9335fc7b859",
       "summary": "",
+      "published_at": "2026-11-24T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/clay-plugins-openai": {
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "hash": "3e5fd57cc25b6413",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "published_at": "2026-11-24T00:00:00Z",
       "text": ""
     },
@@ -564,6 +588,22 @@
       "published_at": "2026-11-19T08:00:00Z",
       "text": ""
     },
+    "https://openai.com/business/learn/codex-security-plugin-demo": {
+      "title": "Explore the Codex Security Plugin",
+      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "hash": "1b6781c4d6b1c963",
+      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+      "published_at": "2026-11-19T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/learn/pr-scans-demo": {
+      "title": "See PR scans in action",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
+      "hash": "477982d60b16fe6f",
+      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+      "published_at": "2026-11-19T00:00:00Z",
+      "text": ""
+    },
     "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
       "title": "Get started with Daybreak Blue",
       "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
@@ -577,22 +617,6 @@
       "url": "https://openai.com/business/learn/deploying-daybreak-red",
       "hash": "5fc578cd552354e2",
       "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "published_at": "2026-11-19T00:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/business/learn/pr-scans-demo": {
-      "title": "See PR scans in action",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "hash": "477982d60b16fe6f",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "published_at": "2026-11-19T00:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/business/learn/codex-security-plugin-demo": {
-      "title": "Explore the Codex Security Plugin",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "hash": "1b6781c4d6b1c963",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -636,19 +660,19 @@
       "published_at": "2026-11-18T06:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/advancing-chip-design-with-our-models": {
-      "title": "Advancing chip design with OpenAI models",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "hash": "1420ffbe27960fa4",
-      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-      "published_at": "2026-11-18T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
       "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
       "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
       "hash": "8a0d26770b095be6",
       "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+      "published_at": "2026-11-18T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/advancing-chip-design-with-our-models": {
+      "title": "Advancing chip design with OpenAI models",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+      "hash": "1420ffbe27960fa4",
+      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
       "published_at": "2026-11-18T00:00:00Z",
       "text": ""
     },
@@ -676,19 +700,19 @@
       "published_at": "2026-11-17T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/astra-law-6-2": {
-      "title": "Astra for Law leads in legal intelligence",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "hash": "53e7b3c6cdc05627",
-      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "published_at": "2026-11-17T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/introducing-openai-for-chile": {
       "title": "Introducing OpenAI for Chile",
       "url": "https://openai.com/index/introducing-openai-for-chile",
       "hash": "c88f9ef5a878730b",
       "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+      "published_at": "2026-11-17T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/astra-law-6-2": {
+      "title": "Astra for Law leads in legal intelligence",
+      "url": "https://openai.com/index/astra-law-6-2",
+      "hash": "53e7b3c6cdc05627",
+      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
       "published_at": "2026-11-17T00:00:00Z",
       "text": ""
     },
@@ -778,30 +802,6 @@
       "hash": "5cc4da0f27a42e3b",
       "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
       "published_at": "2026-11-15T22:00:01Z",
-      "text": ""
-    },
-    "https://openai.com/index/our-new-blog-for-science": {
-      "title": "Our new blog for science",
-      "url": "https://openai.com/index/our-new-blog-for-science",
-      "hash": "a5b2caa4196770b1",
-      "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-      "published_at": "2026-11-15T22:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/introducing-chatgpt-wallet": {
-      "title": "Introducing ChatGPT Wallet",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "hash": "39a53c18fa969e49",
-      "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-      "published_at": "2026-11-13T15:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/business/customer-stories/shield": {
-      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-      "url": "https://openai.com/business/customer-stories/shield",
-      "hash": "f3052e9d8d984784",
-      "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-      "published_at": "2026-11-13T08:00:00Z",
       "text": ""
     }
   },
@@ -1104,7 +1104,10 @@
     "https://openai.com/index/next-generation-game-development",
     "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "https://openai.com/business/learn/firmware-vulnerability-research-with-codex"
+    "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+    "https://openai.com/index/chatgpt-financial-services-updates",
+    "https://openai.com/index/openai-safety-cases-update",
+    "https://openai.com/index/opening-an-openai-office-in-canada"
   ],
   "scope": "https://openai.com/news/rss.xml|100|None"
 }

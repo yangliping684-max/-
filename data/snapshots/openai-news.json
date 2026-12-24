@@ -1,9 +1,25 @@
 {
   "source_id": "openai-news",
-  "taken_at": "2026-12-23T03:22:19.404024Z",
+  "taken_at": "2026-12-24T03:21:32.252236Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "https://openai.com/index/animating-worlds": {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "hash": "ce52eee94794d3e0",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "published_at": "2026-12-23T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "hash": "e04f2fa9a1fa9c76",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "published_at": "2026-12-23T00:00:00Z",
+      "text": ""
+    },
     "https://openai.com/index/chatgpt-financial-services-updates": {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -92,11 +108,11 @@
       "published_at": "2026-12-18T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/faster-inference-with-etched": {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "hash": "2fa41107b5d0472c",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "https://openai.com/business/customer-stories/qodo": {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "hash": "6a2ec912fb546f10",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "published_at": "2026-12-18T00:00:00Z",
       "text": ""
     },
@@ -116,11 +132,11 @@
       "published_at": "2026-12-18T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/qodo": {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "hash": "6a2ec912fb546f10",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "https://openai.com/index/faster-inference-with-etched": {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "hash": "2fa41107b5d0472c",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "published_at": "2026-12-18T00:00:00Z",
       "text": ""
     },
@@ -156,19 +172,19 @@
       "published_at": "2026-12-16T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/dynamic-weird-machine-programming": {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "hash": "ac07e988d2168662",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "published_at": "2026-12-15T18:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/the-judgement-bubble": {
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
       "hash": "98541f178f2b749a",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/dynamic-weird-machine-programming": {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "hash": "ac07e988d2168662",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "published_at": "2026-12-15T18:00:00Z",
       "text": ""
     },
@@ -500,14 +516,6 @@
       "published_at": "2026-11-24T11:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/customer-stories/intentful-dots": {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "hash": "6fe55643f9bde274",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "published_at": "2026-11-24T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/business/customer-stories/ifood": {
       "title": "How iFood scales coding agents across 15,000 repositories",
       "url": "https://openai.com/business/customer-stories/ifood",
@@ -521,6 +529,14 @@
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "hash": "3e5fd57cc25b6413",
       "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "published_at": "2026-11-24T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/business/customer-stories/intentful-dots": {
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "hash": "6fe55643f9bde274",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "published_at": "2026-11-24T00:00:00Z",
       "text": ""
     },
@@ -588,11 +604,11 @@
       "published_at": "2026-11-19T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/learn/codex-security-plugin-demo": {
-      "title": "Explore the Codex Security Plugin",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "hash": "1b6781c4d6b1c963",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
+      "title": "Get started with Daybreak Blue",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "hash": "dba8a93b486b93d1",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -604,11 +620,11 @@
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
-    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": {
-      "title": "Get started with Daybreak Blue",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "hash": "dba8a93b486b93d1",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "https://openai.com/business/learn/codex-security-plugin-demo": {
+      "title": "Explore the Codex Security Plugin",
+      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "hash": "1b6781c4d6b1c963",
+      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
       "published_at": "2026-11-19T00:00:00Z",
       "text": ""
     },
@@ -660,19 +676,19 @@
       "published_at": "2026-11-18T06:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "hash": "8a0d26770b095be6",
-      "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-      "published_at": "2026-11-18T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/advancing-chip-design-with-our-models": {
       "title": "Advancing chip design with OpenAI models",
       "url": "https://openai.com/index/advancing-chip-design-with-our-models",
       "hash": "1420ffbe27960fa4",
       "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+      "published_at": "2026-11-18T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
+      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "hash": "8a0d26770b095be6",
+      "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
       "published_at": "2026-11-18T00:00:00Z",
       "text": ""
     },
@@ -700,19 +716,19 @@
       "published_at": "2026-11-17T08:00:00Z",
       "text": ""
     },
-    "https://openai.com/index/introducing-openai-for-chile": {
-      "title": "Introducing OpenAI for Chile",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "hash": "c88f9ef5a878730b",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "published_at": "2026-11-17T00:00:00Z",
-      "text": ""
-    },
     "https://openai.com/index/astra-law-6-2": {
       "title": "Astra for Law leads in legal intelligence",
       "url": "https://openai.com/index/astra-law-6-2",
       "hash": "53e7b3c6cdc05627",
       "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+      "published_at": "2026-11-17T00:00:00Z",
+      "text": ""
+    },
+    "https://openai.com/index/introducing-openai-for-chile": {
+      "title": "Introducing OpenAI for Chile",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "hash": "c88f9ef5a878730b",
+      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
       "published_at": "2026-11-17T00:00:00Z",
       "text": ""
     },
@@ -786,22 +802,6 @@
       "hash": "21af3646cf04e0d2",
       "summary": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
       "published_at": "2026-11-16T00:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/business/customer-stories/holiday-extras-dots": {
-      "title": "At Holiday Extras, dots get to work before anyone asks",
-      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-      "hash": "f2fff95d2b5eb43c",
-      "summary": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-      "published_at": "2026-11-16T00:00:00Z",
-      "text": ""
-    },
-    "https://openai.com/index/step-toward-defining-the-standard-model": {
-      "title": "A step toward defining the Standard Model on a lattice",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "hash": "5cc4da0f27a42e3b",
-      "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-      "published_at": "2026-11-15T22:00:01Z",
       "text": ""
     }
   },
@@ -1107,7 +1107,9 @@
     "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
     "https://openai.com/index/chatgpt-financial-services-updates",
     "https://openai.com/index/openai-safety-cases-update",
-    "https://openai.com/index/opening-an-openai-office-in-canada"
+    "https://openai.com/index/opening-an-openai-office-in-canada",
+    "https://openai.com/index/animating-worlds",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1"
   ],
   "scope": "https://openai.com/news/rss.xml|100|None"
 }

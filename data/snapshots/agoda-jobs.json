@@ -1,7 +1,7 @@
 {
   "source_id": "agoda-jobs",
-  "taken_at": "2026-12-23T03:21:40.752439Z",
-  "etag": "W/\"218922471213650b827aedf9127fa9b3\"",
+  "taken_at": "2026-12-24T03:20:55.393421Z",
+  "etag": "W/\"4f23fd2ca6473ab654c580ee13621aa0\"",
   "last_modified": null,
   "items": {
     "8129477": {
@@ -338,14 +338,6 @@
       "hash": "fb9a335ae43adba4",
       "summary": "",
       "published_at": "2026-11-16T13:13:30Z",
-      "text": ""
-    },
-    "8230094": {
-      "title": "Associate Director, Product Legal (Bangkok-based, Relocation Provided)",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8230094",
-      "hash": "f51b90f7e8fb35fa",
-      "summary": "",
-      "published_at": "2026-09-25T06:56:29Z",
       "text": ""
     },
     "8392669": {
@@ -1348,20 +1340,20 @@
       "published_at": "2026-11-05T08:23:20Z",
       "text": ""
     },
-    "8352261": {
-      "title": "Regional Manager, Operations (Based in Yokohama)",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8352261",
-      "hash": "ec8ed0bb7a443319",
-      "summary": "",
-      "published_at": "2026-11-05T08:24:48Z",
-      "text": ""
-    },
     "8232454": {
       "title": "Regional Manager, Operations (Based in Yokohama)",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/8232454",
       "hash": "ec8ed0bb7a443319",
       "summary": "",
       "published_at": "2026-09-25T03:40:32Z",
+      "text": ""
+    },
+    "8352261": {
+      "title": "Regional Manager, Operations (Based in Yokohama)",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8352261",
+      "hash": "ec8ed0bb7a443319",
+      "summary": "",
+      "published_at": "2026-11-05T08:24:48Z",
       "text": ""
     },
     "8401692": {
@@ -1596,20 +1588,20 @@
       "published_at": "2026-11-24T05:30:08Z",
       "text": ""
     },
-    "8505642": {
-      "title": "Senior Manager, Hotel Programs",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8505642",
-      "hash": "29284e8e033354a1",
-      "summary": "",
-      "published_at": "2026-12-22T18:59:19Z",
-      "text": ""
-    },
     "8509730": {
       "title": "Senior Manager, Hotel Programs",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/8509730",
       "hash": "29284e8e033354a1",
       "summary": "",
       "published_at": "2026-12-22T19:06:07Z",
+      "text": ""
+    },
+    "8505642": {
+      "title": "Senior Manager, Hotel Programs",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8505642",
+      "hash": "29284e8e033354a1",
+      "summary": "",
+      "published_at": "2026-12-22T18:59:19Z",
       "text": ""
     },
     "8260715": {
@@ -1914,6 +1906,14 @@
       "hash": "752a539ea90d19d2",
       "summary": "",
       "published_at": "2025-03-28T03:40:28Z",
+      "text": ""
+    },
+    "8263843": {
+      "title": "Staff Software Engineer, GenAI",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8263843",
+      "hash": "915b9e56541e6bf5",
+      "summary": "",
+      "published_at": "2026-10-08T10:26:07Z",
       "text": ""
     },
     "7388078": {
@@ -2332,6 +2332,30 @@
       "published_at": "2026-12-09T05:36:54Z",
       "text": ""
     },
+    "8510559": {
+      "title": "Talent Acquistion Partner (Cairo-based)",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8510559",
+      "hash": "13f80a7f33ff3496",
+      "summary": "",
+      "published_at": "2026-12-23T04:49:55Z",
+      "text": ""
+    },
+    "8511076": {
+      "title": "Tax Data & Analytics Manager (Bangkok Based, Relocation Proviided)",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8511076",
+      "hash": "b36990d9aab91ac6",
+      "summary": "",
+      "published_at": "2026-12-23T09:48:33Z",
+      "text": ""
+    },
+    "8500293": {
+      "title": "Tax Data & Technology Manager (Systems & Tech Build) | Bangkok Based Relocation Provided",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8500293",
+      "hash": "638602b90afb2ae3",
+      "summary": "",
+      "published_at": "2026-12-23T07:13:30Z",
+      "text": ""
+    },
     "8413153": {
       "title": "Tax Data & Technology Senior Specialist (Bangkok Based, Relocation Provided)",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/8413153",
@@ -2370,14 +2394,6 @@
       "hash": "e0aa7e5cde2519e3",
       "summary": "",
       "published_at": "2026-12-03T03:56:25Z",
-      "text": ""
-    },
-    "7515039": {
-      "title": "User Experience Researcher (Bangkok-based, Relocation provided)",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/7515039",
-      "hash": "bc12392d28160968",
-      "summary": "",
-      "published_at": "2026-01-06T03:59:01Z",
       "text": ""
     },
     "8172727": {
@@ -3023,7 +3039,10 @@
     "8509730",
     "8508444",
     "8508762",
-    "7767925"
+    "7767925",
+    "8510559",
+    "8511076",
+    "8500293"
   ],
   "scope": "https://boards-api.greenhouse.io/v1/boards/agoda/jobs|2000|None"
 }

@@ -1,9 +1,33 @@
 {
   "source_id": "continental-china-jobs",
-  "taken_at": "2026-12-21T02:12:21.595893Z",
+  "taken_at": "2026-12-24T03:20:46.705383Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "744000168850679": {
+      "title": "C&D Engineer 电气工程师",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000168850679",
+      "hash": "9ca80c54661988fe",
+      "summary": "",
+      "published_at": "2026-12-24T02:16:12.876000Z",
+      "text": ""
+    },
+    "744000168687409": {
+      "title": "Automotive engineer",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000168687409",
+      "hash": "8e083bad5e1a7a21",
+      "summary": "",
+      "published_at": "2026-12-23T07:39:48.327000Z",
+      "text": ""
+    },
+    "744000168676379": {
+      "title": "Financial Analyst Manager",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000168676379",
+      "hash": "925298d69c9e6534",
+      "summary": "",
+      "published_at": "2026-12-23T03:38:31.684000Z",
+      "text": ""
+    },
     "744000168032509": {
       "title": "CN - Tires - OE Marketing Manager",
       "url": "https://jobs.smartrecruiters.com/Continental/744000168032509",
@@ -108,14 +132,6 @@
       "published_at": "2026-10-13T03:36:20.020000Z",
       "text": ""
     },
-    "744000155145559": {
-      "title": "Quality Engineer - Hot Prep.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000155145559",
-      "hash": "66dbf77c94491a4d",
-      "summary": "",
-      "published_at": "2026-10-13T01:15:26.079000Z",
-      "text": ""
-    },
     "744000151189150": {
       "title": "CN_Sales Representative_Zhejiang",
       "url": "https://jobs.smartrecruiters.com/Continental/744000151189150",
@@ -138,22 +154,6 @@
       "hash": "753318f3086f82a1",
       "summary": "",
       "published_at": "2026-09-21T06:31:30.737000Z",
-      "text": ""
-    },
-    "744000150589459": {
-      "title": "Global Account Quality Manager ContiKit APAC",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000150589459",
-      "hash": "99ab6aa627f14317",
-      "summary": "",
-      "published_at": "2026-09-21T03:10:53.088000Z",
-      "text": ""
-    },
-    "744000149793419": {
-      "title": "Account Manager",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000149793419",
-      "hash": "a759e609e35a7bc9",
-      "summary": "",
-      "published_at": "2026-09-16T07:43:18.328000Z",
       "text": ""
     },
     "744000149793239": {
@@ -284,7 +284,10 @@
     "744000167356779",
     "744000167356769",
     "744000167626919",
-    "744000168032509"
+    "744000168032509",
+    "744000168850679",
+    "744000168687409",
+    "744000168676379"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/Continental/postings?limit=100&country=cn|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

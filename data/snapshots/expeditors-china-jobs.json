@@ -1,9 +1,17 @@
 {
   "source_id": "expeditors-china-jobs",
-  "taken_at": "2026-12-24T03:20:47.012717Z",
+  "taken_at": "2026-12-25T03:11:01.997308Z",
   "etag": null,
   "last_modified": null,
   "items": {
+    "744000168855119": {
+      "title": "Consultant, Trade Operation",
+      "url": "https://jobs.smartrecruiters.com/Expeditors/744000168855119",
+      "hash": "e1a479c967c1c1cb",
+      "summary": "",
+      "published_at": "2026-12-24T05:59:41.803000Z",
+      "text": ""
+    },
     "744000168163629": {
       "title": "Account Manager",
       "url": "https://jobs.smartrecruiters.com/Expeditors/744000168163629",
@@ -79,7 +87,8 @@
     "744000167098162",
     "744000167096069",
     "744000167080389",
-    "744000168163629"
+    "744000168163629",
+    "744000168855119"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/Expeditors/postings?limit=100&country=cn|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

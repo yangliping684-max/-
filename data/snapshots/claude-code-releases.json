@@ -1,9 +1,17 @@
 {
   "source_id": "claude-code-releases",
-  "taken_at": "2026-12-24T03:20:58.161055Z",
-  "etag": "W/\"a5698cce5d5ce7c53c87e894ee687188757156ae2db65d1dd90cc9d3675faf61\"",
+  "taken_at": "2026-12-25T03:11:12.064137Z",
+  "etag": "W/\"3a8296801aae4c73b145ee1aed77ab5f143a2dc947d28e6e57baeccf65b1f030\"",
   "last_modified": null,
   "items": {
+    "495551376": {
+      "title": "v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "hash": "5c5e80f6ae8c6b9c",
+      "summary": "## What's changed\n- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing",
+      "published_at": "2026-12-24T03:55:01Z",
+      "text": ""
+    },
     "493905807": {
       "title": "v2.1.357",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
@@ -235,14 +243,6 @@
       "summary": "## What's changed\n- Fixed a security issue in how zstd-compressed responses are decoded\n- Added a spinner tip in VS Code and similar integrated terminals about re-running a notebook cell, shown once Claude has read or edited a Jupyter notebook\n- Added a line under the error shown when your organization's policy blocks a request, saying how to continue: run `/rewind` and change the message, or run `/clear`\n- Added a note for Claude when a sandboxed `git checkout`, `git stash` or autostash pull cannot update protected files such as those in `.claude`\n- Fixed `/security-review` and skills' inlin…",
       "published_at": "2026-11-13T20:40:01Z",
       "text": ""
-    },
-    "443483677": {
-      "title": "v2.1.323",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
-      "hash": "e0330e5786912a02",
-      "summary": "## What's changed\n- Added Code Mode, an experimental opt-in in which Claude writes JavaScript to call its tools; see https://code.claude.com/docs/en/code-mode to turn it on, or to turn it off for an organization\n- Added `engines[\"claude-code\"]` to `plugin.json`: plugins outside their stated Claude Code version range are not installed, updated or loaded, and install and update pick the newest version that fits\n- Added type checking of a plugin's TypeScript hooks module to `claude plugin validate`; each finding is a warning, and `--strict` fails on it\n- Added to `claude plugin validate` the `$`…",
-      "published_at": "2026-11-12T22:12:13Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -326,7 +326,8 @@
     "491613170",
     "493905807",
     "493306597",
-    "492297121"
+    "492297121",
+    "495551376"
   ],
   "scope": "https://github.com/anthropics/claude-code|50|None"
 }

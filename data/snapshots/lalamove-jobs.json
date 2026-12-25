@@ -1,7 +1,7 @@
 {
   "source_id": "lalamove-jobs",
-  "taken_at": "2026-12-24T03:20:53.085613Z",
-  "etag": "W/\"131649-ydYs7zo7GfOjfxQChwWTgJQ+CpE\"",
+  "taken_at": "2026-12-25T03:11:08.093942Z",
+  "etag": "W/\"134813-NRdFLhWofC8v6Auodud2qtQFg/8\"",
   "last_modified": null,
   "items": {
     "19f495a2-0d47-4db9-8eb9-db560d9e0426": {
@@ -260,6 +260,14 @@
       "published_at": "2026-12-23T06:11:11.462000Z",
       "text": ""
     },
+    "176825cd-3813-44c3-83af-64a20e2cdf04": {
+      "title": "Customer Service Team Leader (Contact Center) - HCMC, Vietnam",
+      "url": "https://jobs.lever.co/lalamove/176825cd-3813-44c3-83af-64a20e2cdf04",
+      "hash": "482d5c3b2bc4a264",
+      "summary": "",
+      "published_at": "2023-10-05T08:30:56.842000Z",
+      "text": ""
+    },
     "d90d9fc1-d898-43db-9557-57e331e3d574": {
       "title": "Customer Services Assistant Manager",
       "url": "https://jobs.lever.co/lalamove/d90d9fc1-d898-43db-9557-57e331e3d574",
@@ -330,6 +338,14 @@
       "hash": "78f73153d43a6689",
       "summary": "",
       "published_at": "2026-12-03T02:01:34.537000Z",
+      "text": ""
+    },
+    "70d49bbf-de7b-4e03-8100-f7dfcbcbd392": {
+      "title": "Driver Operations Associate",
+      "url": "https://jobs.lever.co/lalamove/70d49bbf-de7b-4e03-8100-f7dfcbcbd392",
+      "hash": "78f73153d43a6689",
+      "summary": "",
+      "published_at": "2026-12-24T07:12:01.329000Z",
       "text": ""
     },
     "f83bb900-c4af-4439-b5d8-ecc559a4b0fc": {
@@ -628,14 +644,6 @@
       "published_at": "2026-12-23T07:59:34.183000Z",
       "text": ""
     },
-    "176825cd-3813-44c3-83af-64a20e2cdf04": {
-      "title": "Lead, Customer Service - HCMC, Vietnam",
-      "url": "https://jobs.lever.co/lalamove/176825cd-3813-44c3-83af-64a20e2cdf04",
-      "hash": "c2f8001ef656a52b",
-      "summary": "",
-      "published_at": "2023-10-05T08:30:56.842000Z",
-      "text": ""
-    },
     "6b9da51b-97e4-400e-92de-b0099c43f3cd": {
       "title": "Lead, Data Analytics",
       "url": "https://jobs.lever.co/lalamove/6b9da51b-97e4-400e-92de-b0099c43f3cd",
@@ -844,20 +852,20 @@
       "published_at": "2026-11-30T03:41:07.485000Z",
       "text": ""
     },
+    "cce7e59a-a3f2-4483-9e87-6aa9a459c969": {
+      "title": "Sales Associate",
+      "url": "https://jobs.lever.co/lalamove/cce7e59a-a3f2-4483-9e87-6aa9a459c969",
+      "hash": "29b60b94728a1cc5",
+      "summary": "",
+      "published_at": "2026-12-24T13:37:10.993000Z",
+      "text": ""
+    },
     "e5037c55-9f04-4867-a684-4c7d904d5726": {
       "title": "Sales Associate",
       "url": "https://jobs.lever.co/lalamove/e5037c55-9f04-4867-a684-4c7d904d5726",
       "hash": "29b60b94728a1cc5",
       "summary": "",
       "published_at": "2026-04-01T15:10:29.116000Z",
-      "text": ""
-    },
-    "eae5051f-b055-4b8a-9ab4-3d090752cc9e": {
-      "title": "Sales Associate",
-      "url": "https://jobs.lever.co/lalamove/eae5051f-b055-4b8a-9ab4-3d090752cc9e",
-      "hash": "29b60b94728a1cc5",
-      "summary": "",
-      "published_at": "2026-12-07T23:06:56.310000Z",
       "text": ""
     },
     "f8e038f4-caf8-4ca2-bd95-34d78cd4a1c9": {
@@ -1442,7 +1450,9 @@
     "77d06025-cff9-4e77-a608-15f4eb01751d",
     "34b581b6-458e-4027-9d7f-982af137178c",
     "5f740538-f22f-4e0f-94e9-209e42fead4b",
-    "d9694b66-cd6d-40bf-8011-7908cc94d62a"
+    "d9694b66-cd6d-40bf-8011-7908cc94d62a",
+    "70d49bbf-de7b-4e03-8100-f7dfcbcbd392",
+    "cce7e59a-a3f2-4483-9e87-6aa9a459c969"
   ],
   "scope": "https://api.lever.co/v0/postings/lalamove?mode=json|2000|None"
 }

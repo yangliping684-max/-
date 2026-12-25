@@ -1,47 +1,47 @@
 {
   "source_id": "openai-codex-releases",
-  "taken_at": "2026-12-24T03:21:41.602799Z",
-  "etag": "W/\"4b4859b5d7b42931bab021cb4e2b7fe0b55444a607e92c6e951d537240fdb077\"",
+  "taken_at": "2026-12-25T03:11:48.699284Z",
+  "etag": "W/\"5d5b7aef2e637a20d3e7098255670162ac7885c0f3b8a235e6da564a28dea2d9\"",
   "last_modified": null,
   "items": {
-    "495483251": {
-      "title": "0.181.0-alpha.14 (rust-v0.181.0-alpha.14)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
-      "hash": "b1e65ba417598afc",
-      "summary": "Release 0.181.0-alpha.14",
-      "published_at": "2026-12-24T01:39:17Z",
+    "496810971": {
+      "title": "0.181.0-alpha.21 (rust-v0.181.0-alpha.21)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
+      "hash": "fb7919d2f669b0bc",
+      "summary": "Release 0.181.0-alpha.21",
+      "published_at": "2026-12-25T01:41:49Z",
       "text": ""
     },
-    "493867928": {
-      "title": "0.180.0 (rust-v0.180.0)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
-      "hash": "3e3d65e3ac5c1903",
-      "summary": "## New Features\n- Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378)\n- Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947)\n- Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (#68884)\n- Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#683…",
-      "published_at": "2026-12-23T01:47:07Z",
+    "496735185": {
+      "title": "0.181.0-alpha.20 (rust-v0.181.0-alpha.20)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20",
+      "hash": "731ffe658edf0404",
+      "summary": "Release 0.181.0-alpha.20",
+      "published_at": "2026-12-24T23:52:51Z",
       "text": ""
     },
-    "494594180": {
-      "title": "0.181.0-alpha.9 (rust-v0.181.0-alpha.9)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.9",
-      "hash": "dce524c00ffb4daf",
-      "summary": "Release 0.181.0-alpha.9",
-      "published_at": "2026-12-23T13:02:14Z",
+    "496664829": {
+      "title": "0.181.0-alpha.19 (rust-v0.181.0-alpha.19)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
+      "hash": "fc66cbe75bc94506",
+      "summary": "Release 0.181.0-alpha.19",
+      "published_at": "2026-12-24T22:18:05Z",
       "text": ""
     },
-    "494449871": {
-      "title": "0.181.0-alpha.8 (rust-v0.181.0-alpha.8)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.8",
-      "hash": "5b6275d485d8ba0e",
-      "summary": "Release 0.181.0-alpha.8",
-      "published_at": "2026-12-23T11:08:25Z",
+    "496456015": {
+      "title": "0.181.0-alpha.18 (rust-v0.181.0-alpha.18)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
+      "hash": "ca4cffce6c3cabc1",
+      "summary": "Release 0.181.0-alpha.18",
+      "published_at": "2026-12-24T18:09:07Z",
       "text": ""
     },
-    "494302660": {
-      "title": "0.181.0-alpha.7 (rust-v0.181.0-alpha.7)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.7",
-      "hash": "1b6e4040f8dc0d68",
-      "summary": "Release 0.181.0-alpha.7",
-      "published_at": "2026-12-23T09:14:45Z",
+    "496353455": {
+      "title": "0.181.0-alpha.17 (rust-v0.181.0-alpha.17)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17",
+      "hash": "32a3dc1a914adcbc",
+      "summary": "Release 0.181.0-alpha.17",
+      "published_at": "2026-12-24T16:28:08Z",
       "text": ""
     }
   },
@@ -241,7 +241,12 @@
     "495483251",
     "494594180",
     "494449871",
-    "494302660"
+    "494302660",
+    "496810971",
+    "496735185",
+    "496664829",
+    "496456015",
+    "496353455"
   ],
   "scope": "https://github.com/openai/codex|5|None"
 }

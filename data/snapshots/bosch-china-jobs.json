@@ -1,23 +1,407 @@
 {
   "source_id": "bosch-china-jobs",
-  "taken_at": "2026-12-24T03:21:07.551831Z",
+  "taken_at": "2026-12-25T03:11:21.078862Z",
   "etag": null,
   "last_modified": null,
   "items": {
-    "744000168851189": {
-      "title": "Project purchasing Engineer_PPS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168851189",
-      "hash": "ebf42b4492f4377e",
+    "744000168963009": {
+      "title": "产品成本控制_PS_RBCW",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168963009",
+      "hash": "575e8c2977f4d5dc",
       "summary": "",
-      "published_at": "2026-12-24T02:44:23.003000Z",
+      "published_at": "2026-12-25T03:07:03.444000Z",
       "text": ""
     },
-    "744000168840149": {
-      "title": "AI Creative & UI Designer_BD",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168840149",
-      "hash": "dbe64e830ec8a17e",
+    "744000168962969": {
+      "title": "过程质量工程师(济南)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168962969",
+      "hash": "b542ee60abc0f9b1",
       "summary": "",
-      "published_at": "2026-12-24T01:27:21.953000Z",
+      "published_at": "2026-12-25T03:06:27.453000Z",
+      "text": ""
+    },
+    "744000168962939": {
+      "title": "高压电池销售工程师_PS_RBCW",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168962939",
+      "hash": "d56a8dfe9dd1bed5",
+      "summary": "",
+      "published_at": "2026-12-25T03:02:45.328000Z",
+      "text": ""
+    },
+    "744000168962899": {
+      "title": "电芯项目经理_PS_RBCW",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168962899",
+      "hash": "6a567c039e3661bc",
+      "summary": "",
+      "published_at": "2026-12-25T02:58:50.281000Z",
+      "text": ""
+    },
+    "744000168962859": {
+      "title": "ADAS软件项目经理_BCSC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168962859",
+      "hash": "517d50c744e2cbaf",
+      "summary": "",
+      "published_at": "2026-12-25T02:57:43.612000Z",
+      "text": ""
+    },
+    "744000168962819": {
+      "title": "高压电池包测试与验证工程师_PS_RBCW",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168962819",
+      "hash": "1187539126b5bb94",
+      "summary": "",
+      "published_at": "2026-12-25T02:55:07.304000Z",
+      "text": ""
+    },
+    "744000168962719": {
+      "title": "高压电池机械工程师_PS_RBCW",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168962719",
+      "hash": "e774166c037a89c6",
+      "summary": "",
+      "published_at": "2026-12-25T02:46:25.192000Z",
+      "text": ""
+    },
+    "744000168962619": {
+      "title": "电机机械设计工程师_PS_RBCW",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168962619",
+      "hash": "5571f834f06dee52",
+      "summary": "",
+      "published_at": "2026-12-25T02:40:30.011000Z",
+      "text": ""
+    },
+    "744000168962299": {
+      "title": "电力电子硬件专家_PS_RBCW",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168962299",
+      "hash": "8a7b0aca1ec08942",
+      "summary": "",
+      "published_at": "2026-12-25T02:36:11.011000Z",
+      "text": ""
+    },
+    "744000168962209": {
+      "title": "电力电子系统专家_PS_RBCW",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168962209",
+      "hash": "fdfae4ef98aaea61",
+      "summary": "",
+      "published_at": "2026-12-25T02:34:11.984000Z",
+      "text": ""
+    },
+    "744000168962179": {
+      "title": "Sr. Engineering Controller_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168962179",
+      "hash": "178590b25876c5aa",
+      "summary": "",
+      "published_at": "2026-12-25T02:31:32.545000Z",
+      "text": ""
+    },
+    "744000168957475": {
+      "title": "自动化测试工程师(嵌入式方向_BCSC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168957475",
+      "hash": "ff7303c08ce73f5e",
+      "summary": "",
+      "published_at": "2026-12-25T01:58:20.195000Z",
+      "text": ""
+    },
+    "744000168922728": {
+      "title": "电机控制算法专家_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168922728",
+      "hash": "f1d9ac4bada03acc",
+      "summary": "",
+      "published_at": "2026-12-25T01:00:22.960000Z",
+      "text": ""
+    },
+    "744000168895640": {
+      "title": "项目采购工程师_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168895640",
+      "hash": "f3f342c773c2e173",
+      "summary": "",
+      "published_at": "2026-12-24T13:40:10.843000Z",
+      "text": ""
+    },
+    "744000168895190": {
+      "title": "过程质量技术员_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168895190",
+      "hash": "f35a1fb7dcae2674",
+      "summary": "",
+      "published_at": "2026-12-24T13:31:06.270000Z",
+      "text": ""
+    },
+    "744000168892484": {
+      "title": "资深工艺开发工程师(滚珠丝杠)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168892484",
+      "hash": "344464b3e6979de6",
+      "summary": "",
+      "published_at": "2026-12-24T12:43:28.144000Z",
+      "text": ""
+    },
+    "744000168892159": {
+      "title": "工业AI数据科学家_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168892159",
+      "hash": "0ed80a2eb67ceb60",
+      "summary": "",
+      "published_at": "2026-12-24T12:36:29.883000Z",
+      "text": ""
+    },
+    "744000168890634": {
+      "title": "客户质量工程师(底盘制动系统)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168890634",
+      "hash": "5b4ec8df528dec7b",
+      "summary": "",
+      "published_at": "2026-12-24T12:19:22.186000Z",
+      "text": ""
+    },
+    "744000168889779": {
+      "title": "自动化软件工程师_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168889779",
+      "hash": "03c5f33bd598fd79",
+      "summary": "",
+      "published_at": "2026-12-24T11:58:14.239000Z",
+      "text": ""
+    },
+    "744000168876720": {
+      "title": "大客户项目管理 (车辆运动控制系统)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168876720",
+      "hash": "7ce0b25513ccf7db",
+      "summary": "",
+      "published_at": "2026-12-24T10:10:22.533000Z",
+      "text": ""
+    },
+    "744000168875129": {
+      "title": "非标自动化设备维修技术员_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168875129",
+      "hash": "0ae8426df0e326f8",
+      "summary": "",
+      "published_at": "2026-12-24T09:53:57.501000Z",
+      "text": ""
+    },
+    "744000168874842": {
+      "title": "Air Conditioning & Heat Pump Technician(空调热泵技师)_HC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168874842",
+      "hash": "a17cf306dc29c3f8",
+      "summary": "",
+      "published_at": "2026-12-24T09:53:56.074000Z",
+      "text": ""
+    },
+    "744000168874520": {
+      "title": "Air Conditioning & Heat Pump Technician(空调热泵技师)_HC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168874520",
+      "hash": "a17cf306dc29c3f8",
+      "summary": "",
+      "published_at": "2026-12-24T09:50:27.146000Z",
+      "text": ""
+    },
+    "744000168874059": {
+      "title": "Air Conditioning & Heat Pump Technician(空调热泵技师)_HC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168874059",
+      "hash": "a17cf306dc29c3f8",
+      "summary": "",
+      "published_at": "2026-12-24T09:46:35.223000Z",
+      "text": ""
+    },
+    "744000168872919": {
+      "title": "Air Conditioning & Heat Pump Technician(空调热泵技师)_HC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168872919",
+      "hash": "a17cf306dc29c3f8",
+      "summary": "",
+      "published_at": "2026-12-24T09:38:55.048000Z",
+      "text": ""
+    },
+    "744000168872549": {
+      "title": "CNC设备维修工程师_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168872549",
+      "hash": "105271c76ca0e0da",
+      "summary": "",
+      "published_at": "2026-12-24T09:36:25.029000Z",
+      "text": ""
+    },
+    "744000168870910": {
+      "title": "资深ADAS HIL仿真测试工程师_BCSC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168870910",
+      "hash": "9d734479c81d67a3",
+      "summary": "",
+      "published_at": "2026-12-24T09:25:48.976000Z",
+      "text": ""
+    },
+    "744000168870414": {
+      "title": "Foreign Trade Specialist_GS",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168870414",
+      "hash": "fdae8bc44910ae3b",
+      "summary": "",
+      "published_at": "2026-12-24T09:24:33.038000Z",
+      "text": ""
+    },
+    "744000168870409": {
+      "title": "CNC设备维修助理工程师_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168870409",
+      "hash": "c6c89641319e7cd3",
+      "summary": "",
+      "published_at": "2026-12-24T09:22:08.724000Z",
+      "text": ""
+    },
+    "744000168868808": {
+      "title": "集成电路FPGA工程师_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168868808",
+      "hash": "7e9d95dbbc999218",
+      "summary": "",
+      "published_at": "2026-12-24T09:12:17.619000Z",
+      "text": ""
+    },
+    "744000168868559": {
+      "title": "Junior Business digital Specialist_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168868559",
+      "hash": "90130bf1aa4aa7e4",
+      "summary": "",
+      "published_at": "2026-12-24T09:11:30.375000Z",
+      "text": ""
+    },
+    "744000168867999": {
+      "title": "卓越零售运营_HC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168867999",
+      "hash": "17a1cfbe05fca7be",
+      "summary": "",
+      "published_at": "2026-12-24T09:07:23.162000Z",
+      "text": ""
+    },
+    "744000168867859": {
+      "title": "高级工艺工程师_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168867859",
+      "hash": "7b7fdcb42ae4ace2",
+      "summary": "",
+      "published_at": "2026-12-24T09:06:38.584000Z",
+      "text": ""
+    },
+    "744000168866115": {
+      "title": "PLC电气工程师_SO",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168866115",
+      "hash": "f27c64678ba59eae",
+      "summary": "",
+      "published_at": "2026-12-24T09:00:40.992000Z",
+      "text": ""
+    },
+    "744000168866225": {
+      "title": "半导体客户质量工程师_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168866225",
+      "hash": "b73c400525ce414c",
+      "summary": "",
+      "published_at": "2026-12-24T08:59:15.380000Z",
+      "text": ""
+    },
+    "744000168866239": {
+      "title": "传感器客户质量工程师_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168866239",
+      "hash": "8f9bf9aaf78f8dde",
+      "summary": "",
+      "published_at": "2026-12-24T08:55:26.886000Z",
+      "text": ""
+    },
+    "744000168865464": {
+      "title": "自动化解决方案工程师_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168865464",
+      "hash": "405425ac2c2fe77d",
+      "summary": "",
+      "published_at": "2026-12-24T08:51:19.751000Z",
+      "text": ""
+    },
+    "744000168864849": {
+      "title": "物流自动化项目经理_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168864849",
+      "hash": "d46006e8ef23be5b",
+      "summary": "",
+      "published_at": "2026-12-24T08:44:47.371000Z",
+      "text": ""
+    },
+    "744000168864489": {
+      "title": "Financial Business Partner_GS",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168864489",
+      "hash": "b3c26d0c442004df",
+      "summary": "",
+      "published_at": "2026-12-24T08:40:50.036000Z",
+      "text": ""
+    },
+    "744000168863730": {
+      "title": "NPI Project Manager_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168863730",
+      "hash": "21ffdbc949c80102",
+      "summary": "",
+      "published_at": "2026-12-24T08:38:51.823000Z",
+      "text": ""
+    },
+    "744000168860489": {
+      "title": "Supply Chain Manager Assembly / Foundry Logistics_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168860489",
+      "hash": "352125dc7acdd454",
+      "summary": "",
+      "published_at": "2026-12-24T08:02:32.098000Z",
+      "text": ""
+    },
+    "744000168858279": {
+      "title": "Electronics Engineering Development Director-EM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168858279",
+      "hash": "53c33d5dc791608e",
+      "summary": "",
+      "published_at": "2026-12-24T07:12:55.707000Z",
+      "text": ""
+    },
+    "744000168857139": {
+      "title": "中国区电子工程开发总监-EM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168857139",
+      "hash": "b91382f2c5549b59",
+      "summary": "",
+      "published_at": "2026-12-24T06:45:11.543000Z",
+      "text": ""
+    },
+    "744000168856449": {
+      "title": "项目研发工程师/Project Engineer for Drill Bits_PT",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168856449",
+      "hash": "a5fcbe18d69e0a31",
+      "summary": "",
+      "published_at": "2026-12-24T06:20:48.217000Z",
+      "text": ""
+    },
+    "744000168856309": {
+      "title": "Cost Controller/成本控制专员_XC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168856309",
+      "hash": "55711fdd6bb0b670",
+      "summary": "",
+      "published_at": "2026-12-24T06:16:22.042000Z",
+      "text": ""
+    },
+    "744000168856219": {
+      "title": "产品经理/Product Manager for Hand Tools_PT",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168856219",
+      "hash": "df781017e444482a",
+      "summary": "",
+      "published_at": "2026-12-24T06:11:13.519000Z",
+      "text": ""
+    },
+    "744000168855169": {
+      "title": "研发项目经理/Project Manager for Hand Tools_PT",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168855169",
+      "hash": "d4379c0427ece12f",
+      "summary": "",
+      "published_at": "2026-12-24T05:59:44.871000Z",
+      "text": ""
+    },
+    "744000168854819": {
+      "title": "项目研发工程师/Project Engineer for Hand Tools_PT",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168854819",
+      "hash": "63ccbd0da6428070",
+      "summary": "",
+      "published_at": "2026-12-24T05:44:40.001000Z",
+      "text": ""
+    },
+    "744000168853209": {
+      "title": "集成电路数字设计工程师_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168853209",
+      "hash": "96dc338ff09d4415",
+      "summary": "",
+      "published_at": "2026-12-24T04:01:27.281000Z",
+      "text": ""
+    },
+    "744000168852929": {
+      "title": "集成电路CAD工程师_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168852929",
+      "hash": "28002a9df8803c07",
+      "summary": "",
+      "published_at": "2026-12-24T03:56:43.343000Z",
       "text": ""
     },
     "744000168677099": {
@@ -66,14 +450,6 @@
       "hash": "9bbb6d6cbfeaa969",
       "summary": "",
       "published_at": "2026-12-22T08:40:07.318000Z",
-      "text": ""
-    },
-    "744000168471169": {
-      "title": "传感器数据融合算法工程师-XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168471169",
-      "hash": "b691db521e48cda1",
-      "summary": "",
-      "published_at": "2026-12-22T08:33:28.909000Z",
       "text": ""
     },
     "744000168458770": {
@@ -324,14 +700,6 @@
       "published_at": "2026-12-16T07:01:45.942000Z",
       "text": ""
     },
-    "744000167364359": {
-      "title": "Senior Manager for Operation_ RBLC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167364359",
-      "hash": "c212740eb106d1a0",
-      "summary": "",
-      "published_at": "2026-12-16T06:18:48.099000Z",
-      "text": ""
-    },
     "744000167357251": {
       "title": "Team leader for M/PUR92",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167357251",
@@ -378,14 +746,6 @@
       "hash": "62756841f24b0dab",
       "summary": "",
       "published_at": "2026-12-16T02:28:25.532000Z",
-      "text": ""
-    },
-    "744000167353499": {
-      "title": "Technical Project Manager for CVE_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167353499",
-      "hash": "b41c69f0d0c99575",
-      "summary": "",
-      "published_at": "2026-12-16T02:28:07.280000Z",
       "text": ""
     },
     "744000167160895": {
@@ -460,14 +820,6 @@
       "published_at": "2026-12-15T05:40:37.914000Z",
       "text": ""
     },
-    "744000167088279": {
-      "title": "客户质量工程师(制动)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167088279",
-      "hash": "3eeb4763800e41f9",
-      "summary": "",
-      "published_at": "2026-12-15T05:38:36.433000Z",
-      "text": ""
-    },
     "744000167079429": {
       "title": "无线电法规认证协调专家_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167079429",
@@ -522,14 +874,6 @@
       "hash": "5666b4455031a5be",
       "summary": "",
       "published_at": "2026-12-11T02:04:44.789000Z",
-      "text": ""
-    },
-    "744000166410979": {
-      "title": "CNC设备维修工程师_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166410979",
-      "hash": "105271c76ca0e0da",
-      "summary": "",
-      "published_at": "2026-12-10T10:11:39.936000Z",
       "text": ""
     },
     "744000166385185": {
@@ -594,38 +938,6 @@
       "hash": "7e6e5fab1da63253",
       "summary": "",
       "published_at": "2026-12-09T12:29:23.584000Z",
-      "text": ""
-    },
-    "744000166132566": {
-      "title": "Technology Coordinator (eAxle)_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166132566",
-      "hash": "ac5a3abeced4fc88",
-      "summary": "",
-      "published_at": "2026-12-09T06:44:04.484000Z",
-      "text": ""
-    },
-    "744000166124219": {
-      "title": "Project Supervisor for HEV_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166124219",
-      "hash": "d2ee7e5ecc1cd0bc",
-      "summary": "",
-      "published_at": "2026-12-09T05:13:13.399000Z",
-      "text": ""
-    },
-    "744000166120339": {
-      "title": "自动化软件工程师_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166120339",
-      "hash": "03c5f33bd598fd79",
-      "summary": "",
-      "published_at": "2026-12-09T03:38:48.663000Z",
-      "text": ""
-    },
-    "744000166120099": {
-      "title": "Cost Controller/成本控制专员_XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166120099",
-      "hash": "55711fdd6bb0b670",
-      "summary": "",
-      "published_at": "2026-12-09T03:35:54.369000Z",
       "text": ""
     },
     "744000166116298": {
@@ -748,36 +1060,12 @@
       "published_at": "2026-12-04T05:48:17.319000Z",
       "text": ""
     },
-    "744000164975604": {
-      "title": "行走机械系统与软件开发工程师_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164975604",
-      "hash": "44bdfce2080c5786",
-      "summary": "",
-      "published_at": "2026-12-03T08:35:23.158000Z",
-      "text": ""
-    },
     "744000164956694": {
       "title": "Systems Engineer(Powertrain)_ EM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164956694",
       "hash": "89876cc10500b5af",
       "summary": "",
       "published_at": "2026-12-03T06:16:40.606000Z",
-      "text": ""
-    },
-    "744000164946539": {
-      "title": "Purchasing Project Engineer/项目采购工程师_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164946539",
-      "hash": "0e850efef1220337",
-      "summary": "",
-      "published_at": "2026-12-03T03:09:33.828000Z",
-      "text": ""
-    },
-    "744000164811544": {
-      "title": "电机控制算法专家(PMSM/FOC)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164811544",
-      "hash": "45b9a66dde414f6f",
-      "summary": "",
-      "published_at": "2026-12-02T14:47:01.115000Z",
       "text": ""
     },
     "744000164748449": {
@@ -818,14 +1106,6 @@
       "hash": "0a9cada47b91527a",
       "summary": "",
       "published_at": "2026-12-02T03:30:00.267000Z",
-      "text": ""
-    },
-    "744000164716029": {
-      "title": "Sr.Finance Controller Manager",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164716029",
-      "hash": "52618b1b914f0338",
-      "summary": "",
-      "published_at": "2026-12-02T02:23:09.028000Z",
       "text": ""
     },
     "744000164700779": {
@@ -972,14 +1252,6 @@
       "published_at": "2026-11-26T06:06:16.709000Z",
       "text": ""
     },
-    "744000163807829": {
-      "title": "资深工艺开发工程师(滚珠丝杠)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163807829",
-      "hash": "344464b3e6979de6",
-      "summary": "",
-      "published_at": "2026-11-26T05:32:06.593000Z",
-      "text": ""
-    },
     "744000163803436": {
       "title": "BPS Engineer_MA",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163803436",
@@ -1028,14 +1300,6 @@
       "published_at": "2026-11-25T08:13:34.327000Z",
       "text": ""
     },
-    "744000163623569": {
-      "title": "Project Controlling & Quotation _DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163623569",
-      "hash": "ef88e8900ac6bdb0",
-      "summary": "",
-      "published_at": "2026-11-25T08:11:06.267000Z",
-      "text": ""
-    },
     "744000163611949": {
       "title": "新媒体数字与品牌运营官_ RBLC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163611949",
@@ -1052,36 +1316,12 @@
       "published_at": "2026-11-25T05:59:44.039000Z",
       "text": ""
     },
-    "744000163593413": {
-      "title": "卓越零售运营_HC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163593413",
-      "hash": "17a1cfbe05fca7be",
-      "summary": "",
-      "published_at": "2026-11-25T01:45:17.954000Z",
-      "text": ""
-    },
     "744000163589152": {
       "title": "Embedded Software Engineer_HC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163589152",
       "hash": "75cfa7bdfd3af115",
       "summary": "",
       "published_at": "2026-11-25T01:39:08.547000Z",
-      "text": ""
-    },
-    "744000163490739": {
-      "title": "Simulation Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163490739",
-      "hash": "2f8b9f01a61c3ac4",
-      "summary": "",
-      "published_at": "2026-11-24T15:41:54.161000Z",
-      "text": ""
-    },
-    "744000163412620": {
-      "title": "仓库主管(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163412620",
-      "hash": "dbac4910ee423d3d",
-      "summary": "",
-      "published_at": "2026-11-24T09:24:25.476000Z",
       "text": ""
     },
     "744000163399093": {
@@ -1092,22 +1332,6 @@
       "published_at": "2026-11-24T08:23:19.581000Z",
       "text": ""
     },
-    "744000163390199": {
-      "title": "Sales Supervisor for XDC (多合一控制器)_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163390199",
-      "hash": "893769021c85a0b9",
-      "summary": "",
-      "published_at": "2026-11-24T06:49:34.347000Z",
-      "text": ""
-    },
-    "744000163384299": {
-      "title": "ME/ECT-CN leader_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163384299",
-      "hash": "4cdf7e791e385aad",
-      "summary": "",
-      "published_at": "2026-11-24T05:28:12.042000Z",
-      "text": ""
-    },
     "744000163376369": {
       "title": "Light Commercial Product Manager_HC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163376369",
@@ -1116,60 +1340,12 @@
       "published_at": "2026-11-24T02:31:49.886000Z",
       "text": ""
     },
-    "744000163186790": {
-      "title": "Reliability Engineer for Braking ECU_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163186790",
-      "hash": "b5a76964a1431fc0",
-      "summary": "",
-      "published_at": "2026-11-23T10:34:13.906000Z",
-      "text": ""
-    },
-    "744000163187859": {
-      "title": "Mechanical Design Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163187859",
-      "hash": "2cc3cc58ee1f8914",
-      "summary": "",
-      "published_at": "2026-11-23T10:28:29.735000Z",
-      "text": ""
-    },
-    "744000163185561": {
-      "title": "项目经理_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163185561",
-      "hash": "fb6ba3b33701c068",
-      "summary": "",
-      "published_at": "2026-11-23T10:18:53.971000Z",
-      "text": ""
-    },
-    "744000163170914": {
-      "title": "汽车半导体大客户销售(MEMS/IC/SiC)_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163170914",
-      "hash": "7efba9302be09c89",
-      "summary": "",
-      "published_at": "2026-11-23T09:25:49.020000Z",
-      "text": ""
-    },
     "744000163143559": {
       "title": "功率模块机械设计与热设计工程师_ME",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163143559",
       "hash": "e5cb709aa410f55a",
       "summary": "",
       "published_at": "2026-11-23T06:13:29.575000Z",
-      "text": ""
-    },
-    "744000163141739": {
-      "title": "High Voltage Battery Mechanical Engineer_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163141739",
-      "hash": "797d99881fb357de",
-      "summary": "",
-      "published_at": "2026-11-23T05:31:09.931000Z",
-      "text": ""
-    },
-    "744000163141669": {
-      "title": "High Voltage Battery System Engineer _PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163141669",
-      "hash": "621074c236634278",
-      "summary": "",
-      "published_at": "2026-11-23T05:29:45.501000Z",
       "text": ""
     },
     "744000163135179": {
@@ -1220,54 +1396,6 @@
       "published_at": "2026-11-22T07:07:39.454000Z",
       "text": ""
     },
-    "744000162728659": {
-      "title": "Battery Validation Engineer_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162728659",
-      "hash": "6dd547e95fc3586a",
-      "summary": "",
-      "published_at": "2026-11-20T13:00:28.771000Z",
-      "text": ""
-    },
-    "744000162668749": {
-      "title": "失效分析技术员_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162668749",
-      "hash": "50b9720a42d1b459",
-      "summary": "",
-      "published_at": "2026-11-20T07:43:03.350000Z",
-      "text": ""
-    },
-    "744000162660060": {
-      "title": "物料计划(苏州)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162660060",
-      "hash": "2fa5166ca89c42f8",
-      "summary": "",
-      "published_at": "2026-11-20T06:06:36.435000Z",
-      "text": ""
-    },
-    "744000162659760": {
-      "title": "设备维修技术员_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162659760",
-      "hash": "2c56b25884a87609",
-      "summary": "",
-      "published_at": "2026-11-20T05:59:24.996000Z",
-      "text": ""
-    },
-    "744000162659289": {
-      "title": "IE Technician_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162659289",
-      "hash": "e261933df6181891",
-      "summary": "",
-      "published_at": "2026-11-20T05:42:45.928000Z",
-      "text": ""
-    },
-    "744000162653009": {
-      "title": "Process Expert Thermal Joining Technology_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162653009",
-      "hash": "6f432aa051e1e425",
-      "summary": "",
-      "published_at": "2026-11-20T03:21:05.246000Z",
-      "text": ""
-    },
     "744000162652029": {
       "title": "电磁设计及仿真工程师Electromagnetic Design & Simulation Engineer_EM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162652029",
@@ -1298,14 +1426,6 @@
       "hash": "e147a0a1f69515bd",
       "summary": "",
       "published_at": "2026-11-20T02:16:52.871000Z",
-      "text": ""
-    },
-    "744000162649329": {
-      "title": "Process Expert Fastening Technology_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162649329",
-      "hash": "2ce69d37c10fe3d8",
-      "summary": "",
-      "published_at": "2026-11-20T01:53:32.380000Z",
       "text": ""
     },
     "744000162645373": {
@@ -1348,52 +1468,12 @@
       "published_at": "2026-11-19T05:55:32.898000Z",
       "text": ""
     },
-    "744000162439819": {
-      "title": "Air Conditioning & Heat Pump Technician(空调热泵技师)_HC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162439819",
-      "hash": "a17cf306dc29c3f8",
-      "summary": "",
-      "published_at": "2026-11-19T05:38:40.925000Z",
-      "text": ""
-    },
-    "744000162439569": {
-      "title": "Air Conditioning & Heat Pump Technician(空调热泵技师)_HC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162439569",
-      "hash": "a17cf306dc29c3f8",
-      "summary": "",
-      "published_at": "2026-11-19T05:35:55.666000Z",
-      "text": ""
-    },
-    "744000162439319": {
-      "title": "Air Conditioning & Heat Pump Technician(空调热泵技师)_HC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162439319",
-      "hash": "a17cf306dc29c3f8",
-      "summary": "",
-      "published_at": "2026-11-19T05:32:55.969000Z",
-      "text": ""
-    },
-    "744000162426081": {
-      "title": "Supplier Quality Engineer_MA",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162426081",
-      "hash": "d271469f3fb79e98",
-      "summary": "",
-      "published_at": "2026-11-19T01:42:10.602000Z",
-      "text": ""
-    },
     "744000162279199": {
       "title": "渠道销售代表(武汉)_PT",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162279199",
       "hash": "22105f61b7762196",
       "summary": "",
       "published_at": "2026-11-18T11:51:14.884000Z",
-      "text": ""
-    },
-    "744000162258610": {
-      "title": "Senior System Engineer(eAxle) _ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162258610",
-      "hash": "97095c88a18ac83a",
-      "summary": "",
-      "published_at": "2026-11-18T10:05:17.273000Z",
       "text": ""
     },
     "744000162254789": {
@@ -1410,14 +1490,6 @@
       "hash": "a98a3f666933a884",
       "summary": "",
       "published_at": "2026-11-18T08:13:59.173000Z",
-      "text": ""
-    },
-    "744000162235839": {
-      "title": "硬件项目经理PCM(苏州)_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162235839",
-      "hash": "a9b584ee39109840",
-      "summary": "",
-      "published_at": "2026-11-18T07:52:46.210000Z",
       "text": ""
     },
     "744000162226949": {
@@ -1450,14 +1522,6 @@
       "hash": "1a82f9d696da6f7c",
       "summary": "",
       "published_at": "2026-11-17T02:39:55.058000Z",
-      "text": ""
-    },
-    "744000161952558": {
-      "title": "底盘制动系统机械设计专家_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161952558",
-      "hash": "9db6b2247d23d485",
-      "summary": "",
-      "published_at": "2026-11-17T01:17:58.325000Z",
       "text": ""
     },
     "744000161809089": {
@@ -1508,28 +1572,12 @@
       "published_at": "2026-11-16T03:57:08.606000Z",
       "text": ""
     },
-    "744000161722599": {
-      "title": "Air Conditioning & Heat Pump Technician(空调热泵技师)_HC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161722599",
-      "hash": "a17cf306dc29c3f8",
-      "summary": "",
-      "published_at": "2026-11-16T03:15:03.848000Z",
-      "text": ""
-    },
     "744000161675399": {
       "title": "AI学习与组织能力顾问_RBCN",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161675399",
       "hash": "95a3df25b8ab55f9",
       "summary": "",
       "published_at": "2026-11-15T10:08:02.088000Z",
-      "text": ""
-    },
-    "744000161667199": {
-      "title": "装配工艺开发工程师_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161667199",
-      "hash": "cfc2254614996133",
-      "summary": "",
-      "published_at": "2026-11-15T02:35:29.624000Z",
       "text": ""
     },
     "744000161280439": {
@@ -1548,28 +1596,12 @@
       "published_at": "2026-11-12T11:09:52.105000Z",
       "text": ""
     },
-    "744000161213440": {
-      "title": "电子设计工程师_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161213440",
-      "hash": "65f66691617ed6e6",
-      "summary": "",
-      "published_at": "2026-11-12T03:36:21.094000Z",
-      "text": ""
-    },
     "744000161210479": {
       "title": "智驾台架测试管理_BCSC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161210479",
       "hash": "f0c3361a254d9af9",
       "summary": "",
       "published_at": "2026-11-12T02:13:11.200000Z",
-      "text": ""
-    },
-    "744000161053259": {
-      "title": "投诉主管(供应商质量)_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161053259",
-      "hash": "03f5b2de1df6bcc2",
-      "summary": "",
-      "published_at": "2026-11-11T09:48:27.421000Z",
       "text": ""
     },
     "744000161019279": {
@@ -1594,14 +1626,6 @@
       "hash": "1554bc7ece2d2c50",
       "summary": "",
       "published_at": "2026-11-11T02:15:29.613000Z",
-      "text": ""
-    },
-    "744000161017059": {
-      "title": "液压应用工程师_DCCS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161017059",
-      "hash": "3145b561eed23d71",
-      "summary": "",
-      "published_at": "2026-11-11T01:50:24.367000Z",
       "text": ""
     },
     "744000161016670": {
@@ -1644,60 +1668,12 @@
       "published_at": "2026-11-10T03:23:50.123000Z",
       "text": ""
     },
-    "744000160785539": {
-      "title": "半导体设备技术员_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160785539",
-      "hash": "43af31c8dd106068",
-      "summary": "",
-      "published_at": "2026-11-10T02:50:20.071000Z",
-      "text": ""
-    },
     "744000160785089": {
       "title": "泊车感知算法工程师_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160785089",
       "hash": "f18cd3ddf3f8783e",
       "summary": "",
       "published_at": "2026-11-10T02:41:48.278000Z",
-      "text": ""
-    },
-    "744000160749188": {
-      "title": "控制算法开发工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160749188",
-      "hash": "513bab8d17f08e22",
-      "summary": "",
-      "published_at": "2026-11-10T00:34:58.409000Z",
-      "text": ""
-    },
-    "744000160605399": {
-      "title": "智驾产品经理_XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160605399",
-      "hash": "f6181f51cd81fc8d",
-      "summary": "",
-      "published_at": "2026-11-09T12:45:17.517000Z",
-      "text": ""
-    },
-    "744000160562364": {
-      "title": "eAxle Thermal Engineer _ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160562364",
-      "hash": "05948180ffa7b368",
-      "summary": "",
-      "published_at": "2026-11-09T09:26:51.372000Z",
-      "text": ""
-    },
-    "744000160553029": {
-      "title": "Process Expert – Laser Welding Technology (TJT) _ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160553029",
-      "hash": "cf502ef89d31fcab",
-      "summary": "",
-      "published_at": "2026-11-09T08:27:19.454000Z",
-      "text": ""
-    },
-    "744000160535199": {
-      "title": "Automation Mechanical Designer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160535199",
-      "hash": "78a83ca17ad18d52",
-      "summary": "",
-      "published_at": "2026-11-09T05:27:02.287000Z",
       "text": ""
     },
     "744000160530459": {
@@ -1732,36 +1708,12 @@
       "published_at": "2026-11-06T09:15:18.365000Z",
       "text": ""
     },
-    "744000160074769": {
-      "title": "Senior Product Engineer - LT / 高级产品工程师-线性传动技术_DCCS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160074769",
-      "hash": "c8271b63d57aef8b",
-      "summary": "",
-      "published_at": "2026-11-06T02:52:01.650000Z",
-      "text": ""
-    },
     "744000160057208": {
       "title": "网络安全软件工程师_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160057208",
       "hash": "fc4c2eade292edba",
       "summary": "",
       "published_at": "2026-11-06T02:27:54.543000Z",
-      "text": ""
-    },
-    "744000159764630": {
-      "title": "项目采购工程师(减速机)_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159764630",
-      "hash": "db842d35a0226418",
-      "summary": "",
-      "published_at": "2026-11-05T01:31:18.007000Z",
-      "text": ""
-    },
-    "744000159758260": {
-      "title": "Strategic Buyer_DCCS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159758260",
-      "hash": "71648226c4740c00",
-      "summary": "",
-      "published_at": "2026-11-05T01:26:12.875000Z",
       "text": ""
     },
     "744000159587361": {
@@ -1836,14 +1788,6 @@
       "published_at": "2026-11-04T02:04:01.013000Z",
       "text": ""
     },
-    "744000159324718": {
-      "title": "AI与数据开发工程师_BCI",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159324718",
-      "hash": "ce4169204e077b45",
-      "summary": "",
-      "published_at": "2026-11-03T08:43:21.861000Z",
-      "text": ""
-    },
     "744000159307300": {
       "title": "供应商质量工程师PUQ Purchasing Quality",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159307300",
@@ -1860,14 +1804,6 @@
       "published_at": "2026-11-03T03:39:46.044000Z",
       "text": ""
     },
-    "744000159288659": {
-      "title": "Tribe Lead_BD",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159288659",
-      "hash": "99dc072b2cc21892",
-      "summary": "",
-      "published_at": "2026-11-03T02:43:31.254000Z",
-      "text": ""
-    },
     "744000159286168": {
       "title": "Industrialization Project Manager_EM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159286168",
@@ -1876,28 +1812,12 @@
       "published_at": "2026-11-03T01:40:40.650000Z",
       "text": ""
     },
-    "744000159116379": {
-      "title": "PMI Project Lead_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159116379",
-      "hash": "5ce181fa42554537",
-      "summary": "",
-      "published_at": "2026-11-02T11:51:05.135000Z",
-      "text": ""
-    },
     "744000159086998": {
       "title": "ADAS C++软件工程师(FCT功能控制方向)_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159086998",
       "hash": "e13cfe224e8c3121",
       "summary": "",
       "published_at": "2026-11-02T09:35:36.273000Z",
-      "text": ""
-    },
-    "744000159066799": {
-      "title": "液压阀研发工程师_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159066799",
-      "hash": "1b532ebb362dfe32",
-      "summary": "",
-      "published_at": "2026-11-02T07:57:33.725000Z",
       "text": ""
     },
     "744000159065939": {
@@ -1916,44 +1836,12 @@
       "published_at": "2026-11-02T01:33:11.277000Z",
       "text": ""
     },
-    "744000158705640": {
-      "title": "减速器研发工程师_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158705640",
-      "hash": "628b57a0232513bc",
-      "summary": "",
-      "published_at": "2026-10-30T10:06:57.389000Z",
-      "text": ""
-    },
-    "744000158701897": {
-      "title": "液压研发自动化工程师_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158701897",
-      "hash": "71f50a9e90073fbe",
-      "summary": "",
-      "published_at": "2026-10-30T09:54:21.874000Z",
-      "text": ""
-    },
     "744000158700769": {
       "title": "电气设计工程师 (E-Plan)_BMG",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158700769",
       "hash": "717fa5020dc6a937",
       "summary": "",
       "published_at": "2026-10-30T09:39:58.276000Z",
-      "text": ""
-    },
-    "744000158660819": {
-      "title": "底盘域应用层软件开发工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158660819",
-      "hash": "f6a78fdd48652954",
-      "summary": "",
-      "published_at": "2026-10-30T03:46:03.458000Z",
-      "text": ""
-    },
-    "744000158657889": {
-      "title": "Project Quality Engineer _ DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158657889",
-      "hash": "178c1e3b0818476a",
-      "summary": "",
-      "published_at": "2026-10-30T03:01:17.246000Z",
       "text": ""
     },
     "744000158655099": {
@@ -1970,14 +1858,6 @@
       "hash": "791f66af1ab3c61b",
       "summary": "",
       "published_at": "2026-10-30T01:23:50.067000Z",
-      "text": ""
-    },
-    "744000158444859": {
-      "title": "Sr. AI Enabled Power Electronic Hardware Engineer_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158444859",
-      "hash": "0f5dbe9b57d232b5",
-      "summary": "",
-      "published_at": "2026-10-29T06:42:32.814000Z",
       "text": ""
     },
     "744000158438889": {
@@ -2052,14 +1932,6 @@
       "published_at": "2026-10-28T03:37:12.406000Z",
       "text": ""
     },
-    "744000158198869": {
-      "title": "ME/ECO-CN Group Manager_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158198869",
-      "hash": "d1db2fe2d1f111ba",
-      "summary": "",
-      "published_at": "2026-10-28T02:38:36.539000Z",
-      "text": ""
-    },
     "744000158197989": {
       "title": "工程信息系统(EIS)协调员_PT",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158197989",
@@ -2068,92 +1940,12 @@
       "published_at": "2026-10-28T02:16:05.449000Z",
       "text": ""
     },
-    "744000158010399": {
-      "title": "Sr.Engineering Controller_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158010399",
-      "hash": "06690bc5dcaae57a",
-      "summary": "",
-      "published_at": "2026-10-27T10:38:24.318000Z",
-      "text": ""
-    },
-    "744000158002660": {
-      "title": "Reliability Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158002660",
-      "hash": "9dfb09a6b9a7df67",
-      "summary": "",
-      "published_at": "2026-10-27T09:58:28.851000Z",
-      "text": ""
-    },
-    "744000157973628": {
-      "title": "Project Purchasing Engineer_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157973628",
-      "hash": "edc09202bfa732fc",
-      "summary": "",
-      "published_at": "2026-10-27T07:21:27.101000Z",
-      "text": ""
-    },
-    "744000157960539": {
-      "title": "BMS ASW Fucntion Developer/BMS应用层软件开发工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157960539",
-      "hash": "7af3345165de305c",
-      "summary": "",
-      "published_at": "2026-10-27T05:36:10.842000Z",
-      "text": ""
-    },
-    "744000157955599": {
-      "title": "EVCC ASW Fucntion Developer/EVCC应用层软件开发工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157955599",
-      "hash": "9a118dd1e7cf9f51",
-      "summary": "",
-      "published_at": "2026-10-27T03:39:56.763000Z",
-      "text": ""
-    },
-    "744000157955429": {
-      "title": "EMS ASW Function Developer/EMS应用层软件开发工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157955429",
-      "hash": "cfae64f0486b52a8",
-      "summary": "",
-      "published_at": "2026-10-27T03:38:33.778000Z",
-      "text": ""
-    },
     "744000157954069": {
       "title": "System Requirement Engineer_BCSC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157954069",
       "hash": "c27272748061b81e",
       "summary": "",
       "published_at": "2026-10-27T03:13:27.466000Z",
-      "text": ""
-    },
-    "744000157951714": {
-      "title": "华南销售(LT)_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157951714",
-      "hash": "c62aca5ad5cb2efc",
-      "summary": "",
-      "published_at": "2026-10-27T02:34:10.759000Z",
-      "text": ""
-    },
-    "744000157751359": {
-      "title": "电力电子硬件工程师_DCCX",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157751359",
-      "hash": "d1dd05fa5580e5b9",
-      "summary": "",
-      "published_at": "2026-10-26T09:07:04.734000Z",
-      "text": ""
-    },
-    "744000157742771": {
-      "title": "销售(半导体客户)_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157742771",
-      "hash": "f97ed63273399082",
-      "summary": "",
-      "published_at": "2026-10-26T08:34:38.245000Z",
-      "text": ""
-    },
-    "744000157741419": {
-      "title": "减速机销售_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157741419",
-      "hash": "a6ed3c111ccd60cc",
-      "summary": "",
-      "published_at": "2026-10-26T08:24:16.465000Z",
       "text": ""
     },
     "744000157728919": {
@@ -2284,22 +2076,6 @@
       "published_at": "2026-10-22T03:07:51.026000Z",
       "text": ""
     },
-    "744000156992842": {
-      "title": "数字化工程师(AI方向)_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156992842",
-      "hash": "ffd94406c4cfaaad",
-      "summary": "",
-      "published_at": "2026-10-22T02:50:13.377000Z",
-      "text": ""
-    },
-    "744000156992319": {
-      "title": "Product Manager – Electric Motors & eAxle_EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156992319",
-      "hash": "5e8fc267d6588547",
-      "summary": "",
-      "published_at": "2026-10-22T02:48:28.478000Z",
-      "text": ""
-    },
     "744000156977534": {
       "title": "CNC 数控铣床技工",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156977534",
@@ -2316,44 +2092,12 @@
       "published_at": "2026-10-22T02:14:16.023000Z",
       "text": ""
     },
-    "744000156952107": {
-      "title": "半导体采购质量工程师",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156952107",
-      "hash": "6cd6e5af9fb4ef7e",
-      "summary": "",
-      "published_at": "2026-10-22T01:56:06.078000Z",
-      "text": ""
-    },
-    "744000156942478": {
-      "title": "成本控制专员_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156942478",
-      "hash": "0b666987b82413ba",
-      "summary": "",
-      "published_at": "2026-10-22T01:40:59.083000Z",
-      "text": ""
-    },
-    "744000156941030": {
-      "title": "大客户项目管理 (车辆运动控制系统)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156941030",
-      "hash": "7ce0b25513ccf7db",
-      "summary": "",
-      "published_at": "2026-10-22T01:39:13.109000Z",
-      "text": ""
-    },
     "744000156929362": {
       "title": "电机生产测试工程师Testing Engineer_EM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156929362",
       "hash": "39947efbd7bf6a51",
       "summary": "",
       "published_at": "2026-10-22T01:23:47.600000Z",
-      "text": ""
-    },
-    "744000156926710": {
-      "title": "Acquisition Manager/大客户销售_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156926710",
-      "hash": "c568c52e9905283a",
-      "summary": "",
-      "published_at": "2026-10-22T01:20:47.261000Z",
       "text": ""
     },
     "744000156822100": {
@@ -2396,36 +2140,12 @@
       "published_at": "2026-10-21T09:14:10.360000Z",
       "text": ""
     },
-    "744000156711649": {
-      "title": "项目管理 (非标设备)_BMG",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156711649",
-      "hash": "0d360e6e42390159",
-      "summary": "",
-      "published_at": "2026-10-21T05:26:57.940000Z",
-      "text": ""
-    },
-    "744000156711579": {
-      "title": "SMT Equipment Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156711579",
-      "hash": "6fdfa4622ec742e9",
-      "summary": "",
-      "published_at": "2026-10-21T05:26:38.693000Z",
-      "text": ""
-    },
     "744000156529379": {
       "title": "Supplier Quality Manager_DCCB",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156529379",
       "hash": "b72109057f1f7e1b",
       "summary": "",
       "published_at": "2026-10-20T11:15:49.141000Z",
-      "text": ""
-    },
-    "744000156526019": {
-      "title": "工艺开发项目管理_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156526019",
-      "hash": "a31d8cc8beebe6b8",
-      "summary": "",
-      "published_at": "2026-10-20T10:55:08.007000Z",
       "text": ""
     },
     "744000156488759": {
@@ -2450,22 +2170,6 @@
       "hash": "b23ff48db6072924",
       "summary": "",
       "published_at": "2026-10-20T07:45:53.483000Z",
-      "text": ""
-    },
-    "744000156465548": {
-      "title": "软件项目管理/SW PCM_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156465548",
-      "hash": "e18689bfdd2e69b9",
-      "summary": "",
-      "published_at": "2026-10-20T05:40:35.321000Z",
-      "text": ""
-    },
-    "744000156465219": {
-      "title": "Production Manager_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156465219",
-      "hash": "04784440bff0f9c1",
-      "summary": "",
-      "published_at": "2026-10-20T05:34:37.601000Z",
       "text": ""
     },
     "744000156460669": {
@@ -2498,14 +2202,6 @@
       "hash": "ff2ae8866e827ef7",
       "summary": "",
       "published_at": "2026-10-20T03:09:02.924000Z",
-      "text": ""
-    },
-    "744000156457960": {
-      "title": "Commercial Buyer(Stamping Parts)_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156457960",
-      "hash": "ec589e774a2f2de1",
-      "summary": "",
-      "published_at": "2026-10-20T02:58:30.079000Z",
       "text": ""
     },
     "744000156457429": {
@@ -2570,14 +2266,6 @@
       "hash": "38570c39fab7b016",
       "summary": "",
       "published_at": "2026-10-19T05:16:41.200000Z",
-      "text": ""
-    },
-    "744000156179239": {
-      "title": "Application Engineer_DCCS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156179239",
-      "hash": "9b1272bbae7131b0",
-      "summary": "",
-      "published_at": "2026-10-18T07:28:14.846000Z",
       "text": ""
     },
     "744000156173229": {
@@ -2652,28 +2340,12 @@
       "published_at": "2026-10-14T11:26:13.538000Z",
       "text": ""
     },
-    "744000155462851": {
-      "title": "资深ADAS HIL仿真测试工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155462851",
-      "hash": "9d734479c81d67a3",
-      "summary": "",
-      "published_at": "2026-10-14T09:55:33.404000Z",
-      "text": ""
-    },
     "744000155458459": {
       "title": "智驾台架测试管理_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155458459",
       "hash": "9763196bf88308c0",
       "summary": "",
       "published_at": "2026-10-14T09:29:10.010000Z",
-      "text": ""
-    },
-    "744000155458239": {
-      "title": "ADAS Parking HIL测试工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155458239",
-      "hash": "531f4cf1a1f53c74",
-      "summary": "",
-      "published_at": "2026-10-14T09:28:19.592000Z",
       "text": ""
     },
     "744000155449380": {
@@ -2708,52 +2380,12 @@
       "published_at": "2026-10-14T01:49:43.021000Z",
       "text": ""
     },
-    "744000155229500": {
-      "title": "Robotics Dynamics & Optimization Scientist_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155229500",
-      "hash": "78c3086e513b3a43",
-      "summary": "",
-      "published_at": "2026-10-13T11:07:49.730000Z",
-      "text": ""
-    },
     "744000155192609": {
       "title": "Campus Hiring_ETAS",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155192609",
       "hash": "bd6d3031c4010991",
       "summary": "",
       "published_at": "2026-10-13T08:15:59.406000Z",
-      "text": ""
-    },
-    "744000155182448": {
-      "title": "轨迹规划算法工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155182448",
-      "hash": "bd1f05937385877e",
-      "summary": "",
-      "published_at": "2026-10-13T07:37:15.165000Z",
-      "text": ""
-    },
-    "744000155180858": {
-      "title": "感知算法工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155180858",
-      "hash": "9a2cd9827151f059",
-      "summary": "",
-      "published_at": "2026-10-13T07:29:07.592000Z",
-      "text": ""
-    },
-    "744000155156829": {
-      "title": "Quality Engineer(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155156829",
-      "hash": "edab5e9519f4da83",
-      "summary": "",
-      "published_at": "2026-10-13T02:25:25.183000Z",
-      "text": ""
-    },
-    "744000155156449": {
-      "title": "SE Team Leader(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155156449",
-      "hash": "7cc6f430e0d767ae",
-      "summary": "",
-      "published_at": "2026-10-13T02:20:18.456000Z",
       "text": ""
     },
     "744000154999474": {
@@ -2778,22 +2410,6 @@
       "hash": "a67280e16c570b48",
       "summary": "",
       "published_at": "2026-10-12T08:51:39.992000Z",
-      "text": ""
-    },
-    "744000154914789": {
-      "title": "Financial Business Partner_GS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154914789",
-      "hash": "b3c26d0c442004df",
-      "summary": "",
-      "published_at": "2026-10-12T02:52:29.146000Z",
-      "text": ""
-    },
-    "744000154822859": {
-      "title": "ADAS系统及软件测试工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154822859",
-      "hash": "fd2763034dd29cfc",
-      "summary": "",
-      "published_at": "2026-10-10T08:30:00.568000Z",
       "text": ""
     },
     "744000154822809": {
@@ -2868,14 +2484,6 @@
       "published_at": "2026-10-09T08:41:59.012000Z",
       "text": ""
     },
-    "744000154362640": {
-      "title": "AI Engineer_BD",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154362640",
-      "hash": "77008122f3bdc8d4",
-      "summary": "",
-      "published_at": "2026-10-08T07:44:46.258000Z",
-      "text": ""
-    },
     "744000153655669": {
       "title": "高级物料计划员_DCCS",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153655669",
@@ -2932,22 +2540,6 @@
       "published_at": "2026-09-29T10:53:33.778000Z",
       "text": ""
     },
-    "744000152356139": {
-      "title": "HR Business Partner_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152356139",
-      "hash": "e2deb9e5224e46b1",
-      "summary": "",
-      "published_at": "2026-09-29T08:31:11.550000Z",
-      "text": ""
-    },
-    "744000152336629": {
-      "title": "PRM for CV EBS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152336629",
-      "hash": "04fb735fe064650f",
-      "summary": "",
-      "published_at": "2026-09-29T06:54:19.995000Z",
-      "text": ""
-    },
     "744000152332819": {
       "title": "ECU系统软件工程师ECU System Engineer",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152332819",
@@ -2962,14 +2554,6 @@
       "hash": "99542186fb334ba5",
       "summary": "",
       "published_at": "2026-09-28T06:25:21.126000Z",
-      "text": ""
-    },
-    "744000152076309": {
-      "title": "TPM_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152076309",
-      "hash": "0fc73dba4e32bf9e",
-      "summary": "",
-      "published_at": "2026-09-28T05:47:19.732000Z",
       "text": ""
     },
     "744000152074521": {
@@ -3092,14 +2676,6 @@
       "published_at": "2026-09-22T05:36:13.644000Z",
       "text": ""
     },
-    "744000150602132": {
-      "title": "Reliability Engineer_PS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150602132",
-      "hash": "7ac13a7c3a81eb2c",
-      "summary": "",
-      "published_at": "2026-09-21T06:15:46.179000Z",
-      "text": ""
-    },
     "744000150599199": {
       "title": "自动驾驶数据闭环产品经理_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150599199",
@@ -3148,36 +2724,12 @@
       "published_at": "2026-09-20T09:59:36.212000Z",
       "text": ""
     },
-    "744000150372168": {
-      "title": "Sales Engineer_DCCS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150372168",
-      "hash": "36018a9c6c52f1e0",
-      "summary": "",
-      "published_at": "2026-09-18T13:17:50.416000Z",
-      "text": ""
-    },
-    "744000150366879": {
-      "title": "Sales Engineer(AE)_DCCS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150366879",
-      "hash": "4c7f43fcbd977dfb",
-      "summary": "",
-      "published_at": "2026-09-18T12:57:03.399000Z",
-      "text": ""
-    },
     "744000150273739": {
       "title": "Regional Electrical Safety Expert/Manager (EHS direction)_HC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150273739",
       "hash": "0bef29e60689ab9e",
       "summary": "",
       "published_at": "2026-09-18T03:53:40.569000Z",
-      "text": ""
-    },
-    "744000150271459": {
-      "title": "数字化项目工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150271459",
-      "hash": "a4fd9ff652b88510",
-      "summary": "",
-      "published_at": "2026-09-18T03:00:11.450000Z",
       "text": ""
     },
     "744000150269798": {
@@ -3234,14 +2786,6 @@
       "hash": "468d62db87aaed26",
       "summary": "",
       "published_at": "2026-09-16T08:09:05.924000Z",
-      "text": ""
-    },
-    "744000149795349": {
-      "title": "Lead Mechanical Design Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149795349",
-      "hash": "20cfdab38cbbbc91",
-      "summary": "",
-      "published_at": "2026-09-16T07:55:55.258000Z",
       "text": ""
     },
     "744000149787394": {
@@ -3308,28 +2852,12 @@
       "published_at": "2026-09-14T12:15:40.310000Z",
       "text": ""
     },
-    "744000148974799": {
-      "title": "Project Management Engineer_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148974799",
-      "hash": "450bf4401f475286",
-      "summary": "",
-      "published_at": "2026-09-11T09:45:14.260000Z",
-      "text": ""
-    },
     "744000148968389": {
       "title": "销售中央控制主管_DCCS",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148968389",
       "hash": "be6203c11d2446e0",
       "summary": "",
       "published_at": "2026-09-11T09:19:28.897000Z",
-      "text": ""
-    },
-    "744000148958689": {
-      "title": "Key Account Manager/大客户经理_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148958689",
-      "hash": "8305a0d89b058b1e",
-      "summary": "",
-      "published_at": "2026-09-11T08:34:21.175000Z",
       "text": ""
     },
     "744000148936705": {
@@ -3348,14 +2876,6 @@
       "published_at": "2026-09-11T02:55:24.964000Z",
       "text": ""
     },
-    "744000148914700": {
-      "title": "I4.0 Engineer _MA",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148914700",
-      "hash": "265db10c62d81685",
-      "summary": "",
-      "published_at": "2026-09-11T01:54:59.348000Z",
-      "text": ""
-    },
     "744000148699409": {
       "title": "智驾匹配标定高级工程师_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148699409",
@@ -3370,14 +2890,6 @@
       "hash": "f4a9afebfe0a35a7",
       "summary": "",
       "published_at": "2026-09-10T06:13:19.107000Z",
-      "text": ""
-    },
-    "744000148666649": {
-      "title": "Plant Quality(苏州)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148666649",
-      "hash": "b5c682724343d35b",
-      "summary": "",
-      "published_at": "2026-09-10T03:26:55.771000Z",
       "text": ""
     },
     "744000148665719": {
@@ -3460,22 +2972,6 @@
       "published_at": "2026-09-08T11:40:36.500000Z",
       "text": ""
     },
-    "744000148205680": {
-      "title": "BPS Engineer/精益生产工程师_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148205680",
-      "hash": "42da2c91c5d61f9f",
-      "summary": "",
-      "published_at": "2026-09-08T11:18:56.737000Z",
-      "text": ""
-    },
-    "744000148187800": {
-      "title": "工业数据及AI智能体产品架构师_BCI",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148187800",
-      "hash": "20b7f5325ec22434",
-      "summary": "",
-      "published_at": "2026-09-08T09:52:58.048000Z",
-      "text": ""
-    },
     "744000148144329": {
       "title": "SoC Engineering Project Quality engineer (EPQ)_PS",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148144329",
@@ -3492,22 +2988,6 @@
       "published_at": "2026-09-08T05:59:22.947000Z",
       "text": ""
     },
-    "744000148137359": {
-      "title": "BPS Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148137359",
-      "hash": "c4faa445d87da44b",
-      "summary": "",
-      "published_at": "2026-09-08T05:27:35.637000Z",
-      "text": ""
-    },
-    "744000148136529": {
-      "title": "Production Manager_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148136529",
-      "hash": "04784440bff0f9c1",
-      "summary": "",
-      "published_at": "2026-09-08T05:15:43.713000Z",
-      "text": ""
-    },
     "744000148108489": {
       "title": "Research Scientist on Robot Joint Module Joint Module System Design & Control / 机器人关节模组系统设计与控制研发科学家_CR",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148108489",
@@ -3516,84 +2996,12 @@
       "published_at": "2026-09-08T03:30:27.764000Z",
       "text": ""
     },
-    "744000147869701": {
-      "title": "工业 AI 数据科学家_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147869701",
-      "hash": "59185bc36238e081",
-      "summary": "",
-      "published_at": "2026-09-07T08:53:40.720000Z",
-      "text": ""
-    },
-    "744000147859004": {
-      "title": "Testing Technician(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147859004",
-      "hash": "872df8e834b586db",
-      "summary": "",
-      "published_at": "2026-09-07T08:05:02.399000Z",
-      "text": ""
-    },
-    "744000147859934": {
-      "title": "BPS Engineer(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147859934",
-      "hash": "e862cd5a01cd88be",
-      "summary": "",
-      "published_at": "2026-09-07T07:51:51.520000Z",
-      "text": ""
-    },
-    "744000147857170": {
-      "title": "HSE Engineer(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147857170",
-      "hash": "e100b6d689c74e27",
-      "summary": "",
-      "published_at": "2026-09-07T07:46:02.646000Z",
-      "text": ""
-    },
-    "744000147856139": {
-      "title": "Quality Technician(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147856139",
-      "hash": "4ec5fe16cbd7cc1c",
-      "summary": "",
-      "published_at": "2026-09-07T07:35:47.104000Z",
-      "text": ""
-    },
-    "744000147852840": {
-      "title": "Maintenance Engineer (济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147852840",
-      "hash": "c2ffab3c9c2885df",
-      "summary": "",
-      "published_at": "2026-09-07T07:25:37.701000Z",
-      "text": ""
-    },
     "744000147853299": {
       "title": "WSS Mechanical Design Engineer VM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147853299",
       "hash": "92776ef3b1ce31fb",
       "summary": "",
       "published_at": "2026-09-07T07:22:34.037000Z",
-      "text": ""
-    },
-    "744000147842920": {
-      "title": "MES and machine connectivity engineer(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147842920",
-      "hash": "7077a1f86bb393ac",
-      "summary": "",
-      "published_at": "2026-09-07T06:52:01.830000Z",
-      "text": ""
-    },
-    "744000147842789": {
-      "title": "研发过程质量工程师_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147842789",
-      "hash": "22b9e3aadaaf62db",
-      "summary": "",
-      "published_at": "2026-09-07T06:25:44.566000Z",
-      "text": ""
-    },
-    "744000147842359": {
-      "title": "Material Procurement planner (济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147842359",
-      "hash": "de4318b75dc8e858",
-      "summary": "",
-      "published_at": "2026-09-07T06:21:43.692000Z",
       "text": ""
     },
     "744000147797454": {
@@ -3628,14 +3036,6 @@
       "published_at": "2026-09-04T08:19:20.209000Z",
       "text": ""
     },
-    "744000147421919": {
-      "title": "Manufacturing Technology Engineer_MA",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147421919",
-      "hash": "8b58916ab9950759",
-      "summary": "",
-      "published_at": "2026-09-04T06:21:08.341000Z",
-      "text": ""
-    },
     "744000147296199": {
       "title": "Motor Product Manager – Humanoid Robot_RBCN",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147296199",
@@ -3666,22 +3066,6 @@
       "hash": "b18e2f8bf38441c4",
       "summary": "",
       "published_at": "2026-09-03T13:03:40.292000Z",
-      "text": ""
-    },
-    "744000147170019": {
-      "title": "Foreign Trade Specialist_GS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147170019",
-      "hash": "fdae8bc44910ae3b",
-      "summary": "",
-      "published_at": "2026-09-03T07:37:18.792000Z",
-      "text": ""
-    },
-    "744000147145320": {
-      "title": "Electric Powertrain Systems Expert - VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147145320",
-      "hash": "14e93170b88c3bee",
-      "summary": "",
-      "published_at": "2026-09-03T03:31:23.022000Z",
       "text": ""
     },
     "744000146920988": {
@@ -3716,14 +3100,6 @@
       "published_at": "2026-09-02T07:12:23.080000Z",
       "text": ""
     },
-    "744000146884589": {
-      "title": "Supply Chain Manager Assembly / Foundry Logistics_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146884589",
-      "hash": "352125dc7acdd454",
-      "summary": "",
-      "published_at": "2026-09-02T03:30:31.263000Z",
-      "text": ""
-    },
     "744000146882870": {
       "title": "AI Expert_PS",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146882870",
@@ -3748,22 +3124,6 @@
       "published_at": "2026-09-02T02:42:46.440000Z",
       "text": ""
     },
-    "744000146881579": {
-      "title": "采购质量工程师_M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146881579",
-      "hash": "fe1ad9a5b4ae3dc9",
-      "summary": "",
-      "published_at": "2026-09-02T02:42:41.470000Z",
-      "text": ""
-    },
-    "744000146881229": {
-      "title": "AI Engineer (计算机视觉方向)_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146881229",
-      "hash": "0f572e50c55b456b",
-      "summary": "",
-      "published_at": "2026-09-02T02:36:09.031000Z",
-      "text": ""
-    },
     "744000146879028": {
       "title": "数据平台 Java 开发工程师 _XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146879028",
@@ -3778,14 +3138,6 @@
       "hash": "44064146e00b1e34",
       "summary": "",
       "published_at": "2026-09-02T01:57:23.820000Z",
-      "text": ""
-    },
-    "744000146613759": {
-      "title": "Senior Sales Engineer_DCCS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146613759",
-      "hash": "1dd2790f8e47d571",
-      "summary": "",
-      "published_at": "2026-09-01T04:43:44.564000Z",
       "text": ""
     },
     "744000146403819": {
@@ -3820,36 +3172,12 @@
       "published_at": "2026-08-31T03:29:22.583000Z",
       "text": ""
     },
-    "744000146389189": {
-      "title": "Logistics Quality Engineer_GS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146389189",
-      "hash": "049161d26971df56",
-      "summary": "",
-      "published_at": "2026-08-31T03:23:55.084000Z",
-      "text": ""
-    },
-    "744000145928659": {
-      "title": "计算机视觉工程师 (AI 算法)_BMG",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000145928659",
-      "hash": "805d47f6ee5c51ec",
-      "summary": "",
-      "published_at": "2026-08-27T08:59:32.020000Z",
-      "text": ""
-    },
     "744000145900021": {
       "title": "Product Engineering Development Engineer_BST",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000145900021",
       "hash": "7cfa6e14303339d0",
       "summary": "",
       "published_at": "2026-08-27T06:31:24.603000Z",
-      "text": ""
-    },
-    "744000145884408": {
-      "title": "IE Engineer_MA",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000145884408",
-      "hash": "38dfe9db0dcec811",
-      "summary": "",
-      "published_at": "2026-08-27T02:23:21.714000Z",
       "text": ""
     },
     "744000145728426": {
@@ -3940,14 +3268,6 @@
       "published_at": "2026-08-25T07:06:59.199000Z",
       "text": ""
     },
-    "744000145422759": {
-      "title": "Supplier Quality Engineer_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000145422759",
-      "hash": "74fa93bbb18b95f4",
-      "summary": "",
-      "published_at": "2026-08-25T05:38:16.925000Z",
-      "text": ""
-    },
     "744000145219239": {
       "title": "大用户开发销售(重庆)_PT",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000145219239",
@@ -3962,30 +3282,6 @@
       "hash": "dd226cc2a8bcdc16",
       "summary": "",
       "published_at": "2026-08-24T06:28:36.545000Z",
-      "text": ""
-    },
-    "744000145105711": {
-      "title": "自动化产线运营设备及工艺工程师_ ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000145105711",
-      "hash": "91d7a3291cb15834",
-      "summary": "",
-      "published_at": "2026-08-24T02:21:20.439000Z",
-      "text": ""
-    },
-    "744000145092752": {
-      "title": "自动化产线运营设备及工艺工程师_ ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000145092752",
-      "hash": "91d7a3291cb15834",
-      "summary": "",
-      "published_at": "2026-08-24T02:04:24.580000Z",
-      "text": ""
-    },
-    "744000144881775": {
-      "title": "Global Category Buyer(Assembling)_ ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000144881775",
-      "hash": "3f55705491e88626",
-      "summary": "",
-      "published_at": "2026-08-22T11:16:51.609000Z",
       "text": ""
     },
     "744000144689399": {
@@ -4012,14 +3308,6 @@
       "published_at": "2026-08-20T09:36:58.671000Z",
       "text": ""
     },
-    "744000144502950": {
-      "title": "商务采购经理_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000144502950",
-      "hash": "696e4eb6fa93e4cc",
-      "summary": "",
-      "published_at": "2026-08-20T09:33:07.902000Z",
-      "text": ""
-    },
     "744000144450659": {
       "title": "Design Manager机械设计经理(济南)_VM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000144450659",
@@ -4042,22 +3330,6 @@
       "hash": "c9a13319d285b805",
       "summary": "",
       "published_at": "2026-08-19T10:02:24.903000Z",
-      "text": ""
-    },
-    "744000144226149": {
-      "title": "Electrical Engineer/厂务电气工程师_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000144226149",
-      "hash": "37d5542c87a7e572",
-      "summary": "",
-      "published_at": "2026-08-19T03:35:17.491000Z",
-      "text": ""
-    },
-    "744000144008305": {
-      "title": "Software Manager(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000144008305",
-      "hash": "c503fc70332138e5",
-      "summary": "",
-      "published_at": "2026-08-18T08:18:20.408000Z",
       "text": ""
     },
     "744000143994289": {
@@ -4100,28 +3372,12 @@
       "published_at": "2026-08-18T02:00:10.061000Z",
       "text": ""
     },
-    "744000143970789": {
-      "title": "华东电控销售",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143970789",
-      "hash": "300d2bf2801fbd60",
-      "summary": "",
-      "published_at": "2026-08-18T01:50:25.491000Z",
-      "text": ""
-    },
     "744000143777709": {
       "title": "硬件验证与测试工程师_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143777709",
       "hash": "ae3fb3488df251c1",
       "summary": "",
       "published_at": "2026-08-17T09:04:15.526000Z",
-      "text": ""
-    },
-    "744000143745569": {
-      "title": "数字化资深工程师/数字化专家_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143745569",
-      "hash": "214c6a6ea6ff6f56",
-      "summary": "",
-      "published_at": "2026-08-17T05:54:47.463000Z",
       "text": ""
     },
     "744000143744949": {
@@ -4140,70 +3396,6 @@
       "published_at": "2026-08-17T02:15:00.368000Z",
       "text": ""
     },
-    "744000143687989": {
-      "title": "油缸设计工程师_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143687989",
-      "hash": "9c882fa747795231",
-      "summary": "",
-      "published_at": "2026-08-16T07:53:42.333000Z",
-      "text": ""
-    },
-    "744000143687720": {
-      "title": "FCM Engineer_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143687720",
-      "hash": "7e3083a641d705a0",
-      "summary": "",
-      "published_at": "2026-08-16T07:46:37.261000Z",
-      "text": ""
-    },
-    "744000143687749": {
-      "title": "Quality Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143687749",
-      "hash": "76cb2f67dbea660d",
-      "summary": "",
-      "published_at": "2026-08-16T07:44:59.611000Z",
-      "text": ""
-    },
-    "744000143687619": {
-      "title": "Product Planner_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143687619",
-      "hash": "1c26c161777bdc76",
-      "summary": "",
-      "published_at": "2026-08-16T07:40:07.218000Z",
-      "text": ""
-    },
-    "744000143687489": {
-      "title": "Product Planner _ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143687489",
-      "hash": "aba37042a55c3dff",
-      "summary": "",
-      "published_at": "2026-08-16T07:35:57.798000Z",
-      "text": ""
-    },
-    "744000143687439": {
-      "title": "Quality Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143687439",
-      "hash": "76cb2f67dbea660d",
-      "summary": "",
-      "published_at": "2026-08-16T07:27:18.447000Z",
-      "text": ""
-    },
-    "744000143687369": {
-      "title": "Process and I4.0 Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143687369",
-      "hash": "81f39ac0dcc8260f",
-      "summary": "",
-      "published_at": "2026-08-16T07:22:19.192000Z",
-      "text": ""
-    },
-    "744000143459359": {
-      "title": "高级客户质量工程师_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143459359",
-      "hash": "61696a7702173f07",
-      "summary": "",
-      "published_at": "2026-08-14T08:02:22.386000Z",
-      "text": ""
-    },
     "744000143444679": {
       "title": "JMP_Electronic system engineer_EM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143444679",
@@ -4218,14 +3410,6 @@
       "hash": "18f4d82706d7cc05",
       "summary": "",
       "published_at": "2026-08-14T06:08:33.454000Z",
-      "text": ""
-    },
-    "744000143440860": {
-      "title": "技术项目管理_SO",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143440860",
-      "hash": "eb10ad21a3627b8b",
-      "summary": "",
-      "published_at": "2026-08-14T05:48:56.725000Z",
       "text": ""
     },
     "744000143432899": {
@@ -4244,36 +3428,12 @@
       "published_at": "2026-08-14T02:55:30.931000Z",
       "text": ""
     },
-    "744000143334619": {
-      "title": "SW Project Manager_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143334619",
-      "hash": "ae5c23ba926914a8",
-      "summary": "",
-      "published_at": "2026-08-13T14:37:01.391000Z",
-      "text": ""
-    },
-    "744000143264044": {
-      "title": "行走机械应用工程师_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143264044",
-      "hash": "af01071b43283bc1",
-      "summary": "",
-      "published_at": "2026-08-13T09:21:03.204000Z",
-      "text": ""
-    },
     "744000143250424": {
       "title": "GL Accountant_GS",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143250424",
       "hash": "5a19ac7c5e392fa0",
       "summary": "",
       "published_at": "2026-08-13T07:58:39.727000Z",
-      "text": ""
-    },
-    "744000143250599": {
-      "title": "Commercial Buyer(Sensor)_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143250599",
-      "hash": "9a8a17f63821c16f",
-      "summary": "",
-      "published_at": "2026-08-13T07:55:43.422000Z",
       "text": ""
     },
     "744000143242714": {
@@ -4324,14 +3484,6 @@
       "published_at": "2026-08-12T02:34:22.321000Z",
       "text": ""
     },
-    "744000143019879": {
-      "title": "项目采购工程师_M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143019879",
-      "hash": "5c8abb2ed3319f11",
-      "summary": "",
-      "published_at": "2026-08-12T02:34:20.627000Z",
-      "text": ""
-    },
     "744000143019369": {
       "title": "Sample Coordinator_RBCN/ME",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143019369",
@@ -4356,14 +3508,6 @@
       "published_at": "2026-08-11T06:15:36.831000Z",
       "text": ""
     },
-    "744000142789366": {
-      "title": "现场服务工程师(变频器)_DCCS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000142789366",
-      "hash": "68f827dce982d11e",
-      "summary": "",
-      "published_at": "2026-08-11T05:37:14.310000Z",
-      "text": ""
-    },
     "744000142557139": {
       "title": "逆变器机械设计工程师/Mechanical Design Engineer(Inverter)_EM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000142557139",
@@ -4380,22 +3524,6 @@
       "published_at": "2026-08-08T09:13:58.055000Z",
       "text": ""
     },
-    "744000142096520": {
-      "title": "Commercial Buyer(Machining)_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000142096520",
-      "hash": "39a43d2144172ca1",
-      "summary": "",
-      "published_at": "2026-08-07T10:19:22.648000Z",
-      "text": ""
-    },
-    "744000142078009": {
-      "title": "Senior Logistic Planner_MA",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000142078009",
-      "hash": "13e411bf91a0b4d1",
-      "summary": "",
-      "published_at": "2026-08-07T08:37:04.554000Z",
-      "text": ""
-    },
     "744000142044080": {
       "title": "机加工维修技师(济南)_VM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000142044080",
@@ -4410,14 +3538,6 @@
       "hash": "7fb440194b67309b",
       "summary": "",
       "published_at": "2026-08-07T02:34:04.686000Z",
-      "text": ""
-    },
-    "744000142039429": {
-      "title": "液压马达研发工程师_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000142039429",
-      "hash": "414195bdde3f08ab",
-      "summary": "",
-      "published_at": "2026-08-07T01:52:43.382000Z",
       "text": ""
     },
     "744000141898239": {
@@ -4444,68 +3564,12 @@
       "published_at": "2026-08-06T07:14:56.017000Z",
       "text": ""
     },
-    "744000141840639": {
-      "title": "AUTOSAR嵌入式开发专家_ETAS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000141840639",
-      "hash": "4fad522b5d1f204e",
-      "summary": "",
-      "published_at": "2026-08-06T05:05:59.063000Z",
-      "text": ""
-    },
-    "744000141832629": {
-      "title": "华南电控销售_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000141832629",
-      "hash": "dc3e0d029048f892",
-      "summary": "",
-      "published_at": "2026-08-06T02:39:22.953000Z",
-      "text": ""
-    },
-    "744000141831479": {
-      "title": "成都液压销售_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000141831479",
-      "hash": "bed4f64ceb208292",
-      "summary": "",
-      "published_at": "2026-08-06T02:06:48.831000Z",
-      "text": ""
-    },
-    "744000141639719": {
-      "title": "诊断工程师_ETAS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000141639719",
-      "hash": "617d67d4e44ca787",
-      "summary": "",
-      "published_at": "2026-08-05T05:44:56.364000Z",
-      "text": ""
-    },
     "744000141453899": {
       "title": "Admin Assistant_PT (SO Contract)",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000141453899",
       "hash": "438acc654af473d6",
       "summary": "",
       "published_at": "2026-08-04T09:48:47.452000Z",
-      "text": ""
-    },
-    "744000141416620": {
-      "title": "高级激光工艺研发工程师_BMG",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000141416620",
-      "hash": "9911804d076d262f",
-      "summary": "",
-      "published_at": "2026-08-04T06:46:37.075000Z",
-      "text": ""
-    },
-    "744000141395006": {
-      "title": "华南拧紧销售工程师_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000141395006",
-      "hash": "546823e8b76790d6",
-      "summary": "",
-      "published_at": "2026-08-04T02:02:55.829000Z",
-      "text": ""
-    },
-    "744000141243660": {
-      "title": "System Validation Engineer(e-Axle )_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000141243660",
-      "hash": "873416a469833bf9",
-      "summary": "",
-      "published_at": "2026-08-03T11:52:29.431000Z",
       "text": ""
     },
     "744000141181348": {
@@ -4532,14 +3596,6 @@
       "published_at": "2026-08-03T03:50:09.577000Z",
       "text": ""
     },
-    "744000141169590": {
-      "title": "销售运营数字化专员(网页开发)_DCCS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000141169590",
-      "hash": "efbf212526cfcd9d",
-      "summary": "",
-      "published_at": "2026-08-03T03:34:02.364000Z",
-      "text": ""
-    },
     "744000141167949": {
       "title": "高级设备工程师_PT",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000141167949",
@@ -4562,14 +3618,6 @@
       "hash": "913b078b1e7923ff",
       "summary": "",
       "published_at": "2026-07-31T11:46:30.449000Z",
-      "text": ""
-    },
-    "744000140835615": {
-      "title": "Field Application Engineer(MEMS+IC)_RBCN/ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140835615",
-      "hash": "373171ea8d870ccf",
-      "summary": "",
-      "published_at": "2026-07-31T07:02:21.793000Z",
       "text": ""
     },
     "744000140814989": {
@@ -4596,36 +3644,12 @@
       "published_at": "2026-07-30T07:31:15.711000Z",
       "text": ""
     },
-    "744000140610219": {
-      "title": "Project Purchasing Engineer(eLION)_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140610219",
-      "hash": "d972531ed8018e56",
-      "summary": "",
-      "published_at": "2026-07-30T07:05:18.022000Z",
-      "text": ""
-    },
-    "744000140591919": {
-      "title": "自动化测试工程师(嵌入式方向)_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140591919",
-      "hash": "3151ef41cd17c733",
-      "summary": "",
-      "published_at": "2026-07-30T02:39:58.634000Z",
-      "text": ""
-    },
     "744000140422995": {
       "title": "Mechanical Design Engineer_ME",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140422995",
       "hash": "2cc3cc58ee1f8914",
       "summary": "",
       "published_at": "2026-07-29T09:46:19.039000Z",
-      "text": ""
-    },
-    "744000140418820": {
-      "title": "Power Module Process Development Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140418820",
-      "hash": "3a85041ec581015c",
-      "summary": "",
-      "published_at": "2026-07-29T09:12:54.704000Z",
       "text": ""
     },
     "744000140416271": {
@@ -4644,14 +3668,6 @@
       "published_at": "2026-07-29T07:00:25.557000Z",
       "text": ""
     },
-    "744000140377569": {
-      "title": "全栈开发工程师 (.net)_BCI",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140377569",
-      "hash": "f9a75ce889a8a156",
-      "summary": "",
-      "published_at": "2026-07-29T03:47:46.915000Z",
-      "text": ""
-    },
     "744000140375059": {
       "title": "Market and Product Portfolio Manager China",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140375059",
@@ -4668,36 +3684,12 @@
       "published_at": "2026-07-28T08:47:24.557000Z",
       "text": ""
     },
-    "744000140151760": {
-      "title": "Process Engineer(数字化)_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140151760",
-      "hash": "6988eb6a07df0620",
-      "summary": "",
-      "published_at": "2026-07-28T05:48:57.691000Z",
-      "text": ""
-    },
     "744000140150889": {
       "title": "Digital Product Manager/数字化产品经理_ME",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140150889",
       "hash": "70630f11d4d1d407",
       "summary": "",
       "published_at": "2026-07-28T05:40:47.939000Z",
-      "text": ""
-    },
-    "744000140150809": {
-      "title": "工艺工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140150809",
-      "hash": "5e5f807aca9908b7",
-      "summary": "",
-      "published_at": "2026-07-28T05:40:36.845000Z",
-      "text": ""
-    },
-    "744000140145039": {
-      "title": "Functional Safety Engineer(eAxle System Level)_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140145039",
-      "hash": "541fc8eaa3958314",
-      "summary": "",
-      "published_at": "2026-07-28T03:45:25.730000Z",
       "text": ""
     },
     "744000139988330": {
@@ -4708,108 +3700,12 @@
       "published_at": "2026-07-27T12:12:09.729000Z",
       "text": ""
     },
-    "744000139902770": {
-      "title": "机加工艺过程工程师(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139902770",
-      "hash": "fbec0b94cfc49c16",
-      "summary": "",
-      "published_at": "2026-07-27T01:50:01.461000Z",
-      "text": ""
-    },
-    "744000139905709": {
-      "title": "装配工艺过程工程师(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139905709",
-      "hash": "d8b3b96faf05c0e4",
-      "summary": "",
-      "published_at": "2026-07-27T01:41:34.908000Z",
-      "text": ""
-    },
     "744000139554109": {
       "title": "技术项目管理 (高级骑行辅助系统)_2WP",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139554109",
       "hash": "26b16d7b1b5673de",
       "summary": "",
       "published_at": "2026-07-24T09:33:19.640000Z",
-      "text": ""
-    },
-    "744000139549059": {
-      "title": "客户计划员(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139549059",
-      "hash": "4348e84cce93e3a6",
-      "summary": "",
-      "published_at": "2026-07-24T09:06:35.435000Z",
-      "text": ""
-    },
-    "744000139547229": {
-      "title": "传感器机械研发工程师_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139547229",
-      "hash": "b00429898c5c1c77",
-      "summary": "",
-      "published_at": "2026-07-24T08:58:44.632000Z",
-      "text": ""
-    },
-    "744000139544510": {
-      "title": "传感器电子工程师_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139544510",
-      "hash": "8b0659e58d158487",
-      "summary": "",
-      "published_at": "2026-07-24T08:53:35.309000Z",
-      "text": ""
-    },
-    "744000139546049": {
-      "title": "Mechanical Design Expert 机械设计专家_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139546049",
-      "hash": "903f320946fe50ba",
-      "summary": "",
-      "published_at": "2026-07-24T08:51:40.855000Z",
-      "text": ""
-    },
-    "744000139543434": {
-      "title": "工厂设备运维工程师(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139543434",
-      "hash": "24549f4424bfde55",
-      "summary": "",
-      "published_at": "2026-07-24T08:38:54.137000Z",
-      "text": ""
-    },
-    "744000139544079": {
-      "title": "Manufacturing Engineer制造工程师(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139544079",
-      "hash": "8ce299e8204d1252",
-      "summary": "",
-      "published_at": "2026-07-24T08:37:50.258000Z",
-      "text": ""
-    },
-    "744000139542824": {
-      "title": "转向系统项目经理(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139542824",
-      "hash": "4d1decb4d8fc132a",
-      "summary": "",
-      "published_at": "2026-07-24T08:34:36.656000Z",
-      "text": ""
-    },
-    "744000139543249": {
-      "title": "Account Manager 客户经理(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139543249",
-      "hash": "8826dafa8a0b266d",
-      "summary": "",
-      "published_at": "2026-07-24T08:32:34.809000Z",
-      "text": ""
-    },
-    "744000139543060": {
-      "title": "资深生产计划员(济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139543060",
-      "hash": "6a620d12188783bb",
-      "summary": "",
-      "published_at": "2026-07-24T08:31:47.184000Z",
-      "text": ""
-    },
-    "744000139518069": {
-      "title": "工厂时序解决方案经理_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139518069",
-      "hash": "7a77aeae75f3c2be",
-      "summary": "",
-      "published_at": "2026-07-24T05:15:39.185000Z",
       "text": ""
     },
     "744000139270379": {
@@ -4826,14 +3722,6 @@
       "hash": "16fad329448e3b96",
       "summary": "",
       "published_at": "2026-07-23T09:15:08.128000Z",
-      "text": ""
-    },
-    "744000139236401": {
-      "title": "Commercial Buyer(Software)_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139236401",
-      "hash": "5d7d6cb402e897d3",
-      "summary": "",
-      "published_at": "2026-07-23T08:58:01.510000Z",
       "text": ""
     },
     "744000138996449": {
@@ -4860,14 +3748,6 @@
       "published_at": "2026-07-22T02:36:38.385000Z",
       "text": ""
     },
-    "744000138980779": {
-      "title": "EBS Calibration Engineer(应用层标定)_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000138980779",
-      "hash": "77ece0888e0046d3",
-      "summary": "",
-      "published_at": "2026-07-22T01:40:18.657000Z",
-      "text": ""
-    },
     "744000138784379": {
       "title": "Customer Logistic Service Advisor_ MA",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000138784379",
@@ -4890,14 +3770,6 @@
       "hash": "a53061214edac27b",
       "summary": "",
       "published_at": "2026-07-18T07:50:54.778000Z",
-      "text": ""
-    },
-    "744000138287459": {
-      "title": "Manufacturing Director/生产总监_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000138287459",
-      "hash": "de281546791d6312",
-      "summary": "",
-      "published_at": "2026-07-17T09:23:06.305000Z",
       "text": ""
     },
     "744000138282365": {
@@ -4932,36 +3804,12 @@
       "published_at": "2026-07-16T06:28:41.522000Z",
       "text": ""
     },
-    "744000138021329": {
-      "title": "基础软件开发工程师 (安全气囊控制器)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000138021329",
-      "hash": "b355d2d0a2220024",
-      "summary": "",
-      "published_at": "2026-07-16T03:38:51.649000Z",
-      "text": ""
-    },
-    "744000137893089": {
-      "title": "ASIC Test engineer_BST",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000137893089",
-      "hash": "fde1e17715f8f7c2",
-      "summary": "",
-      "published_at": "2026-07-15T13:08:16.346000Z",
-      "text": ""
-    },
     "744000137877859": {
       "title": "ADAS系统架构师_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000137877859",
       "hash": "a57c1aa183f6dd47",
       "summary": "",
       "published_at": "2026-07-15T12:11:54.837000Z",
-      "text": ""
-    },
-    "744000137815979": {
-      "title": "客户质量工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000137815979",
-      "hash": "a92908d504afab1e",
-      "summary": "",
-      "published_at": "2026-07-15T07:15:41.844000Z",
       "text": ""
     },
     "744000137805580": {
@@ -5002,14 +3850,6 @@
       "hash": "dee6007564d7c9a1",
       "summary": "",
       "published_at": "2026-07-14T06:03:47.399000Z",
-      "text": ""
-    },
-    "744000137584299": {
-      "title": "Commissioning Engineer_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000137584299",
-      "hash": "568d273cbcc7eb2a",
-      "summary": "",
-      "published_at": "2026-07-14T03:42:59.447000Z",
       "text": ""
     },
     "744000137581194": {
@@ -5068,46 +3908,6 @@
       "published_at": "2026-07-10T02:47:59.496000Z",
       "text": ""
     },
-    "744000136783808": {
-      "title": "匹配工程师(商用车)_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136783808",
-      "hash": "cb0cd7d0f5220c90",
-      "summary": "",
-      "published_at": "2026-07-09T10:39:25.351000Z",
-      "text": ""
-    },
-    "744000136778189": {
-      "title": "PRM Engineer/产品经理_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136778189",
-      "hash": "4979a907c0338d4a",
-      "summary": "",
-      "published_at": "2026-07-09T10:11:06.890000Z",
-      "text": ""
-    },
-    "744000136752080": {
-      "title": "电机匹配标定工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136752080",
-      "hash": "9c8436279886d482",
-      "summary": "",
-      "published_at": "2026-07-09T08:40:16.234000Z",
-      "text": ""
-    },
-    "744000136703930": {
-      "title": "System Engineer(eAxle)_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136703930",
-      "hash": "872993de2250110f",
-      "summary": "",
-      "published_at": "2026-07-09T04:12:10.611000Z",
-      "text": ""
-    },
-    "744000136628079": {
-      "title": "Strategy & Business Development Manager_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136628079",
-      "hash": "96b79002c78c6688",
-      "summary": "",
-      "published_at": "2026-07-09T02:11:32.597000Z",
-      "text": ""
-    },
     "744000136407441": {
       "title": "Sr. Sales Engineer_PS",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136407441",
@@ -5122,30 +3922,6 @@
       "hash": "c1175d038794c2dd",
       "summary": "",
       "published_at": "2026-07-08T07:14:59.450000Z",
-      "text": ""
-    },
-    "744000136386680": {
-      "title": "物流成本控制专员_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136386680",
-      "hash": "545253fee79c8e59",
-      "summary": "",
-      "published_at": "2026-07-08T06:24:27.563000Z",
-      "text": ""
-    },
-    "744000136383990": {
-      "title": "新产品导入项目经理_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136383990",
-      "hash": "711dc1eb85cbc92c",
-      "summary": "",
-      "published_at": "2026-07-08T06:01:01.854000Z",
-      "text": ""
-    },
-    "744000136376389": {
-      "title": "具身智能研究员_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136376389",
-      "hash": "f00ac2d82c4f6c23",
-      "summary": "",
-      "published_at": "2026-07-08T04:01:46.006000Z",
       "text": ""
     },
     "744000136372960": {
@@ -5186,14 +3962,6 @@
       "hash": "8873026e254ba218",
       "summary": "",
       "published_at": "2026-07-07T14:19:20.823000Z",
-      "text": ""
-    },
-    "744000136236414": {
-      "title": "供应商质量管理(前期质量和放行)_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000136236414",
-      "hash": "6b0dc0e82601f208",
-      "summary": "",
-      "published_at": "2026-07-07T13:30:33.631000Z",
       "text": ""
     },
     "744000136236343": {
@@ -5284,30 +4052,6 @@
       "published_at": "2026-07-06T02:41:19.199000Z",
       "text": ""
     },
-    "744000135869739": {
-      "title": "Service Business Development Manager_DCCS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135869739",
-      "hash": "97c25aef43ceeeb1",
-      "summary": "",
-      "published_at": "2026-07-05T12:43:32.404000Z",
-      "text": ""
-    },
-    "744000135869310": {
-      "title": "Maintenance Engineer(Mechanical)_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135869310",
-      "hash": "aa062835c97d417c",
-      "summary": "",
-      "published_at": "2026-07-05T12:27:13.265000Z",
-      "text": ""
-    },
-    "744000135866249": {
-      "title": "Project Purchasing Engineer_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135866249",
-      "hash": "edc09202bfa732fc",
-      "summary": "",
-      "published_at": "2026-07-05T08:34:34.937000Z",
-      "text": ""
-    },
     "744000135672979": {
       "title": "Regional Category Manager_HC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135672979",
@@ -5348,52 +4092,12 @@
       "published_at": "2026-07-03T04:08:20.369000Z",
       "text": ""
     },
-    "744000135434369": {
-      "title": "EMS Program Manager_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135434369",
-      "hash": "8aa93c12f16e3276",
-      "summary": "",
-      "published_at": "2026-07-02T07:46:07.016000Z",
-      "text": ""
-    },
-    "744000135432199": {
-      "title": "AI Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135432199",
-      "hash": "0df144c3c212cb6a",
-      "summary": "",
-      "published_at": "2026-07-02T07:37:50.115000Z",
-      "text": ""
-    },
     "744000135423939": {
       "title": "Technical Auditor_C",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135423939",
       "hash": "59120f1d7af5177c",
       "summary": "",
       "published_at": "2026-07-02T07:13:19.622000Z",
-      "text": ""
-    },
-    "744000135420189": {
-      "title": "Sales & Business Development Manager_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135420189",
-      "hash": "f7b93e888d6ad353",
-      "summary": "",
-      "published_at": "2026-07-02T06:50:42.617000Z",
-      "text": ""
-    },
-    "744000135413299": {
-      "title": "智能驾驶底层软件测试工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135413299",
-      "hash": "40acb2c72b49886d",
-      "summary": "",
-      "published_at": "2026-07-02T05:46:20.336000Z",
-      "text": ""
-    },
-    "744000135400719": {
-      "title": "液压系统设计工程师_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135400719",
-      "hash": "9082bec51b5c37b3",
-      "summary": "",
-      "published_at": "2026-07-02T02:10:48.910000Z",
       "text": ""
     },
     "744000135234709": {
@@ -5420,60 +4124,12 @@
       "published_at": "2026-07-01T07:05:32.123000Z",
       "text": ""
     },
-    "744000135170814": {
-      "title": "Process Development Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135170814",
-      "hash": "9bebcccb17b68dbe",
-      "summary": "",
-      "published_at": "2026-07-01T05:50:49.172000Z",
-      "text": ""
-    },
-    "744000135157215": {
-      "title": "BMS软件开发工程师_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135157215",
-      "hash": "4364de41659c8e4e",
-      "summary": "",
-      "published_at": "2026-07-01T02:05:39.467000Z",
-      "text": ""
-    },
-    "744000135156539": {
-      "title": "整车功能安全技术工程师_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135156539",
-      "hash": "08badd85fbdd418f",
-      "summary": "",
-      "published_at": "2026-07-01T01:55:33.630000Z",
-      "text": ""
-    },
-    "744000135155358": {
-      "title": "BMS Functional Safety Engineer_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135155358",
-      "hash": "702347133df14f49",
-      "summary": "",
-      "published_at": "2026-07-01T01:34:53.053000Z",
-      "text": ""
-    },
     "744000134940225": {
       "title": "Packaging Team Leader_PS",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134940225",
       "hash": "614d22c69b8d6712",
       "summary": "",
       "published_at": "2026-06-30T07:15:40.084000Z",
-      "text": ""
-    },
-    "744000134931360": {
-      "title": "高级供应商质量工程师_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134931360",
-      "hash": "d491746e9d61cf24",
-      "summary": "",
-      "published_at": "2026-06-30T05:50:38.836000Z",
-      "text": ""
-    },
-    "744000134930559": {
-      "title": "Senior Purchasing Quality Engineer(Machining)_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134930559",
-      "hash": "c1d43f61f6f44ff0",
-      "summary": "",
-      "published_at": "2026-06-30T05:25:59.068000Z",
       "text": ""
     },
     "744000134930038": {
@@ -5492,52 +4148,12 @@
       "published_at": "2026-06-30T03:06:10.502000Z",
       "text": ""
     },
-    "744000134721315": {
-      "title": "高级项目采购工程师(线性技术)_DCCX",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134721315",
-      "hash": "bf88288c29f55a59",
-      "summary": "",
-      "published_at": "2026-06-29T08:17:38.289000Z",
-      "text": ""
-    },
-    "744000134689229": {
-      "title": "工艺工程师(MFE)_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134689229",
-      "hash": "9ef2ac7fc82fbd2b",
-      "summary": "",
-      "published_at": "2026-06-29T03:15:19.409000Z",
-      "text": ""
-    },
-    "744000134687549": {
-      "title": "产能规划工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134687549",
-      "hash": "8643db06f1a0fafb",
-      "summary": "",
-      "published_at": "2026-06-29T02:53:24.632000Z",
-      "text": ""
-    },
-    "744000134639129": {
-      "title": "JMP_ Sr. Field application Engineer(ME)",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134639129",
-      "hash": "f498b875bc948ff8",
-      "summary": "",
-      "published_at": "2026-06-28T02:31:13.147000Z",
-      "text": ""
-    },
     "744000134596109": {
       "title": "ADAS车载通讯专家_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134596109",
       "hash": "29f50fdc2d49983a",
       "summary": "",
       "published_at": "2026-06-27T03:50:53.298000Z",
-      "text": ""
-    },
-    "744000134435034": {
-      "title": "Industrialization Project Manager (IPM)",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134435034",
-      "hash": "e70ef328f0421e6c",
-      "summary": "",
-      "published_at": "2026-06-26T09:47:06.069000Z",
       "text": ""
     },
     "744000134419669": {
@@ -5554,14 +4170,6 @@
       "hash": "368b490465d3a006",
       "summary": "",
       "published_at": "2026-06-26T07:43:36.514000Z",
-      "text": ""
-    },
-    "744000134400539": {
-      "title": "EMC工程师_SO",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134400539",
-      "hash": "7677ef23957caec7",
-      "summary": "",
-      "published_at": "2026-06-26T06:16:35.470000Z",
       "text": ""
     },
     "744000134388014": {
@@ -5620,28 +4228,12 @@
       "published_at": "2026-06-25T08:16:58.144000Z",
       "text": ""
     },
-    "744000134183609": {
-      "title": "Indirect Purchasing Category Expert_GS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134183609",
-      "hash": "ab968833e71b44ad",
-      "summary": "",
-      "published_at": "2026-06-25T06:58:47.025000Z",
-      "text": ""
-    },
     "744000134180838": {
       "title": "E-motor Process Engineer_EM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134180838",
       "hash": "c615d4d541b1151b",
       "summary": "",
       "published_at": "2026-06-25T06:45:37.995000Z",
-      "text": ""
-    },
-    "744000134153628": {
-      "title": "供应商开发工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134153628",
-      "hash": "6a8c8a65091d18b9",
-      "summary": "",
-      "published_at": "2026-06-25T03:37:23.679000Z",
       "text": ""
     },
     "744000134148915": {
@@ -5684,22 +4276,6 @@
       "published_at": "2026-06-24T02:56:16.415000Z",
       "text": ""
     },
-    "744000133769623": {
-      "title": "半导体产品工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000133769623",
-      "hash": "f095d5c9f7574d74",
-      "summary": "",
-      "published_at": "2026-06-24T02:23:29.880000Z",
-      "text": ""
-    },
-    "744000133761665": {
-      "title": "半导体设备工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000133761665",
-      "hash": "cca9402fe07eb1b0",
-      "summary": "",
-      "published_at": "2026-06-24T02:18:27.288000Z",
-      "text": ""
-    },
     "744000133749443": {
       "title": "供应链计划经理(生产/物料计划)/Production and Procurement Manager_PT",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000133749443",
@@ -5714,22 +4290,6 @@
       "hash": "88824c3cfac61733",
       "summary": "",
       "published_at": "2026-06-23T03:22:53.829000Z",
-      "text": ""
-    },
-    "744000133366374": {
-      "title": "Process Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000133366374",
-      "hash": "37e5fcfc0fa81f09",
-      "summary": "",
-      "published_at": "2026-06-22T13:28:28.324000Z",
-      "text": ""
-    },
-    "744000133359819": {
-      "title": "Process Engineer _ ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000133359819",
-      "hash": "59064c28f1c762a9",
-      "summary": "",
-      "published_at": "2026-06-22T12:54:37.235000Z",
       "text": ""
     },
     "744000133269069": {
@@ -5756,44 +4316,12 @@
       "published_at": "2026-06-17T09:46:08.913000Z",
       "text": ""
     },
-    "744000132560909": {
-      "title": "Technology Coordinator(Key Manufacturing Technologies)_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132560909",
-      "hash": "2302610153fcaf05",
-      "summary": "",
-      "published_at": "2026-06-17T05:58:01.308000Z",
-      "text": ""
-    },
-    "744000132560496": {
-      "title": "Lead Designer / Line Concept Planner_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132560496",
-      "hash": "59da9431d2c3e568",
-      "summary": "",
-      "published_at": "2026-06-17T05:55:19.531000Z",
-      "text": ""
-    },
-    "744000132560235": {
-      "title": "Process Engineer(Fastening & Joining Technologies)_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132560235",
-      "hash": "415b47b6da6b2837",
-      "summary": "",
-      "published_at": "2026-06-17T05:51:11.210000Z",
-      "text": ""
-    },
     "744000132559889": {
       "title": "Technology Coordinator(Testing & Final Assembly)_ EM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132559889",
       "hash": "135ab05e25097253",
       "summary": "",
       "published_at": "2026-06-17T05:47:13.280000Z",
-      "text": ""
-    },
-    "744000132557079": {
-      "title": "Technology Coordinator(Stator)_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132557079",
-      "hash": "250ceb6a7ffe48a8",
-      "summary": "",
-      "published_at": "2026-06-17T05:03:57.613000Z",
       "text": ""
     },
     "744000132556829": {
@@ -5804,36 +4332,12 @@
       "published_at": "2026-06-17T04:58:10.685000Z",
       "text": ""
     },
-    "744000132555721": {
-      "title": "Process Chain Expert(Rotor)_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132555721",
-      "hash": "8f8ce34b6b42d250",
-      "summary": "",
-      "published_at": "2026-06-17T04:54:42.594000Z",
-      "text": ""
-    },
     "744000132551569": {
       "title": "网络安全软件工程师_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132551569",
       "hash": "fc4c2eade292edba",
       "summary": "",
       "published_at": "2026-06-17T03:00:14.255000Z",
-      "text": ""
-    },
-    "744000132551235": {
-      "title": "Customer Project Manager_ETAS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132551235",
-      "hash": "572c5561c3716f21",
-      "summary": "",
-      "published_at": "2026-06-17T02:53:14.223000Z",
-      "text": ""
-    },
-    "744000132345210": {
-      "title": "塑机应用工程师_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132345210",
-      "hash": "b806a570a298b327",
-      "summary": "",
-      "published_at": "2026-06-16T07:20:40.118000Z",
       "text": ""
     },
     "744000132323099": {
@@ -5844,68 +4348,12 @@
       "published_at": "2026-06-16T01:52:00.645000Z",
       "text": ""
     },
-    "744000132118619": {
-      "title": "质量体系方法工程师_CDP",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132118619",
-      "hash": "103514b7f3568c08",
-      "summary": "",
-      "published_at": "2026-06-15T06:16:56.893000Z",
-      "text": ""
-    },
-    "744000132115839": {
-      "title": "Purchasing Quality Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132115839",
-      "hash": "77229219e90f37b8",
-      "summary": "",
-      "published_at": "2026-06-15T05:55:49.254000Z",
-      "text": ""
-    },
-    "744000132107389": {
-      "title": "Embedded Advanced Algorithm Engineer/嵌入式先进算法工程师_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132107389",
-      "hash": "6ddff17d0ae71df0",
-      "summary": "",
-      "published_at": "2026-06-15T03:08:55.154000Z",
-      "text": ""
-    },
-    "744000132106859": {
-      "title": "TCU Calibration and Test Engineer/变速箱标定测试工程师_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132106859",
-      "hash": "8260059d3b4633c9",
-      "summary": "",
-      "published_at": "2026-06-15T02:58:43.647000Z",
-      "text": ""
-    },
-    "744000132106479": {
-      "title": "Quality Manager_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132106479",
-      "hash": "bcefd31d5f759799",
-      "summary": "",
-      "published_at": "2026-06-15T02:51:47.321000Z",
-      "text": ""
-    },
-    "744000132064189": {
-      "title": "Purchasing Quality Engineer(Motor)_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132064189",
-      "hash": "c16a7048c3521fc2",
-      "summary": "",
-      "published_at": "2026-06-14T06:00:53.734000Z",
-      "text": ""
-    },
     "744000131837699": {
       "title": "智驾系统架构师_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000131837699",
       "hash": "b55fb0785985b028",
       "summary": "",
       "published_at": "2026-06-12T08:12:24.947000Z",
-      "text": ""
-    },
-    "744000131805169": {
-      "title": "半导体电测分析工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000131805169",
-      "hash": "f17cf114b83159d4",
-      "summary": "",
-      "published_at": "2026-06-12T02:17:33.125000Z",
       "text": ""
     },
     "744000131616440": {
@@ -5916,22 +4364,6 @@
       "published_at": "2026-06-11T08:42:19.301000Z",
       "text": ""
     },
-    "744000131601199": {
-      "title": "Process Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000131601199",
-      "hash": "37e5fcfc0fa81f09",
-      "summary": "",
-      "published_at": "2026-06-11T07:15:10.203000Z",
-      "text": ""
-    },
-    "744000131596199": {
-      "title": "苏州变频器销售_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000131596199",
-      "hash": "05be861dc423504a",
-      "summary": "",
-      "published_at": "2026-06-11T06:36:40.037000Z",
-      "text": ""
-    },
     "744000131581709": {
       "title": "Maintenance Manager_VM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000131581709",
@@ -5940,76 +4372,12 @@
       "published_at": "2026-06-11T02:43:14.725000Z",
       "text": ""
     },
-    "744000131581279": {
-      "title": "物流项目工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000131581279",
-      "hash": "660d9c8027ebe871",
-      "summary": "",
-      "published_at": "2026-06-11T02:36:11.791000Z",
-      "text": ""
-    },
     "744000131551139": {
       "title": "产品采购工程师_PT",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000131551139",
       "hash": "a49194e4633b3e96",
       "summary": "",
       "published_at": "2026-06-11T00:17:24.950000Z",
-      "text": ""
-    },
-    "744000131409024": {
-      "title": "Technician 1",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000131409024",
-      "hash": "da26a76b01555ca0",
-      "summary": "",
-      "published_at": "2026-06-10T09:30:09.628000Z",
-      "text": ""
-    },
-    "744000131063085": {
-      "title": "高级研发工程师_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000131063085",
-      "hash": "31cf92fc521b0e7d",
-      "summary": "",
-      "published_at": "2026-06-09T07:33:49.702000Z",
-      "text": ""
-    },
-    "744000131048529": {
-      "title": "生产计划_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000131048529",
-      "hash": "6005b756e9fe4a20",
-      "summary": "",
-      "published_at": "2026-06-09T06:31:51.875000Z",
-      "text": ""
-    },
-    "744000130807135": {
-      "title": "Supply Chain Planner/物流计划工程师_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000130807135",
-      "hash": "464c6199a171a2a8",
-      "summary": "",
-      "published_at": "2026-06-08T13:58:23.388000Z",
-      "text": ""
-    },
-    "744000130794132": {
-      "title": "VCU HIL Test Engineer/VCU HIL测试工程师_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000130794132",
-      "hash": "f8d7114ea361c413",
-      "summary": "",
-      "published_at": "2026-06-08T13:06:31.035000Z",
-      "text": ""
-    },
-    "744000130737384": {
-      "title": "Electromagnetic Design Engineer (EMAG)_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000130737384",
-      "hash": "50692f6cd7977de9",
-      "summary": "",
-      "published_at": "2026-06-08T08:48:07.625000Z",
-      "text": ""
-    },
-    "744000130736509": {
-      "title": "VCU System & Calibration Engineer/整车控制系统标定工程师_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000130736509",
-      "hash": "61e76729b4bc7b1c",
-      "summary": "",
-      "published_at": "2026-06-08T08:31:22.730000Z",
       "text": ""
     },
     "744000130727134": {
@@ -6036,28 +4404,12 @@
       "published_at": "2026-06-08T07:10:22.565000Z",
       "text": ""
     },
-    "744000130713919": {
-      "title": "海外变频器销售_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000130713919",
-      "hash": "eef806d477535cd3",
-      "summary": "",
-      "published_at": "2026-06-08T06:53:50.313000Z",
-      "text": ""
-    },
     "744000130700169": {
       "title": "客户质量工程师_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000130700169",
       "hash": "129fb549f606cad6",
       "summary": "",
       "published_at": "2026-06-08T03:10:38.647000Z",
-      "text": ""
-    },
-    "744000130700429": {
-      "title": "Customer Quality Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000130700429",
-      "hash": "89ccfeaa552c12bb",
-      "summary": "",
-      "published_at": "2026-06-08T03:04:23.283000Z",
       "text": ""
     },
     "744000130376009": {
@@ -6124,46 +4476,6 @@
       "published_at": "2026-06-04T06:00:11.389000Z",
       "text": ""
     },
-    "744000129911169": {
-      "title": "生产工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000129911169",
-      "hash": "f6720e4357d85e9b",
-      "summary": "",
-      "published_at": "2026-06-03T05:17:27.962000Z",
-      "text": ""
-    },
-    "744000129907424": {
-      "title": "Junior Business digital Specialist_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000129907424",
-      "hash": "90130bf1aa4aa7e4",
-      "summary": "",
-      "published_at": "2026-06-03T04:03:45.319000Z",
-      "text": ""
-    },
-    "744000129904379": {
-      "title": "Manufacturing Quality (MFQ) Manager_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000129904379",
-      "hash": "98a9d3d5a3d52b21",
-      "summary": "",
-      "published_at": "2026-06-03T03:12:06.911000Z",
-      "text": ""
-    },
-    "744000129904049": {
-      "title": "生产项目工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000129904049",
-      "hash": "25feb3ddcb4c6a10",
-      "summary": "",
-      "published_at": "2026-06-03T03:03:24.385000Z",
-      "text": ""
-    },
-    "744000129687459": {
-      "title": "AI Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000129687459",
-      "hash": "0df144c3c212cb6a",
-      "summary": "",
-      "published_at": "2026-06-02T08:34:21.253000Z",
-      "text": ""
-    },
     "744000129661925": {
       "title": "Failure analysis technician",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000129661925",
@@ -6178,14 +4490,6 @@
       "hash": "e6cef085fce3a4df",
       "summary": "",
       "published_at": "2026-06-02T03:03:24.164000Z",
-      "text": ""
-    },
-    "744000129503570": {
-      "title": "LOG AMR Engineer_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000129503570",
-      "hash": "e7db4d39c1ab08b6",
-      "summary": "",
-      "published_at": "2026-06-01T14:07:49.667000Z",
       "text": ""
     },
     "744000129500720": {
@@ -6212,22 +4516,6 @@
       "published_at": "2026-06-01T06:39:12.982000Z",
       "text": ""
     },
-    "744000128961350": {
-      "title": "北京变频器销售_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000128961350",
-      "hash": "bdc7acf1a3707493",
-      "summary": "",
-      "published_at": "2026-05-28T13:20:56.272000Z",
-      "text": ""
-    },
-    "744000128850050": {
-      "title": "Function Safety Engineer (BMS)/功能安全工程师_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000128850050",
-      "hash": "0f0beb4b7e884095",
-      "summary": "",
-      "published_at": "2026-05-28T02:34:59.471000Z",
-      "text": ""
-    },
     "744000128696345": {
       "title": "Cost Engineer_HC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000128696345",
@@ -6242,14 +4530,6 @@
       "hash": "872080500ef98a66",
       "summary": "",
       "published_at": "2026-05-27T10:52:27.131000Z",
-      "text": ""
-    },
-    "744000128647599": {
-      "title": "工艺工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000128647599",
-      "hash": "5e5f807aca9908b7",
-      "summary": "",
-      "published_at": "2026-05-27T06:49:15.877000Z",
       "text": ""
     },
     "744000128454059": {
@@ -6268,14 +4548,6 @@
       "published_at": "2026-05-26T08:10:50.389000Z",
       "text": ""
     },
-    "744000128408751": {
-      "title": "Process Engineer(AOI&Computer Vision)_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000128408751",
-      "hash": "f86898cbdfb6c524",
-      "summary": "",
-      "published_at": "2026-05-26T07:32:17.979000Z",
-      "text": ""
-    },
     "744000128401410": {
       "title": "Project Manager项目经理(动力总成)_BEG",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000128401410",
@@ -6290,22 +4562,6 @@
       "hash": "d9fb3eab8939d9f3",
       "summary": "",
       "published_at": "2026-05-26T05:29:57.002000Z",
-      "text": ""
-    },
-    "744000128335434": {
-      "title": "(Senior) Vehicle Motion Control System Algorithm Engineer/(高级)车辆运动学控制系统算法工程师_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000128335434",
-      "hash": "0d56f4e0d183ef8e",
-      "summary": "",
-      "published_at": "2026-05-26T02:42:00.628000Z",
-      "text": ""
-    },
-    "744000128325477": {
-      "title": "Vehicle Motion Control Calibration Engineer/车辆运动控制标定工程师_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000128325477",
-      "hash": "85a3101d0d7d590d",
-      "summary": "",
-      "published_at": "2026-05-26T02:30:07.927000Z",
       "text": ""
     },
     "744000127809340": {
@@ -6332,14 +4588,6 @@
       "published_at": "2026-05-22T06:21:45.164000Z",
       "text": ""
     },
-    "744000127796290": {
-      "title": "FAE(SiC)/现场应用工程师_RBCN/ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000127796290",
-      "hash": "97d8c77bbea3680d",
-      "summary": "",
-      "published_at": "2026-05-22T02:49:36.619000Z",
-      "text": ""
-    },
     "744000127663179": {
       "title": "数据和AI科学家_CR",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000127663179",
@@ -6364,14 +4612,6 @@
       "published_at": "2026-05-21T09:13:07.419000Z",
       "text": ""
     },
-    "744000127607769": {
-      "title": "供应商质量工程师(电机电源控制器)_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000127607769",
-      "hash": "90e417bd969e5ca9",
-      "summary": "",
-      "published_at": "2026-05-21T08:14:14.482000Z",
-      "text": ""
-    },
     "744000127588340": {
       "title": "Senior hardware engineer or expert",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000127588340",
@@ -6386,14 +4626,6 @@
       "hash": "3632b8c8456f7754",
       "summary": "",
       "published_at": "2026-05-20T06:47:29.637000Z",
-      "text": ""
-    },
-    "744000127359939": {
-      "title": "物料计划_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000127359939",
-      "hash": "60d855179738b3b2",
-      "summary": "",
-      "published_at": "2026-05-20T06:32:31.099000Z",
       "text": ""
     },
     "744000127358079": {
@@ -6492,28 +4724,12 @@
       "published_at": "2026-05-18T03:14:26.324000Z",
       "text": ""
     },
-    "744000126662729": {
-      "title": "Precision Terminal Progressive Die Design Engineer_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126662729",
-      "hash": "d37dbbd7e7deda5a",
-      "summary": "",
-      "published_at": "2026-05-15T09:58:37.706000Z",
-      "text": ""
-    },
     "744000126655869": {
       "title": "Senior Purchaser",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126655869",
       "hash": "9876e116a8d9f848",
       "summary": "",
       "published_at": "2026-05-15T09:13:02.957000Z",
-      "text": ""
-    },
-    "744000126654559": {
-      "title": "Connector Tooling Engineer_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126654559",
-      "hash": "ff293618126d2360",
-      "summary": "",
-      "published_at": "2026-05-15T09:04:03.641000Z",
       "text": ""
     },
     "744000126636669": {
@@ -6564,14 +4780,6 @@
       "published_at": "2026-05-15T05:57:18.199000Z",
       "text": ""
     },
-    "744000126629589": {
-      "title": "工厂生产工艺专家_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126629589",
-      "hash": "30012cf26e0ccc40",
-      "summary": "",
-      "published_at": "2026-05-15T05:48:44.456000Z",
-      "text": ""
-    },
     "744000126618089": {
       "title": "PCB Layout Engineer (Charger&Converter)_EM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126618089",
@@ -6612,14 +4820,6 @@
       "published_at": "2026-05-15T01:26:13.547000Z",
       "text": ""
     },
-    "744000126499514": {
-      "title": "AE应用工程师_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126499514",
-      "hash": "0aaa87e8a0c0c103",
-      "summary": "",
-      "published_at": "2026-05-14T11:13:26.460000Z",
-      "text": ""
-    },
     "744000126495265": {
       "title": "Sales Central Controlling Specialist_DC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126495265",
@@ -6634,14 +4834,6 @@
       "hash": "aacd80112db5c80a",
       "summary": "",
       "published_at": "2026-05-14T07:43:18.570000Z",
-      "text": ""
-    },
-    "744000126472099": {
-      "title": "Procurement Planner_PS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126472099",
-      "hash": "24e3c679799030e3",
-      "summary": "",
-      "published_at": "2026-05-14T07:26:09.672000Z",
       "text": ""
     },
     "744000126466239": {
@@ -6708,14 +4900,6 @@
       "published_at": "2026-05-13T04:04:03.948000Z",
       "text": ""
     },
-    "744000126217679": {
-      "title": "Process Engineer_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126217679",
-      "hash": "40a7dfd3c8704cc6",
-      "summary": "",
-      "published_at": "2026-05-13T02:48:02.358000Z",
-      "text": ""
-    },
     "744000126052719": {
       "title": "辅助驾驶功能开发工程师_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126052719",
@@ -6738,14 +4922,6 @@
       "hash": "fe14b674a23a75a3",
       "summary": "",
       "published_at": "2026-05-12T10:47:57.786000Z",
-      "text": ""
-    },
-    "744000126018709": {
-      "title": "质量工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126018709",
-      "hash": "e6704c7d57b5eca3",
-      "summary": "",
-      "published_at": "2026-05-12T08:15:17.911000Z",
       "text": ""
     },
     "744000126004660": {
@@ -6772,14 +4948,6 @@
       "published_at": "2026-05-12T05:31:50.691000Z",
       "text": ""
     },
-    "744000125990759": {
-      "title": "Engineering Product Quality/工程产品质量_QMM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000125990759",
-      "hash": "547e615e8977cc63",
-      "summary": "",
-      "published_at": "2026-05-12T03:58:26.204000Z",
-      "text": ""
-    },
     "744000125989798": {
       "title": "Purchasing Preventive Quality and Release (PUQ)_PS",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000125989798",
@@ -6796,14 +4964,6 @@
       "published_at": "2026-05-12T03:32:41.436000Z",
       "text": ""
     },
-    "744000125799879": {
-      "title": "西北AE销售_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000125799879",
-      "hash": "beb10f5674955652",
-      "summary": "",
-      "published_at": "2026-05-11T10:07:14.484000Z",
-      "text": ""
-    },
     "744000125788473": {
       "title": "Service Technician I",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000125788473",
@@ -6818,22 +4978,6 @@
       "hash": "a51e2fae79eb8973",
       "summary": "",
       "published_at": "2026-05-11T08:41:11.962000Z",
-      "text": ""
-    },
-    "744000125738960": {
-      "title": "华南拧紧销售工程师_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000125738960",
-      "hash": "546823e8b76790d6",
-      "summary": "",
-      "published_at": "2026-05-11T04:17:04.778000Z",
-      "text": ""
-    },
-    "744000125514509": {
-      "title": "Product Owner_ RBLC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000125514509",
-      "hash": "c4f9b578122ebbde",
-      "summary": "",
-      "published_at": "2026-05-10T02:33:34.914000Z",
       "text": ""
     },
     "744000125451479": {
@@ -6922,14 +5066,6 @@
       "hash": "feb17592faa205de",
       "summary": "",
       "published_at": "2026-05-09T05:21:07.734000Z",
-      "text": ""
-    },
-    "744000125446459": {
-      "title": "机械设计工程师_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000125446459",
-      "hash": "323685e1a633f2e0",
-      "summary": "",
-      "published_at": "2026-05-09T05:19:51.514000Z",
       "text": ""
     },
     "744000125446419": {
@@ -7076,28 +5212,12 @@
       "published_at": "2026-05-06T08:11:39.361000Z",
       "text": ""
     },
-    "744000124814794": {
-      "title": "Industrialization Project Manager/工业化项目经理_M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000124814794",
-      "hash": "7f672ce6202deea0",
-      "summary": "",
-      "published_at": "2026-05-06T06:42:02.816000Z",
-      "text": ""
-    },
     "744000124809139": {
       "title": "数据安全专家_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000124809139",
       "hash": "5b0c15c735aa7cfa",
       "summary": "",
       "published_at": "2026-05-06T05:41:44.683000Z",
-      "text": ""
-    },
-    "744000124054089": {
-      "title": "Senior Project Purchasing Manager_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000124054089",
-      "hash": "bc103355568e1f7b",
-      "summary": "",
-      "published_at": "2026-05-01T01:10:41.679000Z",
       "text": ""
     },
     "744000123861275": {
@@ -7114,14 +5234,6 @@
       "hash": "8d69853da3a79798",
       "summary": "",
       "published_at": "2026-04-30T05:58:18.094000Z",
-      "text": ""
-    },
-    "744000123835989": {
-      "title": "仓库物流工程师_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123835989",
-      "hash": "5ff745369a6aa2ef",
-      "summary": "",
-      "published_at": "2026-04-30T01:55:42.504000Z",
       "text": ""
     },
     "744000123707299": {
@@ -7148,14 +5260,6 @@
       "published_at": "2026-04-29T08:20:03.828000Z",
       "text": ""
     },
-    "744000123606939": {
-      "title": "Project Purchasing Engineer (PPS)_PS_RBCD",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123606939",
-      "hash": "2d0f7a96bc9e587b",
-      "summary": "",
-      "published_at": "2026-04-29T05:09:32.241000Z",
-      "text": ""
-    },
     "744000123603059": {
       "title": "ECU Hardware Engineer_PS_RBCD",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123603059",
@@ -7170,14 +5274,6 @@
       "hash": "f72a032871d41e82",
       "summary": "",
       "published_at": "2026-04-28T08:57:46.534000Z",
-      "text": ""
-    },
-    "744000123398249": {
-      "title": "Process Engineer (Tooling Expert)_PS_RBCD",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123398249",
-      "hash": "f29b0c269141851d",
-      "summary": "",
-      "published_at": "2026-04-28T08:55:16.997000Z",
       "text": ""
     },
     "744000123397305": {
@@ -7196,44 +5292,12 @@
       "published_at": "2026-04-28T08:34:34.499000Z",
       "text": ""
     },
-    "744000123380111": {
-      "title": "Production Planning Engineer_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123380111",
-      "hash": "a4b5b2acf3829926",
-      "summary": "",
-      "published_at": "2026-04-28T07:49:16.290000Z",
-      "text": ""
-    },
-    "744000123381055": {
-      "title": "Process Engineer (Vision Technology)_PS_RBCD",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123381055",
-      "hash": "aebb94234e7aec1e",
-      "summary": "",
-      "published_at": "2026-04-28T07:47:58.490000Z",
-      "text": ""
-    },
-    "744000123357539": {
-      "title": "Process Engineer (Assembly and Testing)_PS_RBCD",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123357539",
-      "hash": "1c7cda38b456ea99",
-      "summary": "",
-      "published_at": "2026-04-28T06:16:25.345000Z",
-      "text": ""
-    },
     "744000123117892": {
       "title": "FCT engineer_PS_RBHP",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123117892",
       "hash": "e0b4fb96b09e57d7",
       "summary": "",
       "published_at": "2026-04-27T05:57:30.430000Z",
-      "text": ""
-    },
-    "744000123116580": {
-      "title": "数据安全专员_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123116580",
-      "hash": "bf4862fafc4cef2d",
-      "summary": "",
-      "published_at": "2026-04-27T05:28:17.358000Z",
       "text": ""
     },
     "744000122855071": {
@@ -7284,36 +5348,12 @@
       "published_at": "2026-04-21T07:10:07.417000Z",
       "text": ""
     },
-    "744000121943997": {
-      "title": "拧紧应用与项目管理经理_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000121943997",
-      "hash": "d62294cfdcc202d7",
-      "summary": "",
-      "published_at": "2026-04-21T06:16:39.583000Z",
-      "text": ""
-    },
-    "744000121738357": {
-      "title": "供应商质量管理(前期质量和放行)_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000121738357",
-      "hash": "6b0dc0e82601f208",
-      "summary": "",
-      "published_at": "2026-04-20T10:25:55.668000Z",
-      "text": ""
-    },
     "744000121692327": {
       "title": "强化学习科学家_CR",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000121692327",
       "hash": "8dfa1137e9ae4ccf",
       "summary": "",
       "published_at": "2026-04-20T07:22:30.879000Z",
-      "text": ""
-    },
-    "744000121691617": {
-      "title": "Model Compression & Low Bit Precision科学家_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000121691617",
-      "hash": "3ff477aa182d1f35",
-      "summary": "",
-      "published_at": "2026-04-20T07:19:22.540000Z",
       "text": ""
     },
     "744000121689017": {
@@ -7388,14 +5428,6 @@
       "published_at": "2026-04-14T03:18:00.979000Z",
       "text": ""
     },
-    "744000120585522": {
-      "title": "测试设备工程师 (济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000120585522",
-      "hash": "1a7e0c4ca9718650",
-      "summary": "",
-      "published_at": "2026-04-14T01:58:37.023000Z",
-      "text": ""
-    },
     "744000120299926": {
       "title": "SPM Leader_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000120299926",
@@ -7418,30 +5450,6 @@
       "hash": "c91a409df54575eb",
       "summary": "",
       "published_at": "2026-04-10T16:05:19.604000Z",
-      "text": ""
-    },
-    "744000119809977": {
-      "title": "Jr. Packaging Engineer",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000119809977",
-      "hash": "e6cef085fce3a4df",
-      "summary": "",
-      "published_at": "2026-04-10T03:43:11.975000Z",
-      "text": ""
-    },
-    "744000119538697": {
-      "title": "域控制器应用层软件开发工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000119538697",
-      "hash": "ddf0113a9059686c",
-      "summary": "",
-      "published_at": "2026-04-09T07:41:38.849000Z",
-      "text": ""
-    },
-    "744000119513407": {
-      "title": "ECU测试开发工程师_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000119513407",
-      "hash": "62902e8e42f7f87e",
-      "summary": "",
-      "published_at": "2026-04-09T02:19:13.155000Z",
       "text": ""
     },
     "744000119268688": {
@@ -7468,14 +5476,6 @@
       "published_at": "2026-04-07T07:34:41.703000Z",
       "text": ""
     },
-    "744000119043307": {
-      "title": "Senior Purchasing Quality Engineer_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000119043307",
-      "hash": "d6a5fc47378b8397",
-      "summary": "",
-      "published_at": "2026-04-07T07:31:46.712000Z",
-      "text": ""
-    },
     "744000118545447": {
       "title": "Electrical Expert_PS_RBCD",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000118545447",
@@ -7484,28 +5484,12 @@
       "published_at": "2026-04-03T05:26:26.505000Z",
       "text": ""
     },
-    "744000118541027": {
-      "title": "Design Engineer (ATS & TMS)_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000118541027",
-      "hash": "705379b79bd6ba12",
-      "summary": "",
-      "published_at": "2026-04-03T01:57:56.944000Z",
-      "text": ""
-    },
     "744000118396528": {
       "title": "System Engineer_EM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000118396528",
       "hash": "350bfea3f4c29d9e",
       "summary": "",
       "published_at": "2026-04-02T12:07:19.983000Z",
-      "text": ""
-    },
-    "744000118340037": {
-      "title": "【校招】产品工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000118340037",
-      "hash": "04cf68d83ed0d53f",
-      "summary": "",
-      "published_at": "2026-04-02T07:47:05.212000Z",
       "text": ""
     },
     "744000118331837": {
@@ -7524,60 +5508,12 @@
       "published_at": "2026-04-02T04:12:09.030000Z",
       "text": ""
     },
-    "744000118052697": {
-      "title": "转向系统测试验证工程师 (济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000118052697",
-      "hash": "17a70d68f8bc6f20",
-      "summary": "",
-      "published_at": "2026-04-01T05:47:44.832000Z",
-      "text": ""
-    },
-    "744000117810029": {
-      "title": "数字化工程师 (传感器研发)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000117810029",
-      "hash": "8e5cb8e93033180f",
-      "summary": "",
-      "published_at": "2026-03-31T08:10:35.892000Z",
-      "text": ""
-    },
-    "744000117621707": {
-      "title": "Customer Quality Engineer_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000117621707",
-      "hash": "2dee045f7cd347a0",
-      "summary": "",
-      "published_at": "2026-03-30T11:24:48.289000Z",
-      "text": ""
-    },
     "744000117223222": {
       "title": "算法及SIL仿真平台开发工程师_VM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000117223222",
       "hash": "50812468d66c68f5",
       "summary": "",
       "published_at": "2026-03-27T07:58:04.929000Z",
-      "text": ""
-    },
-    "744000117211358": {
-      "title": "Testing Equipment Engineer/测试设备工程师_PS_RBCD",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000117211358",
-      "hash": "9262694662a4399f",
-      "summary": "",
-      "published_at": "2026-03-27T06:12:01.100000Z",
-      "text": ""
-    },
-    "744000117132612": {
-      "title": "物料计划_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000117132612",
-      "hash": "0515be84ebfe4e0d",
-      "summary": "",
-      "published_at": "2026-03-27T02:32:13.447000Z",
-      "text": ""
-    },
-    "744000116895142": {
-      "title": "Quality Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000116895142",
-      "hash": "76cb2f67dbea660d",
-      "summary": "",
-      "published_at": "2026-03-26T09:13:45.841000Z",
       "text": ""
     },
     "744000116870577": {
@@ -7594,14 +5530,6 @@
       "hash": "d2ab146c5516e9c5",
       "summary": "",
       "published_at": "2026-03-26T01:31:56.694000Z",
-      "text": ""
-    },
-    "744000116530877": {
-      "title": "半导体客户质量经理_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000116530877",
-      "hash": "db69d7b9dda8ccf9",
-      "summary": "",
-      "published_at": "2026-03-25T03:56:00.990000Z",
       "text": ""
     },
     "744000116318787": {
@@ -7634,14 +5562,6 @@
       "hash": "85dd62385c63fa8e",
       "summary": "",
       "published_at": "2026-03-19T05:47:55.766000Z",
-      "text": ""
-    },
-    "744000115580487": {
-      "title": "VCU Software Engineer/整车控制软件开发_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000115580487",
-      "hash": "5c034316754b7977",
-      "summary": "",
-      "published_at": "2026-03-19T02:52:20.901000Z",
       "text": ""
     },
     "744000115579079": {
@@ -7700,22 +5620,6 @@
       "published_at": "2026-03-16T11:47:44.318000Z",
       "text": ""
     },
-    "744000114896627": {
-      "title": "电机产品开发工程师(两轮车)_2WP",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000114896627",
-      "hash": "91b0c8786543f79b",
-      "summary": "",
-      "published_at": "2026-03-16T06:04:20.170000Z",
-      "text": ""
-    },
-    "744000114888507": {
-      "title": "BPS Manager/精益经理_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000114888507",
-      "hash": "e9b2c2c23f62a494",
-      "summary": "",
-      "published_at": "2026-03-16T03:54:24.213000Z",
-      "text": ""
-    },
     "744000114797698": {
       "title": "Audit Manager_PS_RBHP",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000114797698",
@@ -7740,22 +5644,6 @@
       "published_at": "2026-03-11T07:37:19.185000Z",
       "text": ""
     },
-    "744000113913040": {
-      "title": "工业4.0产品经理_BCI",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113913040",
-      "hash": "578adf2a8d6da857",
-      "summary": "",
-      "published_at": "2026-03-11T03:25:11.734000Z",
-      "text": ""
-    },
-    "744000113715583": {
-      "title": "Lead Designer(eAxle)_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113715583",
-      "hash": "474d8c2ef5268507",
-      "summary": "",
-      "published_at": "2026-03-10T13:06:44.527000Z",
-      "text": ""
-    },
     "744000113690122": {
       "title": "泊车产品经理_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113690122",
@@ -7770,14 +5658,6 @@
       "hash": "590abb06d42d91cc",
       "summary": "",
       "published_at": "2026-03-10T08:36:52.280000Z",
-      "text": ""
-    },
-    "744000113648600": {
-      "title": "电机控制软件开发工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113648600",
-      "hash": "a23f948c698f1c93",
-      "summary": "",
-      "published_at": "2026-03-10T08:05:07.687000Z",
       "text": ""
     },
     "744000113635439": {
@@ -7796,30 +5676,6 @@
       "published_at": "2026-03-10T05:07:23.366000Z",
       "text": ""
     },
-    "744000113394677": {
-      "title": "BPS Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113394677",
-      "hash": "c4faa445d87da44b",
-      "summary": "",
-      "published_at": "2026-03-09T03:50:40.172000Z",
-      "text": ""
-    },
-    "744000113362977": {
-      "title": "MFE Engineer_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113362977",
-      "hash": "3b1680a261b5e644",
-      "summary": "",
-      "published_at": "2026-03-08T13:01:41.578000Z",
-      "text": ""
-    },
-    "744000113320847": {
-      "title": "转向机械设计工程师 (济南)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113320847",
-      "hash": "af9bef173c81ca66",
-      "summary": "",
-      "published_at": "2026-03-07T06:56:19.804000Z",
-      "text": ""
-    },
     "744000113319487": {
       "title": "测试经理 (济南)_VM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113319487",
@@ -7834,22 +5690,6 @@
       "hash": "6acda27c9714c368",
       "summary": "",
       "published_at": "2026-03-06T10:48:49.358000Z",
-      "text": ""
-    },
-    "744000113095247": {
-      "title": "Technical Project Manager(eAxle) _ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113095247",
-      "hash": "3ca0fb0b6387c0e4",
-      "summary": "",
-      "published_at": "2026-03-06T06:58:44.335000Z",
-      "text": ""
-    },
-    "744000113090983": {
-      "title": "Lead Integrator_ EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113090983",
-      "hash": "be4adba25c2d0986",
-      "summary": "",
-      "published_at": "2026-03-06T06:31:15.472000Z",
       "text": ""
     },
     "744000113078637": {
@@ -7876,44 +5716,12 @@
       "published_at": "2026-03-04T08:32:15.824000Z",
       "text": ""
     },
-    "744000112601868": {
-      "title": "机械部件项目管理_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000112601868",
-      "hash": "9704535a49d8e7b9",
-      "summary": "",
-      "published_at": "2026-03-04T07:59:00.847000Z",
-      "text": ""
-    },
-    "744000112588688": {
-      "title": "BMS硬件工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000112588688",
-      "hash": "2a049090b8d81d0d",
-      "summary": "",
-      "published_at": "2026-03-04T05:32:17.750000Z",
-      "text": ""
-    },
-    "744000112353653": {
-      "title": "PE calibration Engineer_PS_RBHP",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000112353653",
-      "hash": "54ff56e863664e62",
-      "summary": "",
-      "published_at": "2026-03-03T08:33:04.816000Z",
-      "text": ""
-    },
     "744000112343709": {
       "title": "Testing Manager",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000112343709",
       "hash": "a948c44a45d566f5",
       "summary": "",
       "published_at": "2026-03-03T07:05:47.225000Z",
-      "text": ""
-    },
-    "744000112307917": {
-      "title": "成本控制专员_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000112307917",
-      "hash": "8a3299a264392934",
-      "summary": "",
-      "published_at": "2026-03-03T01:11:21.466000Z",
       "text": ""
     },
     "744000112192421": {
@@ -7948,36 +5756,12 @@
       "published_at": "2026-03-02T06:36:17.182000Z",
       "text": ""
     },
-    "744000112085817": {
-      "title": "ADAS System Application Expert_PS_RBCD",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000112085817",
-      "hash": "c687f583266e2687",
-      "summary": "",
-      "published_at": "2026-03-02T06:07:40.266000Z",
-      "text": ""
-    },
     "744000112071612": {
       "title": "车载电子电气架构及确定性网络研究员_CR",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000112071612",
       "hash": "89a6ab0d850c781f",
       "summary": "",
       "published_at": "2026-03-02T01:39:50.924000Z",
-      "text": ""
-    },
-    "744000111984995": {
-      "title": "嵌入式软件开发工程师 (AI方向)_SO",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000111984995",
-      "hash": "2ea2a12f46808e01",
-      "summary": "",
-      "published_at": "2026-02-28T07:13:31.022000Z",
-      "text": ""
-    },
-    "744000111982205": {
-      "title": "数据闭环算法工程师_XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000111982205",
-      "hash": "0dee39e8a28ae37c",
-      "summary": "",
-      "published_at": "2026-02-28T02:54:49.672000Z",
       "text": ""
     },
     "744000111789565": {
@@ -8004,14 +5788,6 @@
       "published_at": "2026-02-27T03:28:29.353000Z",
       "text": ""
     },
-    "744000111761455": {
-      "title": "自动驾驶VLA研究员_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000111761455",
-      "hash": "c3449894e595c627",
-      "summary": "",
-      "published_at": "2026-02-27T03:24:04.782000Z",
-      "text": ""
-    },
     "744000111761145": {
       "title": "AI Research Scientist(清华合作)_CR",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000111761145",
@@ -8036,36 +5812,12 @@
       "published_at": "2026-02-26T08:32:20.507000Z",
       "text": ""
     },
-    "744000111536296": {
-      "title": "EBS Design Engineer_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000111536296",
-      "hash": "dfa30555ff70de82",
-      "summary": "",
-      "published_at": "2026-02-26T05:44:40.096000Z",
-      "text": ""
-    },
-    "744000111040638": {
-      "title": "Design Engineer_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000111040638",
-      "hash": "61a3db6240d3f02b",
-      "summary": "",
-      "published_at": "2026-02-24T09:35:55.494000Z",
-      "text": ""
-    },
     "744000110727941": {
       "title": "预防质量工程师_EM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000110727941",
       "hash": "9726c9cb9847559f",
       "summary": "",
       "published_at": "2026-02-23T10:58:55.357000Z",
-      "text": ""
-    },
-    "744000109145245": {
-      "title": "Section Manager CTG/成本控制高级经理_PS_RBHP",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000109145245",
-      "hash": "22da3462a6651d9e",
-      "summary": "",
-      "published_at": "2026-02-13T05:19:28.264000Z",
       "text": ""
     },
     "744000108435854": {
@@ -8092,14 +5844,6 @@
       "published_at": "2026-02-09T08:59:17.877000Z",
       "text": ""
     },
-    "744000108084942": {
-      "title": "动力系统域控制器应用软件开发_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000108084942",
-      "hash": "c6f34002d8f81329",
-      "summary": "",
-      "published_at": "2026-02-09T03:04:18.667000Z",
-      "text": ""
-    },
     "744000108083075": {
       "title": "Power Electronic System Engineer_PS_RBHP",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000108083075",
@@ -8114,22 +5858,6 @@
       "hash": "b61d68d903633c85",
       "summary": "",
       "published_at": "2026-02-09T02:41:50.468000Z",
-      "text": ""
-    },
-    "744000107892345": {
-      "title": "价值流工艺工程师_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000107892345",
-      "hash": "60b34fb6d980dab5",
-      "summary": "",
-      "published_at": "2026-02-07T23:40:12.683000Z",
-      "text": ""
-    },
-    "744000107455974": {
-      "title": "技术项目管理(车辆运动控制)_SO",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000107455974",
-      "hash": "48bff150c66069c3",
-      "summary": "",
-      "published_at": "2026-02-05T07:42:31.471000Z",
       "text": ""
     },
     "744000107448803": {
@@ -8154,22 +5882,6 @@
       "hash": "1ad14ced9ed4f343",
       "summary": "",
       "published_at": "2026-02-04T05:59:00.288000Z",
-      "text": ""
-    },
-    "744000107207535": {
-      "title": "AI Development Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000107207535",
-      "hash": "fff0af845503075d",
-      "summary": "",
-      "published_at": "2026-02-04T02:08:15.071000Z",
-      "text": ""
-    },
-    "744000106997136": {
-      "title": "机器人规控算法研究员_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000106997136",
-      "hash": "1bef0a5262a803ef",
-      "summary": "",
-      "published_at": "2026-02-03T07:21:18.079000Z",
       "text": ""
     },
     "744000106983485": {
@@ -8204,30 +5916,6 @@
       "published_at": "2026-02-02T15:14:18.555000Z",
       "text": ""
     },
-    "744000106781335": {
-      "title": "JMP_Finance Business Partner(PS)",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000106781335",
-      "hash": "486a8b70f3c382aa",
-      "summary": "",
-      "published_at": "2026-02-02T09:10:00.169000Z",
-      "text": ""
-    },
-    "744000106780015": {
-      "title": "JMP_Purchasing Management(M)",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000106780015",
-      "hash": "11f11cfc172c816e",
-      "summary": "",
-      "published_at": "2026-02-02T09:04:48.674000Z",
-      "text": ""
-    },
-    "744000106778195": {
-      "title": "JMP_Connected Hydraulic Application Manager(DC)",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000106778195",
-      "hash": "e509beac3c6e423d",
-      "summary": "",
-      "published_at": "2026-02-02T08:57:34.183000Z",
-      "text": ""
-    },
     "744000106754740": {
       "title": "软件架构经理/专家",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000106754740",
@@ -8244,14 +5932,6 @@
       "published_at": "2026-01-31T16:31:11.675000Z",
       "text": ""
     },
-    "744000106647635": {
-      "title": "JMP_Product Application Manager(DC)",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000106647635",
-      "hash": "ef7a44f12d864697",
-      "summary": "",
-      "published_at": "2026-01-31T16:13:18.290000Z",
-      "text": ""
-    },
     "744000106647455": {
       "title": "JMP_Strategic Projects & Business Analyst(PT)",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000106647455",
@@ -8260,44 +5940,12 @@
       "published_at": "2026-01-31T16:07:51.881000Z",
       "text": ""
     },
-    "744000106646975": {
-      "title": "JMP_Key Account Management(MA)",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000106646975",
-      "hash": "750f8ac24ccd0019",
-      "summary": "",
-      "published_at": "2026-01-31T15:34:23.989000Z",
-      "text": ""
-    },
     "744000106640035": {
       "title": "JMP_Platform Technical Project Manager (EM)",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000106640035",
       "hash": "101118dd35ebb064",
       "summary": "",
       "published_at": "2026-01-31T09:15:33.908000Z",
-      "text": ""
-    },
-    "744000106635995": {
-      "title": "技术项目管理 (安全气囊控制器)_SO",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000106635995",
-      "hash": "460020438c4f73fd",
-      "summary": "",
-      "published_at": "2026-01-31T05:43:16.244000Z",
-      "text": ""
-    },
-    "744000106450086": {
-      "title": "JMP_Technical Project Manager(XC)",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000106450086",
-      "hash": "d07e3b810af09390",
-      "summary": "",
-      "published_at": "2026-01-30T08:23:06.688000Z",
-      "text": ""
-    },
-    "744000106001225": {
-      "title": "Material Planner _ DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000106001225",
-      "hash": "fa2a16e35e5f0cce",
-      "summary": "",
-      "published_at": "2026-01-28T02:48:13.622000Z",
       "text": ""
     },
     "744000105812990": {
@@ -8314,22 +5962,6 @@
       "hash": "1d07978482045056",
       "summary": "",
       "published_at": "2026-01-27T09:53:44.791000Z",
-      "text": ""
-    },
-    "744000105559581": {
-      "title": "Digital Product & Project Manager_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000105559581",
-      "hash": "d127db3899f596ac",
-      "summary": "",
-      "published_at": "2026-01-26T06:30:17.523000Z",
-      "text": ""
-    },
-    "744000105559455": {
-      "title": "I40 Technical Innovation Lead_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000105559455",
-      "hash": "466049e048c502e3",
-      "summary": "",
-      "published_at": "2026-01-26T06:21:25.108000Z",
       "text": ""
     },
     "744000105558836": {
@@ -8364,14 +5996,6 @@
       "published_at": "2026-01-22T04:53:51.362000Z",
       "text": ""
     },
-    "744000104611876": {
-      "title": "Junior business digital specialist_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000104611876",
-      "hash": "90130bf1aa4aa7e4",
-      "summary": "",
-      "published_at": "2026-01-21T06:03:09.773000Z",
-      "text": ""
-    },
     "744000104611346": {
       "title": "纵向决策算法专家_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000104611346",
@@ -8386,22 +6010,6 @@
       "hash": "4b30c56e4ca71933",
       "summary": "",
       "published_at": "2026-01-20T10:38:49.164000Z",
-      "text": ""
-    },
-    "744000104394575": {
-      "title": "电源控制软件开发工程师",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000104394575",
-      "hash": "f5808d973d4be6b5",
-      "summary": "",
-      "published_at": "2026-01-20T07:34:44.990000Z",
-      "text": ""
-    },
-    "744000104184210": {
-      "title": "AOI 工业软件解决方案经理_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000104184210",
-      "hash": "99c9fe8239d36f5f",
-      "summary": "",
-      "published_at": "2026-01-19T08:24:17.573000Z",
       "text": ""
     },
     "744000104184925": {
@@ -8420,52 +6028,12 @@
       "published_at": "2026-01-19T06:21:53.849000Z",
       "text": ""
     },
-    "744000103842955": {
-      "title": "供应商管理工程师/PQA Claim Management Engineer_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000103842955",
-      "hash": "49763457aabf02b5",
-      "summary": "",
-      "published_at": "2026-01-16T02:28:38.788000Z",
-      "text": ""
-    },
-    "744000103842684": {
-      "title": "高级供应商质量工程师_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000103842684",
-      "hash": "0b80a313ff2f9b28",
-      "summary": "",
-      "published_at": "2026-01-16T02:16:48.533000Z",
-      "text": ""
-    },
     "744000103719925": {
       "title": "Connector Design Engineer/连接器产品设计工程师_PS_RBCW",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000103719925",
       "hash": "ccb3fec57e2cd2be",
       "summary": "",
       "published_at": "2026-01-15T13:36:30.799000Z",
-      "text": ""
-    },
-    "744000103445301": {
-      "title": "世界模型算法工程师_XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000103445301",
-      "hash": "b4831187f6369cc3",
-      "summary": "",
-      "published_at": "2026-01-14T07:05:09.632000Z",
-      "text": ""
-    },
-    "744000103306260": {
-      "title": "Vehicle Motion应用软件开发工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000103306260",
-      "hash": "31fea8306ea257d3",
-      "summary": "",
-      "published_at": "2026-01-13T15:00:58.598000Z",
-      "text": ""
-    },
-    "744000103267001": {
-      "title": "先进网联控制器硬件工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000103267001",
-      "hash": "4e80e4fefe6a9e6b",
-      "summary": "",
-      "published_at": "2026-01-13T12:14:10.312000Z",
       "text": ""
     },
     "744000103003305": {
@@ -8476,28 +6044,12 @@
       "published_at": "2026-01-12T08:30:41.141000Z",
       "text": ""
     },
-    "744000102518296": {
-      "title": "Product Planner(MFP1.1)_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000102518296",
-      "hash": "0eb80cc6394ae363",
-      "summary": "",
-      "published_at": "2026-01-09T07:41:30.048000Z",
-      "text": ""
-    },
     "744000102027589": {
       "title": "Application SW Developer 应用层软件开发工程师",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000102027589",
       "hash": "5e5aecc2db39a029",
       "summary": "",
       "published_at": "2026-01-07T08:41:36.290000Z",
-      "text": ""
-    },
-    "744000102027826": {
-      "title": "Customer Quality Engineer 客户质量工程师",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000102027826",
-      "hash": "e55e0003c2a2b715",
-      "summary": "",
-      "published_at": "2026-01-07T08:40:36.648000Z",
       "text": ""
     },
     "744000102029507": {
@@ -8548,14 +6100,6 @@
       "published_at": "2026-01-07T01:14:43.609000Z",
       "text": ""
     },
-    "744000101537834": {
-      "title": "VMM 功能软件开发_SO",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000101537834",
-      "hash": "c8a760b51049b4ac",
-      "summary": "",
-      "published_at": "2026-01-05T03:29:55.975000Z",
-      "text": ""
-    },
     "744000101535865": {
       "title": "Chief Expert on eMobility/亚太区电动化出行首席专家_CR",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000101535865",
@@ -8580,14 +6124,6 @@
       "published_at": "2026-01-04T06:48:34.834000Z",
       "text": ""
     },
-    "744000101487655": {
-      "title": "Project Management Purchasing项目采购工程师_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000101487655",
-      "hash": "10eab578c3a08542",
-      "summary": "",
-      "published_at": "2026-01-04T06:33:00.159000Z",
-      "text": ""
-    },
     "744000100845865": {
       "title": "资深系统工程师_EM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000100845865",
@@ -8602,14 +6138,6 @@
       "hash": "23644a6245372f60",
       "summary": "",
       "published_at": "2025-12-29T06:24:41.574000Z",
-      "text": ""
-    },
-    "744000100831086": {
-      "title": "Product Manager_RBCW_PS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000100831086",
-      "hash": "63839d1ac726047e",
-      "summary": "",
-      "published_at": "2025-12-29T01:49:13.097000Z",
       "text": ""
     },
     "744000100631895": {
@@ -8652,22 +6180,6 @@
       "published_at": "2025-12-25T02:30:03.963000Z",
       "text": ""
     },
-    "744000100454513": {
-      "title": "项目采购_M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000100454513",
-      "hash": "55097040233472fb",
-      "summary": "",
-      "published_at": "2025-12-25T02:11:52.139000Z",
-      "text": ""
-    },
-    "744000100357636": {
-      "title": "EPS Mechanical Engineer_RBCW_PS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000100357636",
-      "hash": "4d413953f038dc7d",
-      "summary": "",
-      "published_at": "2025-12-24T09:01:33.539000Z",
-      "text": ""
-    },
     "744000100343285": {
       "title": "端到端大模型算法工程师/专家_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000100343285",
@@ -8684,36 +6196,12 @@
       "published_at": "2025-12-23T08:00:06.922000Z",
       "text": ""
     },
-    "744000100033868": {
-      "title": "资深底盘域应用层软件开发专家_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000100033868",
-      "hash": "bc701a4443dac1d8",
-      "summary": "",
-      "published_at": "2025-12-22T10:04:41.235000Z",
-      "text": ""
-    },
-    "744000100032711": {
-      "title": "Vehicle Motion System&Architect/底盘域控系统架构_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000100032711",
-      "hash": "b7387ff4b12095ab",
-      "summary": "",
-      "published_at": "2025-12-22T09:55:35.732000Z",
-      "text": ""
-    },
     "744000099995115": {
       "title": "Sales Engineer(Tightening)_DCCS",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000099995115",
       "hash": "14dbe0f6f9f3258c",
       "summary": "",
       "published_at": "2025-12-22T02:06:47.602000Z",
-      "text": ""
-    },
-    "744000099915845": {
-      "title": "资深底盘域应用层软件开发专家_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000099915845",
-      "hash": "bc701a4443dac1d8",
-      "summary": "",
-      "published_at": "2025-12-20T08:42:11.050000Z",
       "text": ""
     },
     "744000099819321": {
@@ -8732,22 +6220,6 @@
       "published_at": "2025-12-19T13:08:14.659000Z",
       "text": ""
     },
-    "744000099723036": {
-      "title": "AI4Science Research Scientist(清华合作)_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000099723036",
-      "hash": "62e0520fa10cad2b",
-      "summary": "",
-      "published_at": "2025-12-19T05:47:45.089000Z",
-      "text": ""
-    },
-    "744000099473805": {
-      "title": "功率电子硬件工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000099473805",
-      "hash": "506be26405be678e",
-      "summary": "",
-      "published_at": "2025-12-18T06:58:29.689000Z",
-      "text": ""
-    },
     "744000099289325": {
       "title": "Section Manager Production Controlling_PS",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000099289325",
@@ -8762,22 +6234,6 @@
       "hash": "8fbcdd1025beab76",
       "summary": "",
       "published_at": "2025-12-15T07:43:30.678000Z",
-      "text": ""
-    },
-    "744000098873394": {
-      "title": "BPS Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000098873394",
-      "hash": "c4faa445d87da44b",
-      "summary": "",
-      "published_at": "2025-12-15T05:20:21.802000Z",
-      "text": ""
-    },
-    "744000098869015": {
-      "title": "(Senior) Engineering Manager_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000098869015",
-      "hash": "aa563bc01225ab28",
-      "summary": "",
-      "published_at": "2025-12-15T03:11:17.595000Z",
       "text": ""
     },
     "744000098289910": {
@@ -8820,14 +6276,6 @@
       "published_at": "2025-12-05T03:42:41.664000Z",
       "text": ""
     },
-    "744000096326604": {
-      "title": "NLP/LLM& AI Agent科学家_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000096326604",
-      "hash": "db3d286b48862d2b",
-      "summary": "",
-      "published_at": "2025-12-01T07:15:18.248000Z",
-      "text": ""
-    },
     "744000096091990": {
       "title": "工艺技术员(偏设备维修)_VM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000096091990",
@@ -8836,36 +6284,12 @@
       "published_at": "2025-11-28T08:59:58.959000Z",
       "text": ""
     },
-    "744000095893745": {
-      "title": "PUQ Engineer(Supplier Quality Engineer For E Part)_M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000095893745",
-      "hash": "a1120d96c8b9419b",
-      "summary": "",
-      "published_at": "2025-11-27T08:28:52.163000Z",
-      "text": ""
-    },
-    "744000095815531": {
-      "title": "端到端规控算法科学家",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000095815531",
-      "hash": "d0593faded6da1c8",
-      "summary": "",
-      "published_at": "2025-11-27T01:49:05.870000Z",
-      "text": ""
-    },
     "744000095649865": {
       "title": "LiDAR感知算法工程师_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000095649865",
       "hash": "a2d9e48258e193c2",
       "summary": "",
       "published_at": "2025-11-26T09:19:15.301000Z",
-      "text": ""
-    },
-    "744000095603529": {
-      "title": "驾驶辅助预测算法专家-_XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000095603529",
-      "hash": "6ec8dd8ba5f13f31",
-      "summary": "",
-      "published_at": "2025-11-26T03:26:28.470000Z",
       "text": ""
     },
     "744000095457895": {
@@ -8892,22 +6316,6 @@
       "published_at": "2025-11-25T16:44:58.306000Z",
       "text": ""
     },
-    "744000095453057": {
-      "title": "JMP_Business Product Manager (DC)",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000095453057",
-      "hash": "9717c17678b5dabd",
-      "summary": "",
-      "published_at": "2025-11-25T16:35:40.243000Z",
-      "text": ""
-    },
-    "744000095344570": {
-      "title": "高级安卓软件开发工程师-Framework_XC-CP",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000095344570",
-      "hash": "ae508b73dc1e616b",
-      "summary": "",
-      "published_at": "2025-11-25T06:54:36.870000Z",
-      "text": ""
-    },
     "744000095054656": {
       "title": "深度学习模型量化与压缩_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000095054656",
@@ -8916,28 +6324,12 @@
       "published_at": "2025-11-24T06:57:54.435000Z",
       "text": ""
     },
-    "744000095042348": {
-      "title": "客户计划_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000095042348",
-      "hash": "d0ba35b7d9a1b4fc",
-      "summary": "",
-      "published_at": "2025-11-24T02:55:28.201000Z",
-      "text": ""
-    },
     "744000095041106": {
       "title": "Group leader_BEG",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000095041106",
       "hash": "3d4a6e614079d09a",
       "summary": "",
       "published_at": "2025-11-24T02:25:44.014000Z",
-      "text": ""
-    },
-    "744000095040735": {
-      "title": "包装工程师_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000095040735",
-      "hash": "563aa1f996d68d6e",
-      "summary": "",
-      "published_at": "2025-11-24T02:00:57.914000Z",
       "text": ""
     },
     "744000095040365": {
@@ -8988,14 +6380,6 @@
       "published_at": "2025-11-20T05:34:30.363000Z",
       "text": ""
     },
-    "744000094360775": {
-      "title": "APA规划算法专家-XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000094360775",
-      "hash": "30ca221363037bdb",
-      "summary": "",
-      "published_at": "2025-11-19T09:22:41.126000Z",
-      "text": ""
-    },
     "744000094325507": {
       "title": "自动标注算法工程师(Tracking方向)_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000094325507",
@@ -9020,14 +6404,6 @@
       "published_at": "2025-11-18T03:39:01.998000Z",
       "text": ""
     },
-    "744000094112845": {
-      "title": "系统测试工程师 (安全气囊控制器)_SO",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000094112845",
-      "hash": "cc90933b5797969f",
-      "summary": "",
-      "published_at": "2025-11-18T03:10:51.672000Z",
-      "text": ""
-    },
     "744000094112215": {
       "title": "软件项目管理 (安全气囊控制器)_SO",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000094112215",
@@ -9036,36 +6412,12 @@
       "published_at": "2025-11-18T03:00:41.820000Z",
       "text": ""
     },
-    "744000094111646": {
-      "title": "Connector Design Engineer/连接器产品设计工程师_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000094111646",
-      "hash": "ccb3fec57e2cd2be",
-      "summary": "",
-      "published_at": "2025-11-18T02:53:27.134000Z",
-      "text": ""
-    },
     "744000094110476": {
       "title": "硬件项目管理_VM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000094110476",
       "hash": "bace1eaf281a75a2",
       "summary": "",
       "published_at": "2025-11-18T02:48:59.083000Z",
-      "text": ""
-    },
-    "744000094109855": {
-      "title": "硬件/机械项目管理 (安全气囊控制器)_SO",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000094109855",
-      "hash": "66440a3947b9f888",
-      "summary": "",
-      "published_at": "2025-11-18T02:21:07.502000Z",
-      "text": ""
-    },
-    "744000094109365": {
-      "title": "技术项目管理 (制动系统)_SO",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000094109365",
-      "hash": "79c67020760baf74",
-      "summary": "",
-      "published_at": "2025-11-18T01:58:46.264000Z",
       "text": ""
     },
     "744000094106846": {
@@ -9084,14 +6436,6 @@
       "published_at": "2025-11-18T01:20:15.954000Z",
       "text": ""
     },
-    "744000093609094": {
-      "title": "端到端Ai Planner_XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000093609094",
-      "hash": "43bd735ad43e5fe4",
-      "summary": "",
-      "published_at": "2025-11-14T01:39:46.899000Z",
-      "text": ""
-    },
     "744000093439284": {
       "title": "2026 campus- XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000093439284",
@@ -9106,14 +6450,6 @@
       "hash": "c36df0474f8cbc9a",
       "summary": "",
       "published_at": "2025-11-13T09:32:18.304000Z",
-      "text": ""
-    },
-    "744000093382755": {
-      "title": "CNC设备维修助理工程师_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000093382755",
-      "hash": "c6c89641319e7cd3",
-      "summary": "",
-      "published_at": "2025-11-13T06:54:20.765000Z",
       "text": ""
     },
     "744000093377585": {
@@ -9156,14 +6492,6 @@
       "published_at": "2025-11-13T02:11:42.823000Z",
       "text": ""
     },
-    "744000093366315": {
-      "title": "汽车软件工具链应用专家_ETAS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000093366315",
-      "hash": "d5b22a9bc1044ef7",
-      "summary": "",
-      "published_at": "2025-11-13T02:07:06.399000Z",
-      "text": ""
-    },
     "744000092951226": {
       "title": "Key Account Manager_Japan OEM/日系客户销售经理_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000092951226",
@@ -9172,44 +6500,12 @@
       "published_at": "2025-11-11T10:21:45.501000Z",
       "text": ""
     },
-    "744000092935705": {
-      "title": "区域控制器硬件开发工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000092935705",
-      "hash": "6bf43af55990b994",
-      "summary": "",
-      "published_at": "2025-11-11T08:05:51.160000Z",
-      "text": ""
-    },
     "744000092924925": {
       "title": "ADAS HIL测试工程师_BCSC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000092924925",
       "hash": "f34a9d2357055aed",
       "summary": "",
       "published_at": "2025-11-11T06:17:42.463000Z",
-      "text": ""
-    },
-    "744000092922405": {
-      "title": "Function Safety Engineer/功能安全工程师_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000092922405",
-      "hash": "4d406a6dfa134b13",
-      "summary": "",
-      "published_at": "2025-11-11T05:42:17.693000Z",
-      "text": ""
-    },
-    "744000092922105": {
-      "title": "Base Software Engineer/基础软件开发工程师_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000092922105",
-      "hash": "0f2ee72f3054226e",
-      "summary": "",
-      "published_at": "2025-11-11T05:35:31.006000Z",
-      "text": ""
-    },
-    "744000092920975": {
-      "title": "E-Mobility Software Engineer/动力域应用层软件开发工程师_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000092920975",
-      "hash": "3e14ab3c39424ed7",
-      "summary": "",
-      "published_at": "2025-11-11T05:21:03.761000Z",
       "text": ""
     },
     "744000092634849": {
@@ -9236,28 +6532,12 @@
       "published_at": "2025-11-10T01:21:29.691000Z",
       "text": ""
     },
-    "744000092235098": {
-      "title": "Autosar Project Manager_ETAS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000092235098",
-      "hash": "702bca7ec86fce9c",
-      "summary": "",
-      "published_at": "2025-11-07T08:51:25.388000Z",
-      "text": ""
-    },
     "744000092209505": {
       "title": "Project Purchasing Engineer",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000092209505",
       "hash": "3d55485e08cb2aeb",
       "summary": "",
       "published_at": "2025-11-07T04:02:25.527000Z",
-      "text": ""
-    },
-    "744000092208155": {
-      "title": "设备工程师_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000092208155",
-      "hash": "26354268bfef709f",
-      "summary": "",
-      "published_at": "2025-11-07T03:29:35.966000Z",
       "text": ""
     },
     "744000091755551": {
@@ -9300,14 +6580,6 @@
       "published_at": "2025-11-04T02:43:25.407000Z",
       "text": ""
     },
-    "744000091302125": {
-      "title": "传感器数据融合算法工程师-XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000091302125",
-      "hash": "b691db521e48cda1",
-      "summary": "",
-      "published_at": "2025-11-03T07:33:47.600000Z",
-      "text": ""
-    },
     "744000091023526": {
       "title": "软件项目经理_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000091023526",
@@ -9324,44 +6596,12 @@
       "published_at": "2025-10-31T06:15:31.437000Z",
       "text": ""
     },
-    "744000089651915": {
-      "title": "Purchasing Supplier Quality Engineer _ MA",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000089651915",
-      "hash": "8afba2844b60b90d",
-      "summary": "",
-      "published_at": "2025-10-24T08:07:51.386000Z",
-      "text": ""
-    },
-    "744000089642377": {
-      "title": "辅助驾驶功能软件开发专家-XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000089642377",
-      "hash": "a315ccf5b115de57",
-      "summary": "",
-      "published_at": "2025-10-24T07:08:42.857000Z",
-      "text": ""
-    },
     "744000089417561": {
       "title": "Technical Project Management",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000089417561",
       "hash": "b96e7c5ea13db3ee",
       "summary": "",
       "published_at": "2025-10-23T08:15:54.075000Z",
-      "text": ""
-    },
-    "744000084614105": {
-      "title": "多智能体优化调度研究科学家_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000084614105",
-      "hash": "05679ce23f5fb0a4",
-      "summary": "",
-      "published_at": "2025-09-29T10:10:19.264000Z",
-      "text": ""
-    },
-    "744000084159890": {
-      "title": "Senior Business Digital Specialist_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000084159890",
-      "hash": "034f51293ba5e800",
-      "summary": "",
-      "published_at": "2025-09-26T08:57:05.115000Z",
       "text": ""
     },
     "744000083188065": {
@@ -9388,60 +6628,12 @@
       "published_at": "2025-09-17T08:36:02.883000Z",
       "text": ""
     },
-    "744000082393827": {
-      "title": "智能驾驶数据科学家_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000082393827",
-      "hash": "2955f5920ef4b4ac",
-      "summary": "",
-      "published_at": "2025-09-17T08:32:50.243000Z",
-      "text": ""
-    },
-    "744000082393768": {
-      "title": "智能驾驶强化学习算法科学家_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000082393768",
-      "hash": "1ec402679ed748dd",
-      "summary": "",
-      "published_at": "2025-09-17T08:30:08.202000Z",
-      "text": ""
-    },
-    "744000082392172": {
-      "title": "智驾端到端闭环强化学习科学家_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000082392172",
-      "hash": "e5e4f7c9bda58b9f",
-      "summary": "",
-      "published_at": "2025-09-17T08:23:29.560000Z",
-      "text": ""
-    },
-    "744000081922312": {
-      "title": "VCU整车控制软件开发工程师_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000081922312",
-      "hash": "051188562900450d",
-      "summary": "",
-      "published_at": "2025-09-15T04:41:04.248000Z",
-      "text": ""
-    },
-    "744000080767955": {
-      "title": "Research Scientist - Time Series_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000080767955",
-      "hash": "d20c5239abbbd6c2",
-      "summary": "",
-      "published_at": "2025-09-09T10:31:18.515000Z",
-      "text": ""
-    },
     "744000080381285": {
       "title": "设备维修技术员_VM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000080381285",
       "hash": "99bcd97f65020c07",
       "summary": "",
       "published_at": "2025-09-08T02:10:12.934000Z",
-      "text": ""
-    },
-    "744000079633045": {
-      "title": "Research Scientist on Power Electronics /电力电子硬件研发科学家_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000079633045",
-      "hash": "0dc417016745a38e",
-      "summary": "",
-      "published_at": "2025-09-03T02:04:43.730000Z",
       "text": ""
     },
     "744000079419758": {
@@ -9452,14 +6644,6 @@
       "published_at": "2025-09-02T07:33:11.915000Z",
       "text": ""
     },
-    "744000078053821": {
-      "title": "Product Planner_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000078053821",
-      "hash": "1c26c161777bdc76",
-      "summary": "",
-      "published_at": "2025-08-26T05:19:11.308000Z",
-      "text": ""
-    },
     "744000077161905": {
       "title": "(资深) 嵌入式软件工程师 (MCU)_VM",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000077161905",
@@ -9468,44 +6652,12 @@
       "published_at": "2025-08-20T05:40:20.012000Z",
       "text": ""
     },
-    "744000077157856": {
-      "title": "Sales Manager_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000077157856",
-      "hash": "da1c4907a2d058ac",
-      "summary": "",
-      "published_at": "2025-08-20T04:27:35.488000Z",
-      "text": ""
-    },
     "744000076959564": {
       "title": "Project Manager Purchasing Quality_EB",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000076959564",
       "hash": "69ea7403b1288bf2",
       "summary": "",
       "published_at": "2025-08-19T03:48:14.573000Z",
-      "text": ""
-    },
-    "744000076757278": {
-      "title": "装配测试工艺工程师_PS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000076757278",
-      "hash": "705d592128c5a4e7",
-      "summary": "",
-      "published_at": "2025-08-18T06:07:27.225000Z",
-      "text": ""
-    },
-    "744000076747482": {
-      "title": "Product Audit Engineer_PS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000076747482",
-      "hash": "00a81d5569bf4ad9",
-      "summary": "",
-      "published_at": "2025-08-18T03:06:30.339000Z",
-      "text": ""
-    },
-    "744000076034025": {
-      "title": "机械设计工程师",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000076034025",
-      "hash": "a93e3d87a20aa2be",
-      "summary": "",
-      "published_at": "2025-08-13T05:18:33.794000Z",
       "text": ""
     },
     "744000075656289": {
@@ -9538,22 +6690,6 @@
       "hash": "f49c13883fa2a81b",
       "summary": "",
       "published_at": "2025-08-06T01:21:54.006000Z",
-      "text": ""
-    },
-    "744000074519546": {
-      "title": "Product Planner_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000074519546",
-      "hash": "1c26c161777bdc76",
-      "summary": "",
-      "published_at": "2025-08-05T11:17:33.151000Z",
-      "text": ""
-    },
-    "744000074258006": {
-      "title": "Process Engineer _ ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000074258006",
-      "hash": "59064c28f1c762a9",
-      "summary": "",
-      "published_at": "2025-08-04T06:49:21.936000Z",
       "text": ""
     },
     "744000073489045": {
@@ -9596,44 +6732,12 @@
       "published_at": "2025-07-17T01:45:30.251000Z",
       "text": ""
     },
-    "744000070699134": {
-      "title": "功能安全经理(底盘领域)_ITK",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000070699134",
-      "hash": "176bfb2bca08c388",
-      "summary": "",
-      "published_at": "2025-07-15T06:24:15.421000Z",
-      "text": ""
-    },
     "744000070453335": {
       "title": "E-axle system engineer/电驱桥系统工程师_南昌",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000070453335",
       "hash": "6cd5e56e9b307206",
       "summary": "",
       "published_at": "2025-07-14T08:41:26.291000Z",
-      "text": ""
-    },
-    "744000070003936": {
-      "title": "PE Mechanical Design Engineer/电力电子机械设计工程师_PS_RBCW",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000070003936",
-      "hash": "ae7e9d5a53b746ca",
-      "summary": "",
-      "published_at": "2025-07-11T09:12:35.869000Z",
-      "text": ""
-    },
-    "744000069741470": {
-      "title": "项目经理(机械)_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000069741470",
-      "hash": "3a3979fb08f0ee79",
-      "summary": "",
-      "published_at": "2025-07-10T05:46:47.631000Z",
-      "text": ""
-    },
-    "744000069491837": {
-      "title": "AI Planning Expert_XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000069491837",
-      "hash": "6c5a4ae1aa078c23",
-      "summary": "",
-      "published_at": "2025-07-09T06:48:40.089000Z",
       "text": ""
     },
     "744000069233849": {
@@ -9644,36 +6748,12 @@
       "published_at": "2025-07-08T02:53:48.150000Z",
       "text": ""
     },
-    "744000069072375": {
-      "title": "Purchasing Quality Engineer(Heat treatment)_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000069072375",
-      "hash": "2979b480b9eff827",
-      "summary": "",
-      "published_at": "2025-07-07T10:26:00.989000Z",
-      "text": ""
-    },
-    "744000066432005": {
-      "title": "Failure Analysis Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000066432005",
-      "hash": "030dbbcb9bc696c4",
-      "summary": "",
-      "published_at": "2025-06-21T02:31:34.989000Z",
-      "text": ""
-    },
     "744000066258122": {
       "title": "Design Engineer_DCCC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000066258122",
       "hash": "61a3db6240d3f02b",
       "summary": "",
       "published_at": "2025-06-20T01:35:44.804000Z",
-      "text": ""
-    },
-    "744000066240461": {
-      "title": "Maintenance Technician(Mechanical)_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000066240461",
-      "hash": "3fa0c21e828a2716",
-      "summary": "",
-      "published_at": "2025-06-20T00:44:16.080000Z",
       "text": ""
     },
     "744000066086901": {
@@ -9700,44 +6780,12 @@
       "published_at": "2025-06-18T08:35:04.423000Z",
       "text": ""
     },
-    "744000065869785": {
-      "title": "Application Engineer 应用工程师_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000065869785",
-      "hash": "c0d7a4cd70d26dcd",
-      "summary": "",
-      "published_at": "2025-06-18T07:17:38.902000Z",
-      "text": ""
-    },
     "744000065631531": {
       "title": "电机机械设计工程师_南昌",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000065631531",
       "hash": "57351974afc7b5d0",
       "summary": "",
       "published_at": "2025-06-17T02:15:03.114000Z",
-      "text": ""
-    },
-    "744000065404340": {
-      "title": "QNX嵌入式C++软件工程师 (ADAS)_XC-CP",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000065404340",
-      "hash": "05c402464852d98e",
-      "summary": "",
-      "published_at": "2025-06-16T03:22:30.542000Z",
-      "text": ""
-    },
-    "744000065257695": {
-      "title": "Process engineer/价值流工艺工程师_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000065257695",
-      "hash": "2ce24a1e8ea7b9ae",
-      "summary": "",
-      "published_at": "2025-06-14T12:49:20.644000Z",
-      "text": ""
-    },
-    "744000065026865": {
-      "title": "AI & 数字化工程师-XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000065026865",
-      "hash": "5268a9647ddf08fa",
-      "summary": "",
-      "published_at": "2025-06-13T11:44:29.450000Z",
       "text": ""
     },
     "744000063405275": {
@@ -9748,44 +6796,12 @@
       "published_at": "2025-06-05T05:27:57.486000Z",
       "text": ""
     },
-    "744000062367772": {
-      "title": "机械设计工程师_PS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000062367772",
-      "hash": "1b98ad7f8cd43f58",
-      "summary": "",
-      "published_at": "2025-05-30T06:25:52.652000Z",
-      "text": ""
-    },
     "744000062363920": {
       "title": "PLC工程师_PS",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000062363920",
       "hash": "989b25912156ad0b",
       "summary": "",
       "published_at": "2025-05-30T05:53:57.029000Z",
-      "text": ""
-    },
-    "744000061429147": {
-      "title": "驾驶辅助工具链开发工程师-XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000061429147",
-      "hash": "bc10adc1768bdaa9",
-      "summary": "",
-      "published_at": "2025-05-26T07:46:38.510000Z",
-      "text": ""
-    },
-    "744000061412428": {
-      "title": "JMP_AI Innovation & Application Expert",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000061412428",
-      "hash": "7b928418f1fcd6c6",
-      "summary": "",
-      "published_at": "2025-05-26T04:48:25.286000Z",
-      "text": ""
-    },
-    "744000061370445": {
-      "title": "辅助驾驶AI Planning工程师_BCSC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000061370445",
-      "hash": "dc06d4dab168d9f0",
-      "summary": "",
-      "published_at": "2025-05-25T02:41:18.827000Z",
       "text": ""
     },
     "744000061141635": {
@@ -9802,14 +6818,6 @@
       "hash": "4c5aa9a8cc360810",
       "summary": "",
       "published_at": "2025-05-22T15:01:41.392000Z",
-      "text": ""
-    },
-    "744000060479755": {
-      "title": "高级研发工程师_DCCB",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000060479755",
-      "hash": "31cf92fc521b0e7d",
-      "summary": "",
-      "published_at": "2025-05-20T05:35:00.669000Z",
       "text": ""
     },
     "744000060479065": {
@@ -9842,14 +6850,6 @@
       "hash": "3db0d3a5fb71ea0c",
       "summary": "",
       "published_at": "2025-05-17T08:02:23.452000Z",
-      "text": ""
-    },
-    "744000059972589": {
-      "title": "技术项目管理(车辆运动控制系统)_VM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000059972589",
-      "hash": "dbf12ccff7995a7c",
-      "summary": "",
-      "published_at": "2025-05-16T10:05:59.411000Z",
       "text": ""
     },
     "744000059882967": {
@@ -9900,22 +6900,6 @@
       "published_at": "2025-05-06T03:37:46.188000Z",
       "text": ""
     },
-    "744000056012895": {
-      "title": "变道决策规划专家-XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000056012895",
-      "hash": "5ff78d97c9cfb849",
-      "summary": "",
-      "published_at": "2025-04-28T02:51:44.532000Z",
-      "text": ""
-    },
-    "744000055693405": {
-      "title": "Group Leader of Engineering",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000055693405",
-      "hash": "d4ab28a1ffeca8dc",
-      "summary": "",
-      "published_at": "2025-04-25T02:11:43.506000Z",
-      "text": ""
-    },
     "744000055467570": {
       "title": "座舱产产品系统工程师_XC-CP",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000055467570",
@@ -9930,14 +6914,6 @@
       "hash": "7eb08fbe7f954711",
       "summary": "",
       "published_at": "2025-04-17T02:23:46.940000Z",
-      "text": ""
-    },
-    "744000053906955": {
-      "title": "销售工程师 (软件方向)_BCI",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000053906955",
-      "hash": "dea9d38294b4bd15",
-      "summary": "",
-      "published_at": "2025-04-15T05:57:57.181000Z",
       "text": ""
     },
     "744000053261010": {
@@ -9972,38 +6948,6 @@
       "published_at": "2025-03-27T09:11:56.172000Z",
       "text": ""
     },
-    "744000048314194": {
-      "title": "Research Scientist – IoT and Computing X_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000048314194",
-      "hash": "cf1d94437072b1f2",
-      "summary": "",
-      "published_at": "2025-03-17T13:19:04.894000Z",
-      "text": ""
-    },
-    "744000048260635": {
-      "title": "Research Scientist - Reinforcement Learning (北京)_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000048260635",
-      "hash": "d76309307b8ca578",
-      "summary": "",
-      "published_at": "2025-03-17T09:00:29.590000Z",
-      "text": ""
-    },
-    "744000047978575": {
-      "title": "Design Engineer_DCCC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000047978575",
-      "hash": "61a3db6240d3f02b",
-      "summary": "",
-      "published_at": "2025-03-15T06:41:40.397000Z",
-      "text": ""
-    },
-    "744000047693535": {
-      "title": "Research Scientist on e-Mobility – Electrical Machine /电动交通-电机开发研发科学家_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000047693535",
-      "hash": "b0f04d8a904c0af5",
-      "summary": "",
-      "published_at": "2025-03-14T02:29:24.218000Z",
-      "text": ""
-    },
     "744000047504155": {
       "title": "供应商质量管理_PS_RBCW",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000047504155",
@@ -10028,52 +6972,12 @@
       "published_at": "2025-03-10T10:00:27.430000Z",
       "text": ""
     },
-    "744000046807705": {
-      "title": "Senior UX Expert - Service Design (Logistics/Finance/HR, etc.)_GS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000046807705",
-      "hash": "9027aa7cc3241787",
-      "summary": "",
-      "published_at": "2025-03-10T01:29:13.263000Z",
-      "text": ""
-    },
     "744000046306295": {
       "title": "生产计划_PS",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000046306295",
       "hash": "54c4fce4f61a8435",
       "summary": "",
       "published_at": "2025-03-06T08:34:30.432000Z",
-      "text": ""
-    },
-    "744000046275615": {
-      "title": "Research Scientist - Time Series (上海)_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000046275615",
-      "hash": "9e9f2cd7534e0d9a",
-      "summary": "",
-      "published_at": "2025-03-06T03:06:09.212000Z",
-      "text": ""
-    },
-    "744000046274735": {
-      "title": "Research Scientist - Reinforcement Learning (上海)_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000046274735",
-      "hash": "07ccd6c19642114c",
-      "summary": "",
-      "published_at": "2025-03-06T02:49:10.418000Z",
-      "text": ""
-    },
-    "744000046274197": {
-      "title": "Research Scientist - Computer Vision (上海)_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000046274197",
-      "hash": "5348d7c4a2b5540b",
-      "summary": "",
-      "published_at": "2025-03-06T02:38:55.117000Z",
-      "text": ""
-    },
-    "744000045529240": {
-      "title": "Sr. Sales Engineer_DCCS",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000045529240",
-      "hash": "d46b6e5c11d6fb42",
-      "summary": "",
-      "published_at": "2025-03-02T12:19:13.385000Z",
       "text": ""
     },
     "744000045115410": {
@@ -10084,36 +6988,12 @@
       "published_at": "2025-02-28T08:41:28.104000Z",
       "text": ""
     },
-    "744000044436416": {
-      "title": "Learning-based Planning and Prediction Research Scientist for Autonomous Driving_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000044436416",
-      "hash": "81fb68011f41fc8f",
-      "summary": "",
-      "published_at": "2025-02-25T09:11:06.851000Z",
-      "text": ""
-    },
-    "744000043398136": {
-      "title": "Research Scientist on eDrives CAE analysis /电驱动CAE研发科学家_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000043398136",
-      "hash": "76adb56855e5c2c1",
-      "summary": "",
-      "published_at": "2025-02-19T09:04:06.059000Z",
-      "text": ""
-    },
     "744000042922685": {
       "title": "客户项目经理_XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000042922685",
       "hash": "034930f333daa082",
       "summary": "",
       "published_at": "2025-02-17T03:28:08.674000Z",
-      "text": ""
-    },
-    "744000042878735": {
-      "title": "高级供应商质量工程师_DC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000042878735",
-      "hash": "0b80a313ff2f9b28",
-      "summary": "",
-      "published_at": "2025-02-16T08:02:56.418000Z",
       "text": ""
     },
     "744000040696836": {
@@ -10220,14 +7100,6 @@
       "published_at": "2025-01-10T01:12:01.420000Z",
       "text": ""
     },
-    "744000033774545": {
-      "title": "端到端-视觉算法与工程专家-XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000033774545",
-      "hash": "9c73f7b84cd2ce07",
-      "summary": "",
-      "published_at": "2024-12-28T05:22:52.643000Z",
-      "text": ""
-    },
     "744000033774495": {
       "title": "多任务学习算法工程师-XC",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000033774495",
@@ -10258,30 +7130,6 @@
       "hash": "6c5a4ae1aa078c23",
       "summary": "",
       "published_at": "2024-12-19T09:41:15.069000Z",
-      "text": ""
-    },
-    "744000030479370": {
-      "title": "高级软件架构专家-XC",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000030479370",
-      "hash": "3a5117ab7e39762b",
-      "summary": "",
-      "published_at": "2024-12-06T01:36:52.495000Z",
-      "text": ""
-    },
-    "744000030290965": {
-      "title": "AI Research Scientist - AIGC (清华合作)_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000030290965",
-      "hash": "2e5299fd3b4398df",
-      "summary": "",
-      "published_at": "2024-12-05T03:38:39.385000Z",
-      "text": ""
-    },
-    "744000030289491": {
-      "title": "AI Research Scientist -VLM_视觉大语言模型 (清华合作)_CR",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000030289491",
-      "hash": "b60414f8cb3d5a7a",
-      "summary": "",
-      "published_at": "2024-12-05T03:24:21.404000Z",
       "text": ""
     },
     "744000029853175": {
@@ -12163,7 +9011,57 @@
     "744000168454729",
     "744000168851189",
     "744000168840149",
-    "744000168677099"
+    "744000168677099",
+    "744000168963009",
+    "744000168962969",
+    "744000168962939",
+    "744000168962899",
+    "744000168962859",
+    "744000168962819",
+    "744000168962719",
+    "744000168962619",
+    "744000168962299",
+    "744000168962209",
+    "744000168962179",
+    "744000168957475",
+    "744000168922728",
+    "744000168895640",
+    "744000168895190",
+    "744000168892484",
+    "744000168892159",
+    "744000168890634",
+    "744000168889779",
+    "744000168876720",
+    "744000168875129",
+    "744000168874842",
+    "744000168874520",
+    "744000168874059",
+    "744000168872919",
+    "744000168872549",
+    "744000168870910",
+    "744000168870414",
+    "744000168870409",
+    "744000168868808",
+    "744000168868559",
+    "744000168867999",
+    "744000168867859",
+    "744000168866115",
+    "744000168866225",
+    "744000168866239",
+    "744000168865464",
+    "744000168864849",
+    "744000168864489",
+    "744000168863730",
+    "744000168860489",
+    "744000168858279",
+    "744000168857139",
+    "744000168856449",
+    "744000168856309",
+    "744000168856219",
+    "744000168855169",
+    "744000168854819",
+    "744000168853209",
+    "744000168852929"
   ],
   "scope": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?country=cn&limit=100|2000|{'offset_param': 'offset', 'page_size': 100, 'max_pages': 20}"
 }

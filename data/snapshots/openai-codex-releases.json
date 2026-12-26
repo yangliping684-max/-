@@ -1,9 +1,17 @@
 {
   "source_id": "openai-codex-releases",
-  "taken_at": "2026-12-25T03:11:48.699284Z",
-  "etag": "W/\"5d5b7aef2e637a20d3e7098255670162ac7885c0f3b8a235e6da564a28dea2d9\"",
+  "taken_at": "2026-12-26T03:05:42.629004Z",
+  "etag": "W/\"635dde22b04dcc881aaafea5234a2f3ffa407c30e7590d0a0ddee952da744f27\"",
   "last_modified": null,
   "items": {
+    "496930112": {
+      "title": "0.181.0-alpha.22 (rust-v0.181.0-alpha.22)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "hash": "98e2b8cfd770d38d",
+      "summary": "Release 0.181.0-alpha.22",
+      "published_at": "2026-12-25T04:29:15Z",
+      "text": ""
+    },
     "496810971": {
       "title": "0.181.0-alpha.21 (rust-v0.181.0-alpha.21)",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
@@ -34,14 +42,6 @@
       "hash": "ca4cffce6c3cabc1",
       "summary": "Release 0.181.0-alpha.18",
       "published_at": "2026-12-24T18:09:07Z",
-      "text": ""
-    },
-    "496353455": {
-      "title": "0.181.0-alpha.17 (rust-v0.181.0-alpha.17)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17",
-      "hash": "32a3dc1a914adcbc",
-      "summary": "Release 0.181.0-alpha.17",
-      "published_at": "2026-12-24T16:28:08Z",
       "text": ""
     }
   },
@@ -246,7 +246,8 @@
     "496735185",
     "496664829",
     "496456015",
-    "496353455"
+    "496353455",
+    "496930112"
   ],
   "scope": "https://github.com/openai/codex|5|None"
 }

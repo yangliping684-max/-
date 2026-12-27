@@ -1,9 +1,25 @@
 {
   "source_id": "openai-codex-releases",
-  "taken_at": "2026-12-26T03:05:42.629004Z",
-  "etag": "W/\"635dde22b04dcc881aaafea5234a2f3ffa407c30e7590d0a0ddee952da744f27\"",
+  "taken_at": "2026-12-27T02:39:07.553185Z",
+  "etag": "W/\"66a69eeed278990f0f68c780542c6afd51623c90c00713d73019cc5443ae7de7\"",
   "last_modified": null,
   "items": {
+    "499041299": {
+      "title": "0.181.0-alpha.24 (rust-v0.181.0-alpha.24)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+      "hash": "577a7bee6bec982d",
+      "summary": "Release 0.181.0-alpha.24",
+      "published_at": "2026-12-27T01:07:08Z",
+      "text": ""
+    },
+    "498336837": {
+      "title": "0.181.0-alpha.23 (rust-v0.181.0-alpha.23)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+      "hash": "826baad7ab597a90",
+      "summary": "Release 0.181.0-alpha.23",
+      "published_at": "2026-12-26T11:25:31Z",
+      "text": ""
+    },
     "496930112": {
       "title": "0.181.0-alpha.22 (rust-v0.181.0-alpha.22)",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
@@ -26,22 +42,6 @@
       "hash": "731ffe658edf0404",
       "summary": "Release 0.181.0-alpha.20",
       "published_at": "2026-12-24T23:52:51Z",
-      "text": ""
-    },
-    "496664829": {
-      "title": "0.181.0-alpha.19 (rust-v0.181.0-alpha.19)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
-      "hash": "fc66cbe75bc94506",
-      "summary": "Release 0.181.0-alpha.19",
-      "published_at": "2026-12-24T22:18:05Z",
-      "text": ""
-    },
-    "496456015": {
-      "title": "0.181.0-alpha.18 (rust-v0.181.0-alpha.18)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
-      "hash": "ca4cffce6c3cabc1",
-      "summary": "Release 0.181.0-alpha.18",
-      "published_at": "2026-12-24T18:09:07Z",
       "text": ""
     }
   },
@@ -247,7 +247,9 @@
     "496664829",
     "496456015",
     "496353455",
-    "496930112"
+    "496930112",
+    "499041299",
+    "498336837"
   ],
   "scope": "https://github.com/openai/codex|5|None"
 }

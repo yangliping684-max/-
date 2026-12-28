@@ -1,9 +1,17 @@
 {
   "source_id": "claude-status",
-  "taken_at": "2026-12-27T02:39:08.435549Z",
-  "etag": "W/\"ac11c765dfeef9a362f71a0012b1dcd3\"",
+  "taken_at": "2026-12-28T02:53:18.694251Z",
+  "etag": "W/\"7290f2ef17c8a3c6d7b4089a1d20eb98\"",
   "last_modified": null,
   "items": {
+    "https://status.claude.com/incidents/vvbkfxvwkx5m": {
+      "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+      "hash": "cf5b69a068e3e136",
+      "summary": "Dec 27 , 13:14 UTC Resolved - The issue affecting Claude Code on the web and Claude Cowork has been resolved. Some files in cloud sessions may be missing or damaged as a result. Check files from sessions, chats and project threads used between 02:40 PT / 10:40 UTC and 03:30 PT / 11:30 UTC on December 27, continue in a new session if files look missing or damaged, and don't delete or archive the old session. Dec 27 , 12:13 UTC Update - Claude Code on the web and Claude Cowork sessions are working normally again, and we are continuing to monitor with our upstream cloud provider. A small share o…",
+      "published_at": "2026-12-27T13:14:16Z",
+      "text": ""
+    },
     "https://status.claude.com/incidents/km1ylh66ddcx": {
       "title": "Some users unable to sign in with Apple on the Claude iOS app",
       "url": "https://status.claude.com/incidents/km1ylh66ddcx",
@@ -195,14 +203,6 @@
       "summary": "Oct 28 , 20:05 UTC Resolved - The issue affecting the Google Calendar connector on claude.ai, Claude Code, and Claude Cowork has been resolved. Impact occurred from 04:07 PT / 11:07 UTC on October 26 to 11:52 PT / 18:52 UTC on October 28. Oct 28 , 19:47 UTC Monitoring - We are seeing recovery for errors affecting the Google Calendar connector, and error rates have returned to normal levels. We are continuing to monitor with our upstream provider. Oct 28 , 17:59 UTC Update - We are continuing to investigate elevated errors affecting the Google Calendar connector, and are working with our upstr…",
       "published_at": "2026-10-28T20:05:18Z",
       "text": ""
-    },
-    "https://status.claude.com/incidents/9ftx658xtd5z": {
-      "title": "Elevated errors affecting the Gmail connector",
-      "url": "https://status.claude.com/incidents/9ftx658xtd5z",
-      "hash": "54ad2b02a2857fc3",
-      "summary": "Oct 28 , 05:48 UTC Resolved - The issue affecting the Gmail connector on claude.ai, Claude Code, and Claude Cowork has been resolved. Impact occurred from 16:00 PT / 23:00 UTC on October 27 to 22:29 PT on October 27 / 05:29 UTC on October 28. Oct 28 , 04:00 UTC Update - We are investigating elevated errors when searching and reading email with the Gmail connector. This issue does not affect other connectors. Oct 28 , 03:59 UTC Investigating - We are investigating elevated errors when searching and reading email with the Gmail connector. This issue does not affect other connectors. We will pro…",
-      "published_at": "2026-10-28T05:48:13Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -264,7 +264,8 @@
     "https://status.claude.com/incidents/9hy5kp9hjyd2",
     "https://status.claude.com/incidents/ny2cxjf1b0hr",
     "https://status.claude.com/incidents/2bh29nlrjdcv",
-    "https://status.claude.com/incidents/km1ylh66ddcx"
+    "https://status.claude.com/incidents/km1ylh66ddcx",
+    "https://status.claude.com/incidents/vvbkfxvwkx5m"
   ],
   "scope": "https://status.claude.com/history.rss|50|None"
 }

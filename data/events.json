@@ -1,6 +1,1795 @@
 {
-  "updated_at": "2026-12-27T02:39:17.974539+00:00",
+  "updated_at": "2026-12-28T02:53:27.732396+00:00",
   "events": [
+    {
+      "id": "2f4a9e9179e7b66f",
+      "source_id": "claude-status",
+      "source_name": "Claude 服务状态",
+      "category": "ai",
+      "change_type": "added",
+      "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+      "summary": "Dec 27 , 13:14 UTC Resolved - The issue affecting Claude Code on the web and Claude Cowork has been resolved. Some files in cloud sessions may be missing or damaged as a result. Check files from sessions, chats and project threads used between 02:40 PT / 10:40 UTC and 03:30 PT / 11:30 UTC on December 27, continue in a new session if files look missing or damaged, and don't delete or archive the old session. Dec 27 , 12:13 UTC Update - Claude Code on the web and Claude Cowork sessions are working normally again, and we are continuing to monitor with our upstream cloud provider. A small share o…",
+      "detected_at": "2026-12-28T02:53:18.694251Z",
+      "published_at": "2026-12-27T13:14:16Z",
+      "source_updated_at": null,
+      "matched_keywords": [],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 55,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": -5,
+          "reason": "信息源优先级 2/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "vendor": "Anthropic",
+        "ai_type": "status",
+        "ai_type_rule": "来源为官方状态页"
+      }
+    },
+    {
+      "id": "133f31d6e1798b5d",
+      "source_id": "openai-codex-releases",
+      "source_name": "OpenAI Codex CLI Releases",
+      "category": "ai",
+      "change_type": "added",
+      "title": "0.181.0-alpha.32 (rust-v0.181.0-alpha.32)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
+      "summary": "Release 0.181.0-alpha.32",
+      "detected_at": "2026-12-28T02:53:17.963494Z",
+      "published_at": "2026-12-27T20:21:22Z",
+      "source_updated_at": null,
+      "matched_keywords": [],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 55,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": -5,
+          "reason": "信息源优先级 2/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "tag": "rust-v0.181.0-alpha.32",
+        "prerelease": "true"
+      },
+      "facets": {
+        "vendor": "OpenAI",
+        "ai_type": "version",
+        "ai_type_rule": "来源为版本发布记录"
+      }
+    },
+    {
+      "id": "1798dbc31e2105af",
+      "source_id": "openai-codex-releases",
+      "source_name": "OpenAI Codex CLI Releases",
+      "category": "ai",
+      "change_type": "added",
+      "title": "0.181.0-alpha.31 (rust-v0.181.0-alpha.31)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
+      "summary": "Release 0.181.0-alpha.31",
+      "detected_at": "2026-12-28T02:53:17.963494Z",
+      "published_at": "2026-12-27T18:40:53Z",
+      "source_updated_at": null,
+      "matched_keywords": [],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 55,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": -5,
+          "reason": "信息源优先级 2/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "tag": "rust-v0.181.0-alpha.31",
+        "prerelease": "true"
+      },
+      "facets": {
+        "vendor": "OpenAI",
+        "ai_type": "version",
+        "ai_type_rule": "来源为版本发布记录"
+      }
+    },
+    {
+      "id": "77b38487ce4d23c1",
+      "source_id": "openai-codex-releases",
+      "source_name": "OpenAI Codex CLI Releases",
+      "category": "ai",
+      "change_type": "added",
+      "title": "0.181.0-alpha.30 (rust-v0.181.0-alpha.30)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30",
+      "summary": "Release 0.181.0-alpha.30",
+      "detected_at": "2026-12-28T02:53:17.963494Z",
+      "published_at": "2026-12-27T14:15:45Z",
+      "source_updated_at": null,
+      "matched_keywords": [],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 55,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": -5,
+          "reason": "信息源优先级 2/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "tag": "rust-v0.181.0-alpha.30",
+        "prerelease": "true"
+      },
+      "facets": {
+        "vendor": "OpenAI",
+        "ai_type": "version",
+        "ai_type_rule": "来源为版本发布记录"
+      }
+    },
+    {
+      "id": "15b0bad5d690012e",
+      "source_id": "openai-codex-releases",
+      "source_name": "OpenAI Codex CLI Releases",
+      "category": "ai",
+      "change_type": "added",
+      "title": "0.181.0-alpha.29 (rust-v0.181.0-alpha.29)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29",
+      "summary": "Release 0.181.0-alpha.29",
+      "detected_at": "2026-12-28T02:53:17.963494Z",
+      "published_at": "2026-12-27T09:53:10Z",
+      "source_updated_at": null,
+      "matched_keywords": [],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 55,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": -5,
+          "reason": "信息源优先级 2/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "tag": "rust-v0.181.0-alpha.29",
+        "prerelease": "true"
+      },
+      "facets": {
+        "vendor": "OpenAI",
+        "ai_type": "version",
+        "ai_type_rule": "来源为版本发布记录"
+      }
+    },
+    {
+      "id": "ed79207b4b27096b",
+      "source_id": "openai-codex-releases",
+      "source_name": "OpenAI Codex CLI Releases",
+      "category": "ai",
+      "change_type": "added",
+      "title": "0.181.0-alpha.28 (rust-v0.181.0-alpha.28)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28",
+      "summary": "Release 0.181.0-alpha.28",
+      "detected_at": "2026-12-28T02:53:17.963494Z",
+      "published_at": "2026-12-27T08:18:49Z",
+      "source_updated_at": null,
+      "matched_keywords": [],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 55,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": -5,
+          "reason": "信息源优先级 2/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "tag": "rust-v0.181.0-alpha.28",
+        "prerelease": "true"
+      },
+      "facets": {
+        "vendor": "OpenAI",
+        "ai_type": "version",
+        "ai_type_rule": "来源为版本发布记录"
+      }
+    },
+    {
+      "id": "ec0f8a5ca831c00b",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "物料计划(苏州)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169070329",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-28T02:45:28.213000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "物流与供应链",
+        "PMC / MC"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 84,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 16,
+          "reason": "命中关注关键词：物流与供应链、PMC / MC"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Suzhou, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Associate",
+        "function": "Supply Chain",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Automotive Products (Suzhou) Co., Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Suzhou, , China",
+        "city": "Suzhou",
+        "function": "物流与供应链、PMC / MC"
+      }
+    },
+    {
+      "id": "762adb8634be51a7",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "Buyer_MA",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169069919",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-28T02:28:07.183000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Shanghai, Shanghai, China",
+        "employment_type": "Full-time",
+        "experience_level": "Mid-Senior Level",
+        "function": "Purchasing",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Automotive Aftermarket (China) Co., Ltd. Shanghai Branch"
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Shanghai, Shanghai, China",
+        "city": "Shanghai",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "8ef824c63b00e68a",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Purchasing Management (M)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169068884",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-28T02:05:42.480000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理",
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 84,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 16,
+          "reason": "命中关注关键词：采购与物料管理、管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Chang Ning Qu, Shang Hai Shi, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Purchasing",
+        "industry": "Logistics And Supply Chain",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Chang Ning Qu, Shang Hai Shi, China",
+        "city": "Chang Ning Qu",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "d0be3b7f0818a8e4",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Key Account Management (PS)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169068614",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-28T02:04:13.557000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Wu Xi Shi, Jiang Su Sheng, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Sales",
+        "industry": "Automotive",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Wu Xi Shi, Jiang Su Sheng, China",
+        "city": "Wu Xi Shi",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "67a498d194ff93bf",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-AI Engineer (PS)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169068889",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-28T02:03:37.703000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "wuxi, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Information Technology",
+        "industry": "Mechanical Or Industrial Engineering",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "wuxi, , China",
+        "city": "wuxi",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "1dbc476975bd65ee",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Strategic Marketing & Product Management (M)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169068839",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-28T02:02:59.458000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Chang Ning Qu, Shang Hai Shi, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Product Management",
+        "industry": "Automotive",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Chang Ning Qu, Shang Hai Shi, China",
+        "city": "Chang Ning Qu",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "2d929d574b889b66",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Generative AI & Agent Innovation Product Manager (VM)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169068749",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-28T02:02:10.261000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Su Zhou Shi, Jiang Su Sheng, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Information Technology",
+        "industry": "Automotive",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Su Zhou Shi, Jiang Su Sheng, China",
+        "city": "Su Zhou Shi",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "4e3757b0d8a43233",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "初级物流质量工程师_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169068569",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-28T01:56:11.163000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "物流与供应链"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：物流与供应链"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Suzhou, Jiangsu, China",
+        "employment_type": "Full-time",
+        "experience_level": "Associate",
+        "function": "Manufacturing",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Automotive Products (Suzhou) Co., Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Suzhou, Jiangsu, China",
+        "city": "Suzhou",
+        "function": "物流与供应链"
+      }
+    },
+    {
+      "id": "fad75d45dd7ab3b0",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "供应商质量管理工程师_EM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169044558",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-27T13:26:16.378000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Nanchang, Jiangxi, China",
+        "employment_type": "Full-time",
+        "experience_level": "Associate",
+        "function": "Purchasing",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Electric Drive Systems (Nanchang) Co., Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Nanchang, Jiangxi, China",
+        "city": "Nanchang",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "fa59892554f5b536",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "项目采购工程师_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169043789",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-27T12:43:49.666000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Suzhou, Jiangsu, China",
+        "employment_type": "Full-time",
+        "experience_level": "Associate",
+        "function": "Business Development",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Automotive Products (Suzhou) Co., Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Suzhou, Jiangsu, China",
+        "city": "Suzhou",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "f3e9c0ca16b43c18",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "仓库主管(济南)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169037209",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-27T04:36:34.803000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "仓储与运营"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：仓储与运营"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Jinan, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Associate",
+        "function": "Engineering",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Automotive Steering (Jinan) Co., Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Jinan, , China",
+        "city": "Jinan",
+        "function": "仓储与运营"
+      }
+    },
+    {
+      "id": "b7c65c75de6e4773",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "包装工程师(苏州)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169036939",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-27T04:34:10.145000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "物流与供应链"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：物流与供应链"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Suzhou, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Associate",
+        "function": "Supply Chain",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Automotive Products (Suzhou) Co., Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Suzhou, , China",
+        "city": "Suzhou",
+        "function": "物流与供应链"
+      }
+    },
+    {
+      "id": "6e8069c96f8c6bfc",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "物料计划(济南)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169035059",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-27T04:22:27.753000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "物流与供应链",
+        "PMC / MC"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 84,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 16,
+          "reason": "命中关注关键词：物流与供应链、PMC / MC"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Jinan, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Associate",
+        "function": "Supply Chain",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Automotive Steering (Jinan) Co., Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Jinan, , China",
+        "city": "Jinan",
+        "function": "物流与供应链、PMC / MC"
+      }
+    },
+    {
+      "id": "3f8ed8a8a2e3a200",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "生产计划员(济南)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169032759",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-27T03:17:52.800000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "物流与供应链",
+        "生产计划"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 84,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 16,
+          "reason": "命中关注关键词：物流与供应链、生产计划"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Jinan, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Mid-Senior Level",
+        "function": "Supply Chain",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Automotive Steering (Jinan) Co., Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Jinan, , China",
+        "city": "Jinan",
+        "function": "物流与供应链、生产计划"
+      }
+    },
+    {
+      "id": "3196f792f8021d3d",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "JMP-Purchasing Management",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169001949",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-26T06:45:35.916000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 56,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 10,
+          "reason": "3 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "e2c50e770de8a656",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "物料计划(苏州)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168971009",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-25T08:21:07.580000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "PMC / MC"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 56,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：PMC / MC"
+        },
+        {
+          "factor": "freshness",
+          "points": 10,
+          "reason": "3 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "PMC / MC"
+      }
+    },
+    {
+      "id": "386a277aa510927e",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "物料计划(济南)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168969059",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-25T07:10:12.163000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "PMC / MC"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 56,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：PMC / MC"
+        },
+        {
+          "factor": "freshness",
+          "points": 10,
+          "reason": "3 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "PMC / MC"
+      }
+    },
+    {
+      "id": "723c734b2d7cc71e",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "生产计划员(济南)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168967459",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-25T06:33:57.545000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "生产计划"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 56,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：生产计划"
+        },
+        {
+          "factor": "freshness",
+          "points": 10,
+          "reason": "3 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "生产计划"
+      }
+    },
+    {
+      "id": "3f16235d5a7a42ac",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "仓库主管(济南)_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168966889",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-25T06:13:20.617000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "仓储与运营"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 56,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：仓储与运营"
+        },
+        {
+          "factor": "freshness",
+          "points": 10,
+          "reason": "3 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "仓储与运营"
+      }
+    },
+    {
+      "id": "8b573a6caa48d1ad",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "项目采购工程师_VM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168895640",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-24T13:40:10.843000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 51,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 5,
+          "reason": "7 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "f5629bcccdfa761c",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "Buyer",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167796430",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-12-18T02:08:18.779000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 46,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 0,
+          "reason": "30 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "2083af981ce292ef",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "采购专员_M",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126901669",
+      "summary": "",
+      "detected_at": "2026-12-28T02:53:00.490230Z",
+      "published_at": "2026-05-18T03:14:26.324000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 36,
+      "level": "low",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": -10,
+          "reason": "发布时间超过 30 天"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "采购与物料管理"
+      }
+    },
     {
       "id": "16ee7b830c205166",
       "source_id": "openai-codex-releases",
@@ -55077,1526 +56866,6 @@
         "location": "San Francisco, CA",
         "city": "San Francisco"
       }
-    },
-    {
-      "id": "95cdec045bb2766c",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Staff+ Hypervisor Engineer, Security Labs",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-19T01:08:15Z",
-      "source_updated_at": "2026-12-19T01:09:20Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "San Francisco, CA"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "San Francisco, CA",
-        "city": "San Francisco"
-      }
-    },
-    {
-      "id": "d694ccbd7f28bc50",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Staff+ Security Engineer, Public Sector",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515271008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-18T19:45:31Z",
-      "source_updated_at": "2026-12-18T19:45:31Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "Washington, DC"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "Washington, DC",
-        "city": "Washington"
-      }
-    },
-    {
-      "id": "78ff222ae3d41d9c",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases)",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445760008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-10-06T20:06:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 28,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": -10,
-          "reason": "发布时间超过 30 天"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能"
-      }
-    },
-    {
-      "id": "3c73ed5d207e7d90",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "International Infrastructure Accounting",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5475136008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-11-11T10:18:15Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 28,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": -10,
-          "reason": "发布时间超过 30 天"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能"
-      }
-    },
-    {
-      "id": "52a02b5acbe23772",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "Manager, Forward Deployed Engineering",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385634008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-08-13T15:33:27Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 28,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": -10,
-          "reason": "发布时间超过 30 天"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能"
-      }
-    },
-    {
-      "id": "9a01065631206081",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "Partner Enablement Manager GSI",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504262008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-07T22:37:04Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 38,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": 0,
-          "reason": "30 天内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能"
-      }
-    },
-    {
-      "id": "685a374e0ac0680d",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "Recruiter, GTM - Seoul",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473862008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-11-06T08:13:34Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 28,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": -10,
-          "reason": "发布时间超过 30 天"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能"
-      }
-    },
-    {
-      "id": "7cf037c063b0114f",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "Recruiting Analytics Data Engineer",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424111008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-09-15T01:14:53Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 28,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": -10,
-          "reason": "发布时间超过 30 天"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "function": "数据分析"
-      }
-    },
-    {
-      "id": "79c575d799004553",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "Scaled Account Manager, Beneficial Deployments",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473216008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-11-04T20:52:41Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 28,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": -10,
-          "reason": "发布时间超过 30 天"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能"
-      }
-    },
-    {
-      "id": "5e28e39de14f751a",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "Senior Partner Account Manager –Global Systems Integrator Alliances",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5082402008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-02-05T23:20:42Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 28,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": -10,
-          "reason": "发布时间超过 30 天"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能"
-      }
-    },
-    {
-      "id": "f8a8e9268d968c3d",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "Web Strategy Lead",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5465637008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-11-17T17:23:09Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 28,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": -10,
-          "reason": "发布时间超过 30 天"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能"
-      }
-    },
-    {
-      "id": "9f2f51578ab4c1a1",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "url": "https://arxiv.org/abs/2612.27260",
-      "summary": "arXiv:2612.27260v1 Announce Type: new\nAbstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision after duplicate screening and assess its effects on recall. Methods: vigiTwin uses structured report data, contextual database frequencies and optional large language model extraction of demographic and…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "large language model"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 58,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 8,
-          "reason": "命中关注关键词：large language model"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "b3f693a0503475d7",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "url": "https://arxiv.org/abs/2612.27320",
-      "summary": "arXiv:2612.27320v1 Announce Type: new\nAbstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organiz…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agent",
-        "agents"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 66,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：agent、agents"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "4d7f490fc2dd2e0a",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "url": "https://arxiv.org/abs/2612.27331",
-      "summary": "arXiv:2612.27331v1 Announce Type: new\nAbstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal randomized controlled trial of AI agents in the course of real work. We conducted the trial on Agent Arena, a platform we built that randomly assigns AI agents…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agent",
-        "agents"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 66,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：agent、agents"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "9cc1b15ec4e65959",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "url": "https://arxiv.org/abs/2612.27408",
-      "summary": "arXiv:2612.27408v1 Announce Type: new\nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separat…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agents",
-        "LLM"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 66,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：agents、LLM"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "9294c0851145eb19",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "acumen: optimizing package-specific agentic skills",
-      "url": "https://arxiv.org/abs/2612.27552",
-      "summary": "arXiv:2612.27552v1 Announce Type: new\nAbstract: General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on relevant tasks or whether agents even decide to load them. Here, we introduce acumen, a framework for developing and optimizing package-specific skills through iterative, quantitative evaluation across agent models. acumen measures task success, skill loading, and execution cost on curated tasks and iteratively refines inst…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agent",
-        "agents"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 66,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：agent、agents"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "8656c306d783489a",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
-      "url": "https://arxiv.org/abs/2612.27557",
-      "summary": "arXiv:2612.27557v1 Announce Type: new\nAbstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present Refit, which automates this adaptation: given an implementation of a MAPF algorithm with one decision function left open and code that models the agents, a large language model (LLM) writes that function inside a fixed evolutionary loop. Refit can in principle build on any MAPF…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agent",
-        "agents",
-        "LLM",
-        "large language model"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 66,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：agent、agents、LLM、large language model"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "002cb3728c92a34d",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
-      "url": "https://arxiv.org/abs/2612.27611",
-      "summary": "arXiv:2612.27611v1 Announce Type: new\nAbstract: Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low-rank factorization affects five agentic capabilities---workflow generation, tool use, complex instruction following, long-context understanding, and interactive real-world application. Experiments with several low-rank factorization methods show that they degrade the evaluated agentic capabilities, with substantial s…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agents",
-        "LLM",
-        "large language model"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 66,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：agents、LLM、large language model"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "0bdf2aea5214c6e5",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
-      "url": "https://arxiv.org/abs/2612.27619",
-      "summary": "arXiv:2612.27619v1 Announce Type: new\nAbstract: Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines. MDO problems with moderate to large numbers of design variables are solved using gradient-based MDO workflows. Implementing these workflows requires coding three components: the primal model mapping design variables to the objective and constraints, the derivative model computing the objective gradient and constraint Jacobian, and the overall MDO solution algorithm. Large language models (LLMs) can help red…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "benchmark"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 58,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 8,
-          "reason": "命中关注关键词：benchmark"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "b75aef480ff31236",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
-      "url": "https://arxiv.org/abs/2612.27668",
-      "summary": "arXiv:2612.27668v1 Announce Type: new\nAbstract: As AI coding agents take on more implementation work, the engineer's main task shifts from writing code to specifying behaviour in advance and demonstrating that it was achieved. This report describes a 13-stage, protocol-driven methodology that applies established systems-engineering, verification-and-validation and experimental controls to AI-built systems under continuous human authority, with evidence and written human authorization required at each major transition. The methodology is demonstrated in SKV-01, a controlled evaluation of Anthr…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agent",
-        "agents"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 66,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：agent、agents"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "cdcb6207bac773bd",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
-      "url": "https://arxiv.org/abs/2612.27692",
-      "summary": "arXiv:2612.27692v1 Announce Type: new\nAbstract: Large language models (LLMs) have enabled automating end-to-end data-science pipelines, yet robust solutions still require aligning modeling choices with the data, the evaluation metrics, and task-specific challenges. Existing agents often lack explicit diagnostic mechanisms; instead, they rely on parametric memory or external resources that are weakly tied to the problem. This often results in generic or misaligned designs. To bridge this gap, we propose PRISM-DS, a framework that closes the loop between profiling and skill retrieval. PRISM-DS…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agents"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 58,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 8,
-          "reason": "命中关注关键词：agents"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "d24b27bce7e93b46",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
-      "url": "https://arxiv.org/abs/2612.27764",
-      "summary": "arXiv:2612.27764v1 Announce Type: new\nAbstract: Smartwatches provide continuous longitudinal measurements of physiological and behavioral health, creating new opportunities for personalized health monitoring. However, translating an individual's anomalous wearable patterns into interpretable explanations of what may have contributed to those changes, and determining whether such relationships are supported by medical evidence, remains underexplored. To address this challenge, we present Causal Health Agent, a personalized framework that connects smartwatch anomalies with lag-aware temporal ca…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agent"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 58,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 8,
-          "reason": "命中关注关键词：agent"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "773a6efeb90a4b6b",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
-      "url": "https://arxiv.org/abs/2612.27839",
-      "summary": "arXiv:2612.27839v1 Announce Type: new\nAbstract: Long-horizon LLM agents increasingly reuse experience from prior interactions to guide later decisions. Prior work has explored conditional guidance, selective reminders, and utility-aware memory selection. However, even relevant and verified memories may not warrant intervention; applying them unnecessarily can incur additional costs without improving the current decision. In this paper, we propose VERGE-Mem, a unified framework that reframes memory reuse as action-conditioned intervention, learning when and how past failure experience should i…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agents",
-        "LLM"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 66,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：agents、LLM"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "5263e1e918fab25e",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
-      "url": "https://arxiv.org/abs/2612.27884",
-      "summary": "arXiv:2612.27884v1 Announce Type: new\nAbstract: Mobile graphical user interface (GUI) agents can now directly operate phone interfaces to authorize, pay, and publish content, and the coupled content-safety and action risks they intro?duce exceed the design envelope of session-level guardrails. Existing work focuses on content safety for general agents, considers only the current step, and lacks implementation evidence from real pipelines. We present NebulaGuard, a unified guardrail for GUI agents that checks user intent before execution, performs step-level dual judgment of action risk and co…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agents"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 58,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 8,
-          "reason": "命中关注关键词：agents"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "039710d0e3bb736c",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
-      "url": "https://arxiv.org/abs/2612.27944",
-      "summary": "arXiv:2612.27944v1 Announce Type: new\nAbstract: Frontier VLMs are increasingly capable of decision making for robotics, offering a promising foundation for agentic navigation across tasks such as instruction following, object search, and locating a place shown in a photo. However, prior agentic harnesses often rely on fixed workflows or task-specific modules. We present ATHENA, a minimal task-agnostic harness that equips VLMs with only two types of tools, perception and movement, without task-specific design. The agent decides when to perceive, when to move with tools, and when to act directl…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agent",
-        "agents"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 66,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：agent、agents"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "9cd1fce99854098c",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
-      "url": "https://arxiv.org/abs/2612.27947",
-      "summary": "arXiv:2612.27947v1 Announce Type: new\nAbstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-data preference fitting, learned-reward optimization, verifiable-reward RL, inference-time search, tool-mediated control, or deployed policy adaptation, each supporting different scientific conclusions. We argue that papers applying RL to LLMs should include Decision-Process Cards (DPC), a tiered report attached to each…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agent",
-        "LLM",
-        "large language model"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 66,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：agent、LLM、large language model"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "a48e48a870a251af",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
-      "url": "https://arxiv.org/abs/2612.27948",
-      "summary": "arXiv:2612.27948v1 Announce Type: new\nAbstract: We evaluate post-incident rules for coding agents on three layers (compliance, transfer, judge reliability), a framework synthesised after two preregistered studies (OSF 5grnt, bc5fd), not itself preregistered. Four rules, each from a logged agent mistake in one software project, yielded twelve tasks: per rule, the incident task and two held-out incidents sealed before rule-writing. The second study, registered knowing the first's results, reran the sealed design on a new machine. After screening, only the OpenAI agent entered the primary compar…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "agent",
-        "agents"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 66,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：agent、agents"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
-    },
-    {
-      "id": "382885b8aba92fb3",
-      "source_id": "arxiv-cs-ai",
-      "source_name": "arXiv cs.AI 新论文（关键词过滤）",
-      "category": "academic",
-      "change_type": "added",
-      "title": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
-      "url": "https://arxiv.org/abs/2612.27983",
-      "summary": "arXiv:2612.27983v1 Announce Type: new\nAbstract: Smartphones, laptops, and embedded GPUs run LLM inference alongside other applications, including games, cameras, and computer vision pipelines, all of which compete for compute, memory, and thermal headroom. On a Galaxy S25 running Qwen2.5-1.5B with a commercial 3D game, the game's frame rate drops from 90 FPS to as low as 28 FPS, while LLM decode latency increases by 3.5x. Under severe memory pressure, the OS often terminates one of the processes. Existing LLM inference engines (e.g., llama.cpp) rely on fixed policies and are unaware of co-run…",
-      "detected_at": "2026-12-19T02:15:56.270786Z",
-      "published_at": "2026-12-18T05:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "LLM"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 58,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 5,
-          "reason": "来源可信度：reliable"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 8,
-          "reason": "命中关注关键词：LLM"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {}
     }
   ]
 }

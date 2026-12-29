@@ -1,6 +1,3059 @@
 {
-  "updated_at": "2026-12-28T02:53:27.732396+00:00",
+  "updated_at": "2026-12-29T04:40:53.410027+00:00",
   "events": [
+    {
+      "id": "207afd78650825dd",
+      "source_id": "openai-codex-releases",
+      "source_name": "OpenAI Codex CLI Releases",
+      "category": "ai",
+      "change_type": "added",
+      "title": "0.181.0-alpha.34 (rust-v0.181.0-alpha.34)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
+      "summary": "Release 0.181.0-alpha.34",
+      "detected_at": "2026-12-29T04:40:43.054260Z",
+      "published_at": "2026-12-28T17:39:14Z",
+      "source_updated_at": null,
+      "matched_keywords": [],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 55,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": -5,
+          "reason": "信息源优先级 2/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "tag": "rust-v0.181.0-alpha.34",
+        "prerelease": "true"
+      },
+      "facets": {
+        "vendor": "OpenAI",
+        "ai_type": "version",
+        "ai_type_rule": "来源为版本发布记录"
+      }
+    },
+    {
+      "id": "7dd51f20dda5ecae",
+      "source_id": "openai-codex-releases",
+      "source_name": "OpenAI Codex CLI Releases",
+      "category": "ai",
+      "change_type": "added",
+      "title": "0.181.0-alpha.33 (rust-v0.181.0-alpha.33)",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
+      "summary": "Release 0.181.0-alpha.33",
+      "detected_at": "2026-12-29T04:40:43.054260Z",
+      "published_at": "2026-12-28T06:53:21Z",
+      "source_updated_at": null,
+      "matched_keywords": [],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 55,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": -5,
+          "reason": "信息源优先级 2/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "tag": "rust-v0.181.0-alpha.33",
+        "prerelease": "true"
+      },
+      "facets": {
+        "vendor": "OpenAI",
+        "ai_type": "version",
+        "ai_type_rule": "来源为版本发布记录"
+      }
+    },
+    {
+      "id": "f3adb82b7d08f566",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "供应商质量工程师/PUQ Purchasing Quality_M",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169186769",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-29T03:21:46.998000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Changsha, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Associate",
+        "function": "Engineering",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Automotive Products (Changsha) Co., Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Changsha, , China",
+        "city": "Changsha",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "bc2b2b18871244e4",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "Commercial Buyer(Film Capacitor)_ M",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169185109",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-29T02:15:42.562000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Shanghai, Shanghai, China",
+        "employment_type": "Full-time",
+        "experience_level": "Associate",
+        "function": "Engineering",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Shanghai, Shanghai, China",
+        "city": "Shanghai",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "6d9dcb837a797b68",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "Cost Engineer_HC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169120349",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T14:03:28.319000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Wuxi, Jiangsu, China",
+        "employment_type": "Full-time",
+        "experience_level": "Mid-Senior Level",
+        "function": "Purchasing",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch ThermoTechnology (Shanghai) Co., Ltd"
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Wuxi, Jiangsu, China",
+        "city": "Wuxi",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "368870e6199812ae",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "Purchasing Assistant and Analyst_HC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169118099",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T13:50:50.100000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Shanghai, Shanghai, China",
+        "employment_type": "Full-time",
+        "experience_level": "Mid-Senior Level",
+        "function": "Purchasing",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch ThermoTechnology (Shanghai) Co., Ltd"
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Shanghai, Shanghai, China",
+        "city": "Shanghai",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "d42569fe3c2610cc",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "Negotiation Expert_GS",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169115709",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T13:31:08.578000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Shanghai, Shanghai, China",
+        "employment_type": "Full-time",
+        "experience_level": "Mid-Senior Level",
+        "function": "Purchasing",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Shanghai, Shanghai, China",
+        "city": "Shanghai",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "627ae941234a6deb",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "Senior Project Purchasing Engineer(PUE)-PCBA_HC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169113719",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T13:13:07.288000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "物流与供应链",
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 84,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 16,
+          "reason": "命中关注关键词：物流与供应链、采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Wuxi, Jiangsu, China",
+        "employment_type": "Full-time",
+        "experience_level": "Mid-Senior Level",
+        "function": "Supply Chain",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch ThermoTechnology (Shanghai) Co., Ltd"
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Wuxi, Jiangsu, China",
+        "city": "Wuxi",
+        "function": "物流与供应链、采购与物料管理"
+      }
+    },
+    {
+      "id": "bfc5a88742f7e4d9",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "Senior Project Purchasing Engineer (PUE)-PCBA_HC",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169113149",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T13:09:02.652000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "物流与供应链",
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 84,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 16,
+          "reason": "命中关注关键词：物流与供应链、采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Shanghai, Shanghai, China",
+        "employment_type": "Full-time",
+        "experience_level": "Mid-Senior Level",
+        "function": "Supply Chain",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch ThermoTechnology (Shanghai) Co., Ltd"
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Shanghai, Shanghai, China",
+        "city": "Shanghai",
+        "function": "物流与供应链、采购与物料管理"
+      }
+    },
+    {
+      "id": "2eccdb2ce63643ad",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "Internal Auditor - Supply Chain_C",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169107909",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T12:15:49.856000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "物流与供应链"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：物流与供应链"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Shanghai, Shanghai, China",
+        "employment_type": "Full-time",
+        "experience_level": "Mid-Senior Level",
+        "function": "Accounting/Auditing",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Shanghai, Shanghai, China",
+        "city": "Shanghai",
+        "function": "物流与供应链"
+      }
+    },
+    {
+      "id": "1bf532238a63f931",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "物流项目工程师/Logistics Project Engineer_EM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169098330",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T10:39:51.487000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "物流与供应链"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：物流与供应链"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Changsha, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Associate",
+        "function": "Engineering",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Automotive Products (Changsha) Co., Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Changsha, , China",
+        "city": "Changsha",
+        "function": "物流与供应链"
+      }
+    },
+    {
+      "id": "4486bf46fa26b597",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "供应链生产/物料计划工程师/Supply Chain Planner_PT",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169091429",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T09:18:16.445000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "物流与供应链",
+        "PMC / MC"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 84,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 16,
+          "reason": "命中关注关键词：物流与供应链、PMC / MC"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Hangzhou, Zhejiang, China",
+        "employment_type": "Full-time",
+        "experience_level": "Associate",
+        "function": "Supply Chain",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Power Tools (China) Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Hangzhou, Zhejiang, China",
+        "city": "Hangzhou",
+        "function": "物流与供应链、PMC / MC"
+      }
+    },
+    {
+      "id": "3771e91a782e642e",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Electronic System Engineer (EM)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169083860",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T07:45:34.242000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Changsha, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Engineering",
+        "industry": "Automotive",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Changsha, , China",
+        "city": "Changsha",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "1ae3168c3606d388",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Industrial Hydraulic Application Engineer (DC)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169082939",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T07:28:15.113000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Chang Ning Qu, Shang Hai Shi, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Engineering",
+        "industry": "Mechanical Or Industrial Engineering",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Chang Ning Qu, Shang Hai Shi, China",
+        "city": "Chang Ning Qu",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "424c52ac854e4506",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Trainee of Motor and Electronic Control (PT)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169079149",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T07:00:50.439000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Hangzhou, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Engineering",
+        "industry": "Consumer Goods",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Hangzhou, , China",
+        "city": "Hangzhou",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "e5752c0177971c2d",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Connected Hydraulic Business Development Engineer (DC)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169078639",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T06:51:41.418000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Shanghai, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Business Development",
+        "industry": "Mechanical Or Industrial Engineering",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Shanghai, , China",
+        "city": "Shanghai",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "3f7e60cfee7c508d",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Technical Project Manager (XC)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169075761",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T06:05:49.381000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Suzhou, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Engineering",
+        "industry": "Automotive",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Suzhou, , China",
+        "city": "Suzhou",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "8804764161d954f5",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Industrialization & Manufacturing Excellence (PS)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169075839",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T06:00:52.487000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Wu Xi Shi, Jiang Su Sheng, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Engineering",
+        "industry": "Automotive",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Wu Xi Shi, Jiang Su Sheng, China",
+        "city": "Wu Xi Shi",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "9a2afd68dd31f2fd",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Key Account Management (PS)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169075249",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T05:54:58.696000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Wu Xi Shi, Jiang Su Sheng, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Sales",
+        "industry": "Automotive",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Wu Xi Shi, Jiang Su Sheng, China",
+        "city": "Wu Xi Shi",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "ae7f0f2c91f2de7d",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Intelligent Driving System Architecture Engineer (XC)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169075199",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T05:52:34.705000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Su Zhou Shi, Jiang Su Sheng, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Information Technology",
+        "industry": "Mechanical Or Industrial Engineering",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Su Zhou Shi, Jiang Su Sheng, China",
+        "city": "Su Zhou Shi",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "13a676132d98634f",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-AI Security Engineer (XC)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169075119",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T05:49:49.893000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Pu Dong Xin Qu, Shang Hai Shi, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Project Management",
+        "industry": "Automotive",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Pu Dong Xin Qu, Shang Hai Shi, China",
+        "city": "Pu Dong Xin Qu",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "b03aba29abd5934d",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Light Commercial Air Conditioning Product & R&D (HC)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169074859",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T05:42:44.254000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Wuxi, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Engineering",
+        "industry": "Electrical And Electronic Manufacturing",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Wuxi, , China",
+        "city": "Wuxi",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "f5b2ac43f270291e",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Human Resource Business Partner (C)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169074129",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T05:23:01.989000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Chang Ning Qu, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Human Resources",
+        "industry": "Automotive",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Chang Ning Qu, , China",
+        "city": "Chang Ning Qu",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "c6e132246c57769c",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Strategic Marketing & Product Management (M)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169073929",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T05:20:36.077000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Chang Ning Qu, Shang Hai Shi, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Product Management",
+        "industry": "Automotive",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Chang Ning Qu, Shang Hai Shi, China",
+        "city": "Chang Ning Qu",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "38344313c74ac996",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-AI Architect (BD)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169073709",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T05:15:57.169000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Shanghai, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Information Technology",
+        "industry": "Automotive",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Shanghai, , China",
+        "city": "Shanghai",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "faa5cc47d5141ed3",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Cost Control Business Partner (ME)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169073309",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T05:06:14.701000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 76,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Suzhou, Jiangsu, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Finance",
+        "industry": "Automotive",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Suzhou, Jiangsu, China",
+        "city": "Suzhou",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "3b113068a6120f3c",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-AI Engineer (PS)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169071919",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T03:49:24.540000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 71,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 10,
+          "reason": "3 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "wuxi, , China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Information Technology",
+        "industry": "Mechanical Or Industrial Engineering",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "wuxi, , China",
+        "city": "wuxi",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "0dfacd20ea549c4f",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Strategic Projects & Business Analyst (PT)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169071709",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T03:41:48.151000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 71,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 10,
+          "reason": "3 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Hang Zhou Shi, Zhe Jiang Sheng, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Sales",
+        "industry": "Consumer Goods",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Hang Zhou Shi, Zhe Jiang Sheng, China",
+        "city": "Hang Zhou Shi",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段",
+        "function": "数据分析"
+      }
+    },
+    {
+      "id": "179502ac4c558fa9",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "库存分析和管控专员_ME",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169071559",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T03:33:31.957000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "仓储与运营"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 71,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：仓储与运营"
+        },
+        {
+          "factor": "freshness",
+          "points": 10,
+          "reason": "3 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Suzhou, Jiangsu, China",
+        "employment_type": "Full-time",
+        "experience_level": "Associate",
+        "function": "Manufacturing",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Automotive Products (Suzhou) Co., Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Suzhou, Jiangsu, China",
+        "city": "Suzhou",
+        "function": "仓储与运营"
+      }
+    },
+    {
+      "id": "b250f8d983539923",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Strategic Project Manager (HC)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169071129",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T03:16:07.646000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 71,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 10,
+          "reason": "3 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Jia Ding Qu, Shang Hai Shi, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Project Management",
+        "industry": "Electrical And Electronic Manufacturing",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Jia Ding Qu, Shang Hai Shi, China",
+        "city": "Jia Ding Qu",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段"
+      }
+    },
+    {
+      "id": "2191eeb4096fbeb8",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "JMP-Purchasing Management (M)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169070889",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T03:01:57.481000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理",
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 79,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 16,
+          "reason": "命中关注关键词：采购与物料管理、管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": 10,
+          "reason": "3 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Chang Ning Qu, Shang Hai Shi, China",
+        "employment_type": "Full-time",
+        "experience_level": "Entry Level",
+        "function": "Purchasing",
+        "industry": "Logistics And Supply Chain",
+        "position_type": "Junior Managers Program",
+        "legal_entity": "Bosch (China) Investment Ltd."
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Chang Ning Qu, Shang Hai Shi, China",
+        "city": "Chang Ning Qu",
+        "job_type": "管培生",
+        "job_type_rule": "来源字段",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "d4281b951a27ea39",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "Senior Buyer (Direct Purchasing - Li-ion battery, e-mobility) _ MA",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169070669",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T02:53:44.188000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 71,
+      "level": "high",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 10,
+          "reason": "3 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "company": "Bosch Group",
+        "location": "Shanghai, Shanghai, China",
+        "employment_type": "Full-time",
+        "experience_level": "Mid-Senior Level",
+        "function": "Purchasing",
+        "industry": "Automotive",
+        "position_type": "Professional",
+        "legal_entity": "Bosch Automotive Aftermarket (China) Co., Ltd. Shanghai Branch"
+      },
+      "facets": {
+        "company": "Bosch Group",
+        "industry": "汽车零部件 / 制造业",
+        "location": "Shanghai, Shanghai, China",
+        "city": "Shanghai",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "36c30ce37284b63e",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "JMP-Purchasing Management (M)",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169068884",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-28T02:05:42.480000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 56,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 10,
+          "reason": "3 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "dacf51f6c6135fe2",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "供应链生产计划_PT",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164463089",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-12-01T03:30:59.785000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "物流与供应链",
+        "生产计划"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 54,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 16,
+          "reason": "命中关注关键词：物流与供应链、生产计划"
+        },
+        {
+          "factor": "freshness",
+          "points": 0,
+          "reason": "30 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "物流与供应链、生产计划"
+      }
+    },
+    {
+      "id": "5e3a0cd2c52febb9",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "供应链计划工程师_PT",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143974319",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-08-18T03:25:32.349000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "物流与供应链"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 36,
+      "level": "low",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：物流与供应链"
+        },
+        {
+          "factor": "freshness",
+          "points": -10,
+          "reason": "发布时间超过 30 天"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "物流与供应链"
+      }
+    },
+    {
+      "id": "011af42c78b35efc",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "生产运营管培生(制造工艺化方向)_PT",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000137385969",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-07-13T07:57:29.500000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "管培生"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 36,
+      "level": "low",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：管培生"
+        },
+        {
+          "factor": "freshness",
+          "points": -10,
+          "reason": "发布时间超过 30 天"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "job_type": "管培生",
+        "job_type_rule": "标题文字"
+      }
+    },
+    {
+      "id": "cc2d91c97a08e86c",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "供应链计划经理(生产/物料计划)/Production and Procurement Manager_PT",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000133749443",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-06-24T01:53:37.415000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "物流与供应链",
+        "采购与物料管理",
+        "PMC / MC"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 44,
+      "level": "low",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 16,
+          "reason": "命中关注关键词：物流与供应链、采购与物料管理、PMC / MC"
+        },
+        {
+          "factor": "freshness",
+          "points": -10,
+          "reason": "发布时间超过 30 天"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "物流与供应链、采购与物料管理、PMC / MC"
+      }
+    },
+    {
+      "id": "c929e8bec34b733e",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "产品采购工程师_PT",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000131551139",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-06-11T00:17:24.950000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 36,
+      "level": "low",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": -10,
+          "reason": "发布时间超过 30 天"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "638641e719f15ea8",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "项目采购工程师(Power Actuator)_EM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000115579079",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2026-03-19T02:29:30.954000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 36,
+      "level": "low",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": -10,
+          "reason": "发布时间超过 30 天"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "fc3ad65b19e94ab9",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "项目采购工程师_EM",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000100482718",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2025-12-25T02:45:30.087000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 36,
+      "level": "low",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": -10,
+          "reason": "发布时间超过 30 天"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "374606f017add5a2",
+      "source_id": "bosch-china-jobs",
+      "source_name": "博世中国 公开职位（SmartRecruiters）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "Project Manager Purchasing Quality_EB",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000076959564",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.523458Z",
+      "published_at": "2025-08-19T03:48:14.573000Z",
+      "source_updated_at": null,
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 36,
+      "level": "low",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": -10,
+          "reason": "发布时间超过 30 天"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "博世 Bosch",
+        "industry": "汽车零部件 / 制造业",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "95542ade18524471",
+      "source_id": "anthropic-jobs",
+      "source_name": "Anthropic 公开职位（Greenhouse）",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "Strategic Sourcing Business Partner, Life Sciences",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5520359008",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.269755Z",
+      "published_at": "2026-12-28T17:08:41Z",
+      "source_updated_at": "2026-12-28T17:08:41Z",
+      "matched_keywords": [],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 68,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "location": "San Francisco, CA; Seattle, WA"
+      },
+      "facets": {
+        "company": "Anthropic",
+        "industry": "人工智能",
+        "location": "San Francisco, CA; Seattle, WA",
+        "city": "San Francisco",
+        "function": "采购与物料管理"
+      }
+    },
+    {
+      "id": "853df3d899077d27",
+      "source_id": "anthropic-jobs",
+      "source_name": "Anthropic 公开职位（Greenhouse）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "Commercial Legal Specialist, Technical AI Implementation",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432000008",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.269755Z",
+      "published_at": "2026-09-23T00:23:09Z",
+      "source_updated_at": null,
+      "matched_keywords": [],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 28,
+      "level": "low",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "freshness",
+          "points": -10,
+          "reason": "发布时间超过 30 天"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "Anthropic",
+        "industry": "人工智能"
+      }
+    },
+    {
+      "id": "e30cc478912bfe5c",
+      "source_id": "anthropic-jobs",
+      "source_name": "Anthropic 公开职位（Greenhouse）",
+      "category": "jobs",
+      "change_type": "removed",
+      "title": "Discovery Operations Analyst",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507727008",
+      "summary": "",
+      "detected_at": "2026-12-29T04:40:25.269755Z",
+      "published_at": "2026-12-11T20:06:02Z",
+      "source_updated_at": null,
+      "matched_keywords": [],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 38,
+      "level": "low",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 8,
+          "reason": "信息源优先级 4/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 0,
+          "reason": "条目被移除"
+        },
+        {
+          "factor": "freshness",
+          "points": 0,
+          "reason": "30 天内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {},
+      "facets": {
+        "company": "Anthropic",
+        "industry": "人工智能"
+      }
+    },
+    {
+      "id": "081d26aee203cd4d",
+      "source_id": "flexport-jobs",
+      "source_name": "Flexport 全球职位",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "Customs Analyst",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8401594",
+      "summary": "",
+      "detected_at": "2026-12-29T04:39:58.212455Z",
+      "published_at": "2026-12-28T13:40:28Z",
+      "source_updated_at": "2026-12-28T13:41:21Z",
+      "matched_keywords": [
+        "物流与供应链"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 68,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 0,
+          "reason": "信息源优先级 3/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：物流与供应链"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "location": "Manchester, England"
+      },
+      "facets": {
+        "company": "Flexport",
+        "industry": "国际物流 / 供应链科技",
+        "location": "Manchester, England",
+        "city": "Manchester",
+        "function": "物流与供应链"
+      }
+    },
+    {
+      "id": "7fa751b56a77cae6",
+      "source_id": "flexport-jobs",
+      "source_name": "Flexport 全球职位",
+      "category": "jobs",
+      "change_type": "added",
+      "title": "Partner Procurement Manager",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8399593",
+      "summary": "",
+      "detected_at": "2026-12-29T04:39:58.212455Z",
+      "published_at": "2026-12-28T15:21:13Z",
+      "source_updated_at": "2026-12-28T16:39:02Z",
+      "matched_keywords": [
+        "采购与物料管理"
+      ],
+      "alert_keywords": [],
+      "deadline": null,
+      "score": 68,
+      "level": "medium",
+      "score_factors": [
+        {
+          "factor": "base",
+          "points": 20,
+          "reason": "基础分"
+        },
+        {
+          "factor": "priority",
+          "points": 0,
+          "reason": "信息源优先级 3/5"
+        },
+        {
+          "factor": "credibility",
+          "points": 10,
+          "reason": "来源可信度：official"
+        },
+        {
+          "factor": "change",
+          "points": 15,
+          "reason": "新增条目"
+        },
+        {
+          "factor": "keywords",
+          "points": 8,
+          "reason": "命中关注关键词：采购与物料管理"
+        },
+        {
+          "factor": "freshness",
+          "points": 15,
+          "reason": "24 小时内发布"
+        }
+      ],
+      "diff": null,
+      "extra": {
+        "location": "Warsaw, Poland"
+      },
+      "facets": {
+        "company": "Flexport",
+        "industry": "国际物流 / 供应链科技",
+        "location": "Warsaw, Poland",
+        "city": "Warsaw",
+        "function": "采购与物料管理"
+      }
+    },
     {
       "id": "2f4a9e9179e7b66f",
       "source_id": "claude-status",
@@ -54292,2579 +57345,6 @@
         "location": "Hangzhou, Zhejiang, China",
         "city": "Hangzhou",
         "function": "物流与供应链"
-      }
-    },
-    {
-      "id": "cb52d91e15421f6c",
-      "source_id": "openai-status",
-      "source_name": "OpenAI 服务状态",
-      "category": "ai",
-      "change_type": "modified",
-      "title": "Elevated errors and latency across several APIs",
-      "url": "https://status.openai.com//incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
-      "summary": "新增/修改内容：Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Chat Completions (Operational) Realtime (Operational) Moderations (Operational) Live (Operational)",
-      "detected_at": "2026-12-21T02:13:22.177698Z",
-      "published_at": "2026-12-20T03:45:50Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 48,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 8,
-          "reason": "内容修改"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": {
-        "added": [
-          "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Chat Completions (Operational) Realtime (Operational) Moderations (Operational) Live (Operational)"
-        ],
-        "removed": [
-          "Status: Monitoring We’ve implemented a mitigation, and error rates and latency have improved across the affected APIs. We’re continuing to monitor to confirm that the improvement holds. Affected components Chat Completions (Degraded performance) Realtime (Partial outage) Moderations (Degraded performance) Live (Partial outage)"
-        ]
-      },
-      "extra": {},
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "status",
-        "ai_type_rule": "来源为官方状态页"
-      }
-    },
-    {
-      "id": "b1d0bfd52a1fcabe",
-      "source_id": "claude-status",
-      "source_name": "Claude 服务状态",
-      "category": "ai",
-      "change_type": "modified",
-      "title": "Some users unable to sign in with Apple on the Claude iOS app",
-      "url": "https://status.claude.com/incidents/km1ylh66ddcx",
-      "summary": "新增/修改内容：Dec 20 , UTC Update - Some attempts to sign in with Apple in the Claude iOS app are still failing, and trying again often works. We are continuing to investigate. We will post an update when this changes. Dec 19 , UTC Update - We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provi",
-      "detected_at": "2026-12-21T02:13:20.050121Z",
-      "published_at": "2026-12-20T04:11:30Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 48,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 8,
-          "reason": "内容修改"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": {
-        "added": [
-          "Dec 20 , UTC Update - Some attempts to sign in with Apple in the Claude iOS app are still failing, and trying again often works. We are continuing to investigate. We will post an update when this changes. Dec 19 , UTC Update - We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provide an update as soon as possible. Dec 19 , UTC Investigating - We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to…"
-        ],
-        "removed": [
-          "Dec 19 , UTC Update - We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provide an update as soon as possible. Dec 19 , UTC Investigating - We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to fail. Sign in with Apple on claude.ai in a web browser is not affected. We will provide an update as soon as possible."
-        ]
-      },
-      "extra": {},
-      "facets": {
-        "vendor": "Anthropic",
-        "ai_type": "status",
-        "ai_type_rule": "来源为官方状态页"
-      }
-    },
-    {
-      "id": "62471af7822fa173",
-      "source_id": "openai-codex-releases",
-      "source_name": "OpenAI Codex CLI Releases",
-      "category": "ai",
-      "change_type": "added",
-      "title": "0.180.0-alpha.13 (rust-v0.180.0-alpha.13)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
-      "summary": "Release 0.180.0-alpha.13",
-      "detected_at": "2026-12-21T02:13:19.147451Z",
-      "published_at": "2026-12-21T00:37:03Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 55,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "tag": "rust-v0.180.0-alpha.13",
-        "prerelease": "true"
-      },
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "version",
-        "ai_type_rule": "来源为版本发布记录"
-      }
-    },
-    {
-      "id": "9d7e4221d5705c53",
-      "source_id": "openai-codex-releases",
-      "source_name": "OpenAI Codex CLI Releases",
-      "category": "ai",
-      "change_type": "added",
-      "title": "0.180.0-alpha.12 (rust-v0.180.0-alpha.12)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12",
-      "summary": "Release 0.180.0-alpha.12",
-      "detected_at": "2026-12-21T02:13:19.147451Z",
-      "published_at": "2026-12-20T22:30:07Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 55,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "tag": "rust-v0.180.0-alpha.12",
-        "prerelease": "true"
-      },
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "version",
-        "ai_type_rule": "来源为版本发布记录"
-      }
-    },
-    {
-      "id": "6cb2888a0a0e2405",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "Enterprise Account Executive - Banking",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506255008",
-      "summary": "",
-      "detected_at": "2026-12-21T02:12:42.730669Z",
-      "published_at": "2026-12-10T16:09:19Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 38,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": 0,
-          "reason": "30 天内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能"
-      }
-    },
-    {
-      "id": "3ffaa33a9243155f",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "Enterprise Account Executive - Insurance",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506257008",
-      "summary": "",
-      "detected_at": "2026-12-21T02:12:42.730669Z",
-      "published_at": "2026-12-10T16:06:50Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 38,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": 0,
-          "reason": "30 天内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能"
-      }
-    },
-    {
-      "id": "b88d2fd63a85382d",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "Partnerships Manager, US Public Health",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5418748008",
-      "summary": "",
-      "detected_at": "2026-12-21T02:12:42.730669Z",
-      "published_at": "2026-09-10T02:47:06Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 28,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": -10,
-          "reason": "发布时间超过 30 天"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能"
-      }
-    },
-    {
-      "id": "394d71d943c81d88",
-      "source_id": "openai-status",
-      "source_name": "OpenAI 服务状态",
-      "category": "ai",
-      "change_type": "added",
-      "title": "Elevated errors and latency across several APIs",
-      "url": "https://status.openai.com//incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
-      "summary": "Status: Monitoring We’ve implemented a mitigation, and error rates and latency have improved across the affected APIs. We’re continuing to monitor to confirm that the improvement holds. Affected components Chat Completions (Degraded performance) Realtime (Partial outage) Moderations (Degraded performance) Live (Partial outage)",
-      "detected_at": "2026-12-20T01:58:49.092291Z",
-      "published_at": "2026-12-20T01:18:34Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 55,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "status",
-        "ai_type_rule": "来源为官方状态页"
-      }
-    },
-    {
-      "id": "a0720bae4bdedaf6",
-      "source_id": "claude-status",
-      "source_name": "Claude 服务状态",
-      "category": "ai",
-      "change_type": "added",
-      "title": "Some users unable to sign in with Apple on the Claude iOS app",
-      "url": "https://status.claude.com/incidents/km1ylh66ddcx",
-      "summary": "Dec 19 , 19:56 UTC Update - We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provide an update as soon as possible. Dec 19 , 17:55 UTC Investigating - We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to fail. Sign in with Apple on claude.ai in a web browser is not affected. We will provide an update as soon as possible.",
-      "detected_at": "2026-12-20T01:58:46.902071Z",
-      "published_at": "2026-12-20T00:09:11Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 55,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "vendor": "Anthropic",
-        "ai_type": "status",
-        "ai_type_rule": "来源为官方状态页"
-      }
-    },
-    {
-      "id": "f681644d5ed2192b",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Finance Systems Integration Engineer",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008",
-      "summary": "",
-      "detected_at": "2026-12-20T01:58:09.956525Z",
-      "published_at": "2026-12-19T21:47:23Z",
-      "source_updated_at": "2026-12-19T21:47:23Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "San Francisco, CA"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "San Francisco, CA",
-        "city": "San Francisco"
-      }
-    },
-    {
-      "id": "7795efe8c52821a9",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Research Operations, Security Labs",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514560008",
-      "summary": "",
-      "detected_at": "2026-12-20T01:58:09.956525Z",
-      "published_at": "2026-12-19T03:48:28Z",
-      "source_updated_at": "2026-12-19T03:48:28Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "San Francisco, CA"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "San Francisco, CA",
-        "city": "San Francisco"
-      }
-    },
-    {
-      "id": "c5cb071452a6cb9f",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "Data Center Facility Operations Lead",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5386214008",
-      "summary": "",
-      "detected_at": "2026-12-20T01:58:09.956525Z",
-      "published_at": "2026-11-04T22:08:45Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 28,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": -10,
-          "reason": "发布时间超过 30 天"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能"
-      }
-    },
-    {
-      "id": "35150e322dda536d",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "removed",
-      "title": "Research Operations, Security Labs",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514565008",
-      "summary": "",
-      "detected_at": "2026-12-20T01:58:09.956525Z",
-      "published_at": "2026-12-18T20:11:13Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 48,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 0,
-          "reason": "条目被移除"
-        },
-        {
-          "factor": "freshness",
-          "points": 10,
-          "reason": "3 天内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能"
-      }
-    },
-    {
-      "id": "44629b13a3cc50a0",
-      "source_id": "openai-status",
-      "source_name": "OpenAI 服务状态",
-      "category": "ai",
-      "change_type": "added",
-      "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
-      "url": "https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
-      "summary": "Status: Resolved We’ve resolved the service disruption affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, API webhooks, Dots, mobile subscription updates, and the Compliance API. Thank you for your patience. Affected components Batch (Operational) Compliance API (Operational) Responses (Operational) Codex on Web (Operational) Dots (Operational)",
-      "detected_at": "2026-12-19T02:16:40.306357Z",
-      "published_at": "2026-12-18T20:47:26Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 55,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "status",
-        "ai_type_rule": "来源为官方状态页"
-      }
-    },
-    {
-      "id": "65e31c59f972410f",
-      "source_id": "openai-status",
-      "source_name": "OpenAI 服务状态",
-      "category": "ai",
-      "change_type": "added",
-      "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
-      "url": "https://status.openai.com//incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
-      "summary": "Status: Resolved ChatGPT conversations are operating normally again. We’re sorry for the disruption, and we appreciate your patience. Affected components Conversations (Operational)",
-      "detected_at": "2026-12-19T02:16:40.306357Z",
-      "published_at": "2026-12-18T20:38:12Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 55,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "status",
-        "ai_type_rule": "来源为官方状态页"
-      }
-    },
-    {
-      "id": "058d07eaf6db24f5",
-      "source_id": "openai-status",
-      "source_name": "OpenAI 服务状态",
-      "category": "ai",
-      "change_type": "modified",
-      "title": "Issue creating new support requests",
-      "url": "https://status.openai.com//incidents/01MA37A2APHTRAC9CNQQN6MNJP",
-      "summary": "新增/修改内容：Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-      "detected_at": "2026-12-19T02:16:40.306357Z",
-      "published_at": "2026-12-18T11:08:05Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 48,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 8,
-          "reason": "内容修改"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": {
-        "added": [
-          "Status: Resolved All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience."
-        ],
-        "removed": [
-          "Status: Monitoring New support requests are being processed again. We continue to monitor service stability and investigate the impact on requests submitted during the disruption.",
-          "Response times may be longer than usual. We will provide further updates as more information becomes available."
-        ]
-      },
-      "extra": {},
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "status",
-        "ai_type_rule": "来源为官方状态页"
-      }
-    },
-    {
-      "id": "d98d5cf629d060c9",
-      "source_id": "openai-status",
-      "source_name": "OpenAI 服务状态",
-      "category": "ai",
-      "change_type": "added",
-      "title": "Elevated errors with ChatGPT Work conversations",
-      "url": "https://status.openai.com//incidents/01MA3JF2R6SXKN7GE5E1319J6Q",
-      "summary": "Status: Resolved On December 17, between 6:02 PM and 7:01 PM PST, some users experienced errors or timeouts during ChatGPT Work conversations.\nThe issue has been resolved, and error rates have returned to normal. We apologize for the disruption.",
-      "detected_at": "2026-12-19T02:16:40.306357Z",
-      "published_at": "2026-12-18T03:28:23Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 55,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "status",
-        "ai_type_rule": "来源为官方状态页"
-      }
-    },
-    {
-      "id": "fc1847cd2dfd107c",
-      "source_id": "claude-status",
-      "source_name": "Claude 服务状态",
-      "category": "ai",
-      "change_type": "added",
-      "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
-      "url": "https://status.claude.com/incidents/2bh29nlrjdcv",
-      "summary": "Dec 18 , 15:59 UTC Resolved - The issue affecting Claude Fable 5.2 and Claude Mythos 5.2 has been resolved. Impact occurred from 07:08 PT / 15:08 UTC to 07:27 PT / 15:27 UTC. Dec 18 , 15:32 UTC Monitoring - A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery. Dec 18 , 15:27 UTC Identified - We are investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2. We will provide an update as soon as possible.",
-      "detected_at": "2026-12-19T02:16:38.126411Z",
-      "published_at": "2026-12-18T15:59:24Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 55,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "vendor": "Anthropic",
-        "ai_type": "status",
-        "ai_type_rule": "来源为官方状态页"
-      }
-    },
-    {
-      "id": "28546b8796563eac",
-      "source_id": "openai-codex-releases",
-      "source_name": "OpenAI Codex CLI Releases",
-      "category": "ai",
-      "change_type": "added",
-      "title": "0.180.0-alpha.8 (rust-v0.180.0-alpha.8)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
-      "summary": "Release 0.180.0-alpha.8",
-      "detected_at": "2026-12-19T02:16:37.368199Z",
-      "published_at": "2026-12-18T22:17:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 55,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "tag": "rust-v0.180.0-alpha.8",
-        "prerelease": "true"
-      },
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "version",
-        "ai_type_rule": "来源为版本发布记录"
-      }
-    },
-    {
-      "id": "4279f8fab5e464d6",
-      "source_id": "openai-codex-releases",
-      "source_name": "OpenAI Codex CLI Releases",
-      "category": "ai",
-      "change_type": "added",
-      "title": "0.180.0-alpha.7 (rust-v0.180.0-alpha.7)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
-      "summary": "Release 0.180.0-alpha.7",
-      "detected_at": "2026-12-19T02:16:37.368199Z",
-      "published_at": "2026-12-18T17:34:19Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 55,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "tag": "rust-v0.180.0-alpha.7",
-        "prerelease": "true"
-      },
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "version",
-        "ai_type_rule": "来源为版本发布记录"
-      }
-    },
-    {
-      "id": "8a0f8816caa28ec5",
-      "source_id": "openai-codex-releases",
-      "source_name": "OpenAI Codex CLI Releases",
-      "category": "ai",
-      "change_type": "added",
-      "title": "0.180.0-alpha.5 (rust-v0.180.0-alpha.5)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
-      "summary": "Release 0.180.0-alpha.5",
-      "detected_at": "2026-12-19T02:16:37.368199Z",
-      "published_at": "2026-12-18T04:19:12Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 55,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "tag": "rust-v0.180.0-alpha.5",
-        "prerelease": "true"
-      },
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "version",
-        "ai_type_rule": "来源为版本发布记录"
-      }
-    },
-    {
-      "id": "0bb34495a2fa2de3",
-      "source_id": "openai-codex-releases",
-      "source_name": "OpenAI Codex CLI Releases",
-      "category": "ai",
-      "change_type": "added",
-      "title": "0.180.0-alpha.4 (rust-v0.180.0-alpha.4)",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
-      "summary": "Release 0.180.0-alpha.4",
-      "detected_at": "2026-12-19T02:16:37.368199Z",
-      "published_at": "2026-12-18T04:07:15Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 55,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": -5,
-          "reason": "信息源优先级 2/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "tag": "rust-v0.180.0-alpha.4",
-        "prerelease": "true"
-      },
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "version",
-        "ai_type_rule": "来源为版本发布记录"
-      }
-    },
-    {
-      "id": "d2efb6fccd85ebaf",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "change_type": "added",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "detected_at": "2026-12-19T02:16:28.031985Z",
-      "published_at": "2026-12-18T11:30:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "Codex"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 76,
-      "level": "high",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 8,
-          "reason": "命中关注关键词：Codex"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "news",
-        "ai_type_rule": "未命中特定类型"
-      }
-    },
-    {
-      "id": "a385bf6098fb7d84",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "change_type": "added",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "detected_at": "2026-12-19T02:16:28.031985Z",
-      "published_at": "2026-12-18T08:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "news",
-        "ai_type_rule": "未命中特定类型"
-      }
-    },
-    {
-      "id": "1714457dbbcc41c7",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "change_type": "added",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "detected_at": "2026-12-19T02:16:28.031985Z",
-      "published_at": "2026-12-18T08:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "GPT",
-        "API"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 84,
-      "level": "high",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 16,
-          "reason": "命中关注关键词：GPT、API"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "new_model",
-        "ai_type_rule": "标题/摘要关键词"
-      }
-    },
-    {
-      "id": "5eafb54a2e659532",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "change_type": "added",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "detected_at": "2026-12-19T02:16:28.031985Z",
-      "published_at": "2026-12-18T00:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "Codex"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 71,
-      "level": "high",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 8,
-          "reason": "命中关注关键词：Codex"
-        },
-        {
-          "factor": "freshness",
-          "points": 10,
-          "reason": "3 天内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "news",
-        "ai_type_rule": "未命中特定类型"
-      }
-    },
-    {
-      "id": "425766db58aea4d8",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "change_type": "added",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "detected_at": "2026-12-19T02:16:28.031985Z",
-      "published_at": "2026-12-18T00:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "GPT"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 71,
-      "level": "high",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 8,
-          "reason": "命中关注关键词：GPT"
-        },
-        {
-          "factor": "freshness",
-          "points": 10,
-          "reason": "3 天内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "news",
-        "ai_type_rule": "未命中特定类型"
-      }
-    },
-    {
-      "id": "dd68196839345df5",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "change_type": "added",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "detected_at": "2026-12-19T02:16:28.031985Z",
-      "published_at": "2026-12-18T00:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 63,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 10,
-          "reason": "3 天内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "news",
-        "ai_type_rule": "未命中特定类型"
-      }
-    },
-    {
-      "id": "574c2ec28217b9ea",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai",
-      "change_type": "added",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "detected_at": "2026-12-19T02:16:28.031985Z",
-      "published_at": "2026-12-18T00:00:00Z",
-      "source_updated_at": null,
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 63,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 10,
-          "reason": "3 天内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {},
-      "facets": {
-        "vendor": "OpenAI",
-        "ai_type": "news",
-        "ai_type_rule": "未命中特定类型"
-      }
-    },
-    {
-      "id": "caf75bed2cc9dfa8",
-      "source_id": "bosch-china-jobs",
-      "source_name": "博世中国 公开职位（SmartRecruiters）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "I4.0 Physical Logistic Engineer_ME",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167810699",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.348902Z",
-      "published_at": "2026-12-18T06:31:23.383000Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "物流与供应链"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 76,
-      "level": "high",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 8,
-          "reason": "命中关注关键词：物流与供应链"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "company": "Bosch Group",
-        "location": "Changzhou, Jiangsu, China",
-        "employment_type": "Full-time",
-        "experience_level": "Associate",
-        "function": "Supply Chain",
-        "industry": "Automotive",
-        "position_type": "Professional",
-        "legal_entity": "Bosch Automotive Products (SuZhou) Co., Ltd. Changzhou Branch"
-      },
-      "facets": {
-        "company": "Bosch Group",
-        "industry": "汽车零部件 / 制造业",
-        "location": "Changzhou, Jiangsu, China",
-        "city": "Changzhou",
-        "function": "物流与供应链"
-      }
-    },
-    {
-      "id": "b9481f1832932f82",
-      "source_id": "bosch-china-jobs",
-      "source_name": "博世中国 公开职位（SmartRecruiters）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Project Purchasing Buyer (Electronics)_ M",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167807024",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.348902Z",
-      "published_at": "2026-12-18T05:43:36.314000Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "采购与物料管理"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 76,
-      "level": "high",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 8,
-          "reason": "命中关注关键词：采购与物料管理"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "company": "Bosch Group",
-        "location": "Suzhou, Jiangsu, China",
-        "employment_type": "Full-time",
-        "experience_level": "Associate",
-        "function": "Purchasing",
-        "industry": "Automotive",
-        "position_type": "Professional",
-        "legal_entity": "Bosch (China) Investment Ltd. Suzhou Branch"
-      },
-      "facets": {
-        "company": "Bosch Group",
-        "industry": "汽车零部件 / 制造业",
-        "location": "Suzhou, Jiangsu, China",
-        "city": "Suzhou",
-        "function": "采购与物料管理"
-      }
-    },
-    {
-      "id": "e06dad961891e143",
-      "source_id": "bosch-china-jobs",
-      "source_name": "博世中国 公开职位（SmartRecruiters）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "物流项目工程师Logistics Project Engineer_EM",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167798379",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.348902Z",
-      "published_at": "2026-12-18T02:44:18.319000Z",
-      "source_updated_at": null,
-      "matched_keywords": [
-        "物流与供应链"
-      ],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 76,
-      "level": "high",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "keywords",
-          "points": 8,
-          "reason": "命中关注关键词：物流与供应链"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "company": "Bosch Group",
-        "location": "Changsha, , China",
-        "employment_type": "Full-time",
-        "experience_level": "Associate",
-        "function": "Engineering",
-        "industry": "Automotive",
-        "position_type": "Professional",
-        "legal_entity": "Bosch Automotive Products (Changsha) Co., Ltd."
-      },
-      "facets": {
-        "company": "Bosch Group",
-        "industry": "汽车零部件 / 制造业",
-        "location": "Changsha, , China",
-        "city": "Changsha",
-        "function": "物流与供应链"
-      }
-    },
-    {
-      "id": "c8c627b93c91ffa2",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Applied AI Architect, Cyber Partnerships",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515203008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-18T18:26:54Z",
-      "source_updated_at": "2026-12-18T18:26:54Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "San Francisco, CA | New York City, NY"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "San Francisco, CA | New York City, NY",
-        "city": "San Francisco"
-      }
-    },
-    {
-      "id": "7d5d335bc34da813",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Associate Applied AI, Rotational Program",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-18T17:47:41Z",
-      "source_updated_at": "2026-12-18T17:47:41Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "San Francisco, CA"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "San Francisco, CA",
-        "city": "San Francisco"
-      }
-    },
-    {
-      "id": "170f0e721e1efb0c",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Contracts Manager",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514376008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-18T18:18:12Z",
-      "source_updated_at": "2026-12-18T18:18:12Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "New York City, NY; San Francisco, CA; Seattle, WA"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-        "city": "New York City"
-      }
-    },
-    {
-      "id": "4d17e9d752b4130e",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "modified",
-      "title": "Cybersecurity Sales Specialist - India",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508615008",
-      "summary": "新增/修改内容：Cybersecurity Sales Specialist - India",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-11T13:07:37Z",
-      "source_updated_at": "2026-12-18T16:26:45Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 46,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 8,
-          "reason": "内容修改"
-        },
-        {
-          "factor": "freshness",
-          "points": 0,
-          "reason": "30 天内发布"
-        }
-      ],
-      "diff": {
-        "added": [
-          "Cybersecurity Sales Specialist - India"
-        ],
-        "removed": [
-          "Enterprise Account Executive, Cybersecurity"
-        ]
-      },
-      "extra": {
-        "location": "Bangalore, India"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "Bangalore, India",
-        "city": "Bangalore"
-      }
-    },
-    {
-      "id": "f2bbe42766349e4f",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Engineering Manager, Access Programs",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480866008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-18T21:07:31Z",
-      "source_updated_at": "2026-12-18T21:57:02Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "New York City, NY; San Francisco, CA; Seattle, WA"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-        "city": "New York City"
-      }
-    },
-    {
-      "id": "1a2b73b5ff658a30",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Financial Controls & Governance, Corporate Controllership",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514347008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-19T00:12:20Z",
-      "source_updated_at": "2026-12-19T00:12:20Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "San Francisco, CA; Seattle, WA"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "San Francisco, CA; Seattle, WA",
-        "city": "San Francisco"
-      }
-    },
-    {
-      "id": "464de52be55d089c",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Head of APAC Recruiting",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412724008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-09-02T07:47:45Z",
-      "source_updated_at": "2026-12-18T07:00:03Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 43,
-      "level": "low",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": -10,
-          "reason": "发布时间超过 30 天"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "Sydney, Australia"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "Sydney, Australia",
-        "city": "Sydney"
-      }
-    },
-    {
-      "id": "6d70a3aa791cb7a2",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Infrastructure Capex Accounting",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510545008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-18T15:01:58Z",
-      "source_updated_at": "2026-12-18T15:01:58Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "San Francisco, CA; Seattle, WA"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "San Francisco, CA; Seattle, WA",
-        "city": "San Francisco"
-      }
-    },
-    {
-      "id": "50ae004a36ac83b5",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Infrastructure Supply Chain Accounting",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510700008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-18T15:03:06Z",
-      "source_updated_at": "2026-12-18T15:03:06Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "San Francisco, CA; Seattle, WA"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "San Francisco, CA; Seattle, WA",
-        "city": "San Francisco",
-        "function": "物流与供应链"
-      }
-    },
-    {
-      "id": "4de7d8685f3f7998",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Order Management Lead",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514362008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-18T23:41:14Z",
-      "source_updated_at": "2026-12-18T23:43:48Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "San Francisco, CA; Seattle, WA"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "San Francisco, CA; Seattle, WA",
-        "city": "San Francisco"
-      }
-    },
-    {
-      "id": "2e7c3ee7dc07f041",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Recruiter, Public Sector",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512147008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-18T21:10:45Z",
-      "source_updated_at": "2026-12-18T21:10:45Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "Washington, DC"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "Washington, DC",
-        "city": "Washington"
-      }
-    },
-    {
-      "id": "639bdb3557f1e41a",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Research Operations, Security Labs",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514565008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-18T20:11:13Z",
-      "source_updated_at": "2026-12-18T20:11:59Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "San Francisco, CA"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "San Francisco, CA",
-        "city": "San Francisco"
-      }
-    },
-    {
-      "id": "a866f4593d82eed9",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "added",
-      "title": "Site Lead, Data Center Security Operations",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008",
-      "summary": "",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-18T21:16:08Z",
-      "source_updated_at": "2026-12-18T21:16:08Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 68,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 15,
-          "reason": "新增条目"
-        },
-        {
-          "factor": "freshness",
-          "points": 15,
-          "reason": "24 小时内发布"
-        }
-      ],
-      "diff": null,
-      "extra": {
-        "location": "Lubbock, Texas"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "Lubbock, Texas",
-        "city": "Lubbock"
-      }
-    },
-    {
-      "id": "51c1a210c0aa9ffa",
-      "source_id": "anthropic-jobs",
-      "source_name": "Anthropic 公开职位（Greenhouse）",
-      "category": "jobs",
-      "change_type": "modified",
-      "title": "SOX, Order-to-Cash",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512234008",
-      "summary": "新增/修改内容：SOX, Order-to-Cash",
-      "detected_at": "2026-12-19T02:16:01.046868Z",
-      "published_at": "2026-12-16T17:00:15Z",
-      "source_updated_at": "2026-12-18T23:46:59Z",
-      "matched_keywords": [],
-      "alert_keywords": [],
-      "deadline": null,
-      "score": 56,
-      "level": "medium",
-      "score_factors": [
-        {
-          "factor": "base",
-          "points": 20,
-          "reason": "基础分"
-        },
-        {
-          "factor": "priority",
-          "points": 8,
-          "reason": "信息源优先级 4/5"
-        },
-        {
-          "factor": "credibility",
-          "points": 10,
-          "reason": "来源可信度：official"
-        },
-        {
-          "factor": "change",
-          "points": 8,
-          "reason": "内容修改"
-        },
-        {
-          "factor": "freshness",
-          "points": 10,
-          "reason": "3 天内发布"
-        }
-      ],
-      "diff": {
-        "added": [
-          "SOX, Order-to-Cash"
-        ],
-        "removed": [
-          "SOX and Internal Audit, Order-to-Cash"
-        ]
-      },
-      "extra": {
-        "location": "San Francisco, CA"
-      },
-      "facets": {
-        "company": "Anthropic",
-        "industry": "人工智能",
-        "location": "San Francisco, CA",
-        "city": "San Francisco"
       }
     }
   ]

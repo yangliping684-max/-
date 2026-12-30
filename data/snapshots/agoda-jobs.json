@@ -1,7 +1,7 @@
 {
   "source_id": "agoda-jobs",
-  "taken_at": "2026-12-29T04:40:15.887868Z",
-  "etag": "W/\"94cb17d94dfa9c4db665019c871d6942\"",
+  "taken_at": "2026-12-30T03:32:39.175151Z",
+  "etag": "W/\"99556695c0b0704003f2e967147dfffa\"",
   "last_modified": null,
   "items": {
     "8129477": {
@@ -460,20 +460,12 @@
       "published_at": "2026-11-19T11:26:43Z",
       "text": ""
     },
-    "8345402": {
-      "title": "(Associate) Project Manager - B2B Partnership, White Label, Customer Experience Group (Based in Bangkok, Thailand | Relocation Provided)",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8345402",
-      "hash": "31ec30f898d28bf5",
+    "8486831": {
+      "title": "Automation and Process Improvement Specialist-Finance Operations",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8486831",
+      "hash": "955747f26106741e",
       "summary": "",
-      "published_at": "2026-11-05T06:52:06Z",
-      "text": ""
-    },
-    "8395076": {
-      "title": "Associate Project Manager / Project Manager, Partner Excellence, Customer Experience Group (Based in Bangkok, Thailand | Relocation Provided)",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8395076",
-      "hash": "253cec756bf2e394",
-      "summary": "",
-      "published_at": "2026-11-17T09:34:58Z",
+      "published_at": "2026-12-15T10:05:00Z",
       "text": ""
     },
     "6603735": {
@@ -716,14 +708,6 @@
       "published_at": "2026-12-18T09:47:37Z",
       "text": ""
     },
-    "8486831": {
-      "title": "Finance Operational Excellence Specialist– Process Improvement & Automation",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8486831",
-      "hash": "37b0bf19c2436844",
-      "summary": "",
-      "published_at": "2026-12-15T10:05:00Z",
-      "text": ""
-    },
     "8418817": {
       "title": "Finance Operations Solution Senior Analyst (Bangkok Based, Relocation Provided)",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/8418817",
@@ -770,6 +754,14 @@
       "hash": "08804942d1c2c980",
       "summary": "",
       "published_at": "2026-11-03T01:37:13Z",
+      "text": ""
+    },
+    "8484563": {
+      "title": "Global Technical Support Engineer (Manchester, UK based)",
+      "url": "https://job-boards.greenhouse.io/agoda/jobs/8484563",
+      "hash": "191f6ed67c918ab7",
+      "summary": "",
+      "published_at": "2026-12-29T06:40:54Z",
       "text": ""
     },
     "8436260": {
@@ -1180,14 +1172,6 @@
       "published_at": "2026-11-12T05:10:32Z",
       "text": ""
     },
-    "8131995": {
-      "title": "Payment & Operations Support Team Manager (Based in Bangkok)",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8131995",
-      "hash": "fee4cf2da3845a48",
-      "summary": "",
-      "published_at": "2026-08-17T09:51:33Z",
-      "text": ""
-    },
     "8127463": {
       "title": "Payroll Specialist (Bangkok-based, Relocation Provided)",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/8127463",
@@ -1274,14 +1258,6 @@
       "hash": "08f4a632cae4de4e",
       "summary": "",
       "published_at": "2026-10-14T08:30:26Z",
-      "text": ""
-    },
-    "8410454": {
-      "title": "Project Associate, Partner Excellence, Customer Experience Group (Based in Bangkok, Thailand | Relocation Provided)",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8410454",
-      "hash": "e512c4b2ee4dbfe4",
-      "summary": "",
-      "published_at": "2026-11-23T02:44:44Z",
       "text": ""
     },
     "8212776": {
@@ -1796,22 +1772,6 @@
       "published_at": "2026-12-22T09:28:40Z",
       "text": ""
     },
-    "8437465": {
-      "title": "Social Media & Content Manager (Korean)",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8437465",
-      "hash": "72faa968b48ed404",
-      "summary": "",
-      "published_at": "2026-12-02T11:49:10Z",
-      "text": ""
-    },
-    "8437461": {
-      "title": "Social Media & Content Manager (Korean) (Bangkok based, relocation provided)",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8437461",
-      "hash": "ebd1dcf7037e36e1",
-      "summary": "",
-      "published_at": "2026-12-02T11:49:08Z",
-      "text": ""
-    },
     "8229976": {
       "title": "Sourcing Specialist (Bangkok-based, Relocation Provided)",
       "url": "https://job-boards.greenhouse.io/agoda/jobs/8229976",
@@ -2258,14 +2218,6 @@
       "hash": "74c56032c06b5556",
       "summary": "",
       "published_at": "2026-08-06T06:28:43Z",
-      "text": ""
-    },
-    "8288433": {
-      "title": "Support Associate - Thai (Bangkok)",
-      "url": "https://job-boards.greenhouse.io/agoda/jobs/8288433",
-      "hash": "5d128f157e88f3ad",
-      "summary": "",
-      "published_at": "2026-10-27T06:37:21Z",
       "text": ""
     },
     "8462070": {
@@ -3006,7 +2958,8 @@
     "8512749",
     "8517187",
     "8512768",
-    "8517016"
+    "8517016",
+    "8484563"
   ],
   "scope": "https://boards-api.greenhouse.io/v1/boards/agoda/jobs|2000|None"
 }

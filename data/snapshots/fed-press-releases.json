@@ -1,9 +1,17 @@
 {
   "source_id": "fed-press-releases",
-  "taken_at": "2026-12-30T03:32:43.758164Z",
-  "etag": "W/\"4fe4b3d7c697dd1:0\"",
-  "last_modified": "Tue, 29 Dec 2026 19:00:16 GMT",
+  "taken_at": "2026-12-31T03:43:36.256975Z",
+  "etag": "W/\"f834f939098dd1:0\"",
+  "last_modified": "Wed, 30 Dec 2026 19:00:20 GMT",
   "items": {
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm": {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "hash": "06e93e402d4da176",
+      "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "published_at": "2026-12-30T19:00:00Z",
+      "text": ""
+    },
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm": {
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
@@ -92,19 +100,19 @@
       "published_at": "2026-12-01T21:00:00Z",
       "text": ""
     },
-    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm": {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "hash": "7a49560c1720ddbc",
-      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "published_at": "2026-11-25T20:00:00Z",
-      "text": ""
-    },
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm": {
       "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "hash": "818c287b6110051a",
       "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "published_at": "2026-11-25T20:00:00Z",
+      "text": ""
+    },
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm": {
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "hash": "7a49560c1720ddbc",
+      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "published_at": "2026-11-25T20:00:00Z",
       "text": ""
     },
@@ -154,14 +162,6 @@
       "hash": "717d0820dc7e6535",
       "summary": "Agencies extend comment period for proposed third-party risk management guidance",
       "published_at": "2026-11-13T21:15:00Z",
-      "text": ""
-    },
-    "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm": {
-      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-      "hash": "9d928d438479d577",
-      "summary": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-      "published_at": "2026-11-12T18:30:00Z",
       "text": ""
     }
   },
@@ -213,7 +213,8 @@
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
   ],
   "scope": "https://www.federalreserve.gov/feeds/press_all.xml|50|None"
 }

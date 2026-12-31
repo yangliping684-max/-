@@ -1,9 +1,17 @@
 {
   "source_id": "openai-python-releases",
-  "taken_at": "2026-12-30T03:32:42.366139Z",
-  "etag": "W/\"a60db1d6d6f699ce3462572c4f0344dc0f822e1aa41a822b69ab0448ccf948eb\"",
+  "taken_at": "2026-12-31T03:43:34.522590Z",
+  "etag": "W/\"938df1161a01ee54ba27e4674b00d9cb05d55f32ba7abe90ef47c0ab1336d038\"",
   "last_modified": null,
   "items": {
+    "504505857": {
+      "title": "v3.77.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+      "hash": "e9954ee0dacc31d9",
+      "summary": "## [3.77.0](https://github.com/openai/openai-python/compare/v3.76.1...v3.77.0) (2026-12-29)\n### Compatibility notes\n* **Video inputs.** In stable and beta Responses requests, omit `prompt_cache_breakpoint` when you do not need it. The field remains optional, but type checkers now reject an explicit `None`.\n* **Model pagination.** On a Models page, `next_page_info()` still returns `None` for compatibility. Use `next_page_info(include_cursor=True)` to inspect the next request or `has_next_page()` to check for more results. Both clients support these methods.\n### Features\n* **Models.** List mode…",
+      "published_at": "2026-12-30T20:52:45Z",
+      "text": ""
+    },
     "493946500": {
       "title": "v3.76.1",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
@@ -235,14 +243,6 @@
       "summary": "## [3.54.0](https://github.com/openai/openai-python/compare/v3.53.0...v3.54.0) (2026-11-17)\n### Features\n* **api:** type Managed Agents budget events ([#4284](https://github.com/openai/openai-python/issues/4284)) ([c5da68a](https://github.com/openai/openai-python/commit/c5da68ac74ad2a4bf89c1248f6403b3123e568db))",
       "published_at": "2026-11-17T22:42:56Z",
       "text": ""
-    },
-    "449046774": {
-      "title": "v3.53.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.53.0",
-      "hash": "0bfdb413587e60f6",
-      "summary": "## [3.53.0](https://github.com/openai/openai-python/compare/v3.52.0...v3.53.0) (2026-11-17)\n### Features\n* **api:** add 2-hour and 8-hour Responses background windows ([720bcb5](https://github.com/openai/openai-python/commit/720bcb501dff693e1a57af7ffddd1820e6f2075c))\n* **api:** add the GPT-6.2 Astra Law Responses model identifier ([720bcb5](https://github.com/openai/openai-python/commit/720bcb501dff693e1a57af7ffddd1820e6f2075c))\n* **api:** add the GPT-6.2 Astra model identifier ([720bcb5](https://github.com/openai/openai-python/commit/720bcb501dff693e1a57af7ffddd1820e6f2075c))\n* **api:** add…",
-      "published_at": "2026-11-17T18:40:24Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -332,7 +332,8 @@
     "487357700",
     "493946500",
     "493803836",
-    "493409729"
+    "493409729",
+    "504505857"
   ],
   "scope": "https://github.com/openai/openai-python|50|None"
 }

@@ -1,9 +1,17 @@
 {
   "source_id": "claude-status",
-  "taken_at": "2026-12-31T03:44:01.987825Z",
-  "etag": "W/\"a8830e24febcc48dac990727e020fabc\"",
+  "taken_at": "2027-01-01T03:50:28.485664Z",
+  "etag": "W/\"b943aec73fadb8f73ebbafc3f956d7a8\"",
   "last_modified": null,
   "items": {
+    "https://status.claude.com/incidents/69zc2j27fhhf": {
+      "title": "Some purchases in the Claude iOS app failed or were delayed",
+      "url": "https://status.claude.com/incidents/69zc2j27fhhf",
+      "hash": "2f054f1186134201",
+      "summary": "Jan 1 , 03:19 UTC Resolved - The issue affecting purchases in the Claude iOS app has been resolved. Impact occurred from 07:10 PT / 15:10 UTC on December 31 to 13:20 PT / 21:20 UTC on December 31. If you were charged and still don't see your plan, go to Settings > Billing > Restore purchases. Dec 31 , 19:32 UTC Update - A small share of purchases in the Claude iOS app are still delayed, and we are continuing to work on this. If you were charged and don't see your plan, please don't buy again: go to Settings > Billing > Restore purchases, and try again in a few minutes if the first attempt doe…",
+      "published_at": "2027-01-01T03:19:08Z",
+      "text": ""
+    },
     "https://status.claude.com/incidents/vvbkfxvwkx5m": {
       "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
       "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
@@ -195,14 +203,6 @@
       "summary": "Nov 8 , 08:54 UTC Resolved - The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 00:18 PT / 08:18 UTC on Nov 8 to 00:32 PT / 08:32 UTC on Nov 8. Nov 8 , 08:39 UTC Monitoring - A fix has been deployed for Claude Fable 5.1 and we are monitoring for recovery. Nov 8 , 08:28 UTC Investigating - We are investigating elevated errors on requests to Claude Fable 5.1. We will provide an update as soon as possible.",
       "published_at": "2026-11-08T08:54:43Z",
       "text": ""
-    },
-    "https://status.claude.com/incidents/phg1y2yh07n2": {
-      "title": "Elevated errors affecting the Google Calendar connector",
-      "url": "https://status.claude.com/incidents/phg1y2yh07n2",
-      "hash": "67969b8a1b6f0f36",
-      "summary": "Oct 28 , 20:05 UTC Resolved - The issue affecting the Google Calendar connector on claude.ai, Claude Code, and Claude Cowork has been resolved. Impact occurred from 04:07 PT / 11:07 UTC on October 26 to 11:52 PT / 18:52 UTC on October 28. Oct 28 , 19:47 UTC Monitoring - We are seeing recovery for errors affecting the Google Calendar connector, and error rates have returned to normal levels. We are continuing to monitor with our upstream provider. Oct 28 , 17:59 UTC Update - We are continuing to investigate elevated errors affecting the Google Calendar connector, and are working with our upstr…",
-      "published_at": "2026-10-28T20:05:18Z",
-      "text": ""
     }
   },
   "seen_keys": [
@@ -265,7 +265,8 @@
     "https://status.claude.com/incidents/ny2cxjf1b0hr",
     "https://status.claude.com/incidents/2bh29nlrjdcv",
     "https://status.claude.com/incidents/km1ylh66ddcx",
-    "https://status.claude.com/incidents/vvbkfxvwkx5m"
+    "https://status.claude.com/incidents/vvbkfxvwkx5m",
+    "https://status.claude.com/incidents/69zc2j27fhhf"
   ],
   "scope": "https://status.claude.com/history.rss|50|None"
 }

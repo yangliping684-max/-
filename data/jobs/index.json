@@ -7,11 +7,11 @@
       "industry": "人工智能",
       "careers_url": "https://www.anthropic.com/careers",
       "channel": "Greenhouse 官方公开 Job Board API",
-      "count": 735,
+      "count": 736,
       "complete": true,
-      "total_reported": 735,
+      "total_reported": 736,
       "has_catalog": true,
-      "updated_at": "2026-12-30T03:32:50.548708+00:00"
+      "updated_at": "2027-01-01T03:50:09.119883+00:00"
     },
     {
       "source_id": "bosch-china-jobs",
@@ -20,11 +20,11 @@
       "industry": "汽车零部件 / 制造业",
       "careers_url": "https://www.bosch.com.cn/careers/",
       "channel": "SmartRecruiters 官方公开 Posting API",
-      "count": 433,
+      "count": 451,
       "complete": true,
-      "total_reported": 433,
+      "total_reported": 451,
       "has_catalog": true,
-      "updated_at": "2026-12-31T03:43:43.264259+00:00"
+      "updated_at": "2027-01-01T03:50:09.379377+00:00"
     },
     {
       "source_id": "continental-china-jobs",
@@ -59,11 +59,11 @@
       "industry": "游戏 / 科技",
       "careers_url": "https://www.ubisoft.com/en-us/company/careers",
       "channel": "SmartRecruiters 官方公开 Posting API",
-      "count": 8,
+      "count": 7,
       "complete": true,
-      "total_reported": 8,
+      "total_reported": 7,
       "has_catalog": true,
-      "updated_at": "2026-12-29T04:39:54.141342+00:00"
+      "updated_at": "2027-01-01T03:49:50.046392+00:00"
     },
     {
       "source_id": "canva-china-jobs",
@@ -102,7 +102,7 @@
       "complete": true,
       "total_reported": null,
       "has_catalog": true,
-      "updated_at": "2026-12-31T03:43:26.510593+00:00"
+      "updated_at": "2027-01-01T03:49:54.266681+00:00"
     },
     {
       "source_id": "weride-jobs",
@@ -124,11 +124,11 @@
       "industry": "在线旅游 / 互联网",
       "careers_url": "https://careersatagoda.com/",
       "channel": "Greenhouse 官方公开 Job Board API",
-      "count": 286,
+      "count": 284,
       "complete": true,
-      "total_reported": 286,
+      "total_reported": 284,
       "has_catalog": true,
-      "updated_at": "2026-12-31T03:43:28.598970+00:00"
+      "updated_at": "2027-01-01T03:49:59.231224+00:00"
     },
     {
       "source_id": "china-logistics-group-recruit",
@@ -144,6 +144,6 @@
       "updated_at": "2026-10-11T06:26:34.269419+00:00"
     }
   ],
-  "total": 1897,
-  "generated_at": "2026-12-31T03:44:11.280474+00:00"
+  "total": 1913,
+  "generated_at": "2027-01-01T03:50:38.307902+00:00"
 }
